@@ -1,0 +1,6150 @@
+{
+"note": "Traductions en derja tunisienne proposées par NAHKI, à vérifier par Imen. Voix : MMS-TTS arabe (Meta), arabe standard, pas tunisienne.",
+"licence": "MMS-TTS facebook/mms-tts-ara, CC-BY-NC 4.0, usage familial non commercial",
+"words": {
+"bonjour": {
+"ar": "عسلامة",
+"file": "audio/tn-words/1f71e0f4ac9b.mp3"
+},
+"bonsoir": {
+"ar": "مسّاك بالخير",
+"file": "audio/tn-words/5e8405ef788f.mp3"
+},
+"salut": {
+"ar": "أهلا",
+"file": "audio/tn-words/1bfbdf35b135.mp3"
+},
+"madame": {
+"ar": "مدام",
+"file": "audio/tn-words/7867bbbe885d.mp3"
+},
+"monsieur": {
+"ar": "سيدي",
+"file": "audio/tn-words/8af4ee7835ad.mp3"
+},
+"au revoir": {
+"ar": "بالسلامة",
+"file": "audio/tn-words/c52892095b5f.mp3"
+},
+"merci": {
+"ar": "يعيشك",
+"file": "audio/tn-words/9f98291e4410.mp3"
+},
+"pardon": {
+"ar": "سامحني",
+"file": "audio/tn-words/00e1de3f52d4.mp3"
+},
+"s'il vous plaît": {
+"ar": "يرحم والديك",
+"file": "audio/tn-words/55a7fcd9a34a.mp3"
+},
+"oui": {
+"ar": "إيه",
+"file": "audio/tn-words/5898fc860300.mp3"
+},
+"non": {
+"ar": "لا",
+"file": "audio/tn-words/37031f99ac78.mp3"
+},
+"de rien": {
+"ar": "بلا مزية",
+"file": "audio/tn-words/e88b303ce5d4.mp3"
+},
+"je m'appelle": {
+"ar": "إسمي",
+"file": "audio/tn-words/0a4809b7142f.mp3"
+},
+"Sondes": {
+"ar": "سندس",
+"file": "audio/tn-words/7a6b2aa64cca.mp3"
+},
+"mon prénom": {
+"ar": "إسمي",
+"file": "audio/tn-words/b4fde8b49d5b.mp3"
+},
+"enchantée": {
+"ar": "متشرفة",
+"file": "audio/tn-words/2714fe4c8bb1.mp3"
+},
+"et vous ?": {
+"ar": "وإنتوما؟",
+"file": "audio/tn-words/65313b5e49bb.mp3"
+},
+"comment ?": {
+"ar": "كيفاش؟",
+"file": "audio/tn-words/163629ea1375.mp3"
+},
+"ça va": {
+"ar": "لاباس",
+"file": "audio/tn-words/8c4f8326970a.mp3"
+},
+"très bien": {
+"ar": "باهي برشا",
+"file": "audio/tn-words/9c3be697c4e8.mp3"
+},
+"pas mal": {
+"ar": "موش خايب",
+"file": "audio/tn-words/b6f024bc3c8a.mp3"
+},
+"fatiguée": {
+"ar": "تعبانة",
+"file": "audio/tn-words/dd69cca0d1ff.mp3"
+},
+"malade": {
+"ar": "مريضة",
+"file": "audio/tn-words/f57c6ecd2938.mp3"
+},
+"et toi ?": {
+"ar": "وإنتي؟",
+"file": "audio/tn-words/ad8d4dac664f.mp3"
+},
+"la Tunisie": {
+"ar": "تونس",
+"file": "audio/tn-words/e008a4d22a18.mp3"
+},
+"la France": {
+"ar": "فرانسا",
+"file": "audio/tn-words/0c2bd2a14d2a.mp3"
+},
+"je viens de": {
+"ar": "أنا جاية من",
+"file": "audio/tn-words/08eb6b6b5dbf.mp3"
+},
+"j'habite à": {
+"ar": "نسكن في",
+"file": "audio/tn-words/c46ff28314c5.mp3"
+},
+"tunisienne": {
+"ar": "تونسية",
+"file": "audio/tn-words/f66243255be1.mp3"
+},
+"le pays": {
+"ar": "البلاد",
+"file": "audio/tn-words/5c30c54b7ddc.mp3"
+},
+"je ne comprends pas": {
+"ar": "ما فهمتش",
+"file": "audio/tn-words/99e4062782fa.mp3"
+},
+"répétez": {
+"ar": "عاود",
+"file": "audio/tn-words/b31ceb20085f.mp3"
+},
+"lentement": {
+"ar": "بالشوية",
+"file": "audio/tn-words/3497c97bfd28.mp3"
+},
+"encore": {
+"ar": "مرة أخرى",
+"file": "audio/tn-words/af580f7aa20f.mp3"
+},
+"je comprends": {
+"ar": "فهمت",
+"file": "audio/tn-words/18524a49a1f0.mp3"
+},
+"un peu": {
+"ar": "شوية",
+"file": "audio/tn-words/c7880a0a6e84.mp3"
+},
+"je suis": {
+"ar": "أنا",
+"file": "audio/tn-words/c4634cfc8bd1.mp3"
+},
+"tu es": {
+"ar": "إنتي",
+"file": "audio/tn-words/e502ea03c252.mp3"
+},
+"moi, je": {
+"ar": "أنا",
+"file": "audio/tn-words/b86c2b053978.mp3"
+},
+"je parle": {
+"ar": "نحكي",
+"file": "audio/tn-words/ff93aca514a0.mp3"
+},
+"tu parles": {
+"ar": "تحكي",
+"file": "audio/tn-words/ecf9dae296a3.mp3"
+},
+"il est": {
+"ar": "هو",
+"file": "audio/tn-words/59e71ce5f2e0.mp3"
+},
+"elle est": {
+"ar": "هي",
+"file": "audio/tn-words/ab8c1be24db3.mp3"
+},
+"lui, il": {
+"ar": "هو",
+"file": "audio/tn-words/df21b8f307b6.mp3"
+},
+"elle aussi": {
+"ar": "هي زادة",
+"file": "audio/tn-words/0ec2808d63e8.mp3"
+},
+"il travaille": {
+"ar": "يخدم",
+"file": "audio/tn-words/17344955269d.mp3"
+},
+"elle cuisine": {
+"ar": "تطيّب",
+"file": "audio/tn-words/1129461f6322.mp3"
+},
+"nous sommes": {
+"ar": "أحنا",
+"file": "audio/tn-words/b819cea4ae0c.mp3"
+},
+"vous êtes": {
+"ar": "إنتوما",
+"file": "audio/tn-words/351f685e2c0c.mp3"
+},
+"nous habitons": {
+"ar": "نسكنو",
+"file": "audio/tn-words/f4aaf79fd663.mp3"
+},
+"vous parlez": {
+"ar": "تحكيو",
+"file": "audio/tn-words/fbb24b79e6a2.mp3"
+},
+"ensemble": {
+"ar": "مع بعضنا",
+"file": "audio/tn-words/56040ec464d8.mp3"
+},
+"la famille": {
+"ar": "العايلة",
+"file": "audio/tn-words/de2c328f9ffc.mp3"
+},
+"ils sont": {
+"ar": "هوما",
+"file": "audio/tn-words/07f10b46b1f4.mp3"
+},
+"elles sont": {
+"ar": "هوما",
+"file": "audio/tn-words/2413bfe7c48d.mp3"
+},
+"eux aussi": {
+"ar": "هوما زادة",
+"file": "audio/tn-words/72e852aca893.mp3"
+},
+"les enfants": {
+"ar": "الصغار",
+"file": "audio/tn-words/7de0d96e5c04.mp3"
+},
+"ils jouent": {
+"ar": "يلعبو",
+"file": "audio/tn-words/f37636e89c6e.mp3"
+},
+"elles dansent": {
+"ar": "يشطحو",
+"file": "audio/tn-words/fa3b891816f4.mp3"
+},
+"j'ai": {
+"ar": "عندي",
+"file": "audio/tn-words/737be10295f2.mp3"
+},
+"tu as": {
+"ar": "عندك",
+"file": "audio/tn-words/eff5c69d1893.mp3"
+},
+"il a": {
+"ar": "عندو",
+"file": "audio/tn-words/fc547c0f60e7.mp3"
+},
+"elle a": {
+"ar": "عندها",
+"file": "audio/tn-words/7339430dbaf8.mp3"
+},
+"un sac": {
+"ar": "ساك",
+"file": "audio/tn-words/38012ba98b19.mp3"
+},
+"un téléphone": {
+"ar": "تلفون",
+"file": "audio/tn-words/faff8a215508.mp3"
+},
+"j'aime": {
+"ar": "نحب",
+"file": "audio/tn-words/441cf4965406.mp3"
+},
+"je n'aime pas": {
+"ar": "ما نحبش",
+"file": "audio/tn-words/0e6d527bdc82.mp3"
+},
+"le thé": {
+"ar": "التاي",
+"file": "audio/tn-words/0fe47b0d2da0.mp3"
+},
+"le café": {
+"ar": "القهوة",
+"file": "audio/tn-words/6112677e9a3c.mp3"
+},
+"la musique": {
+"ar": "الموسيقى",
+"file": "audio/tn-words/a028e2e30a87.mp3"
+},
+"cuisiner": {
+"ar": "نطيّب",
+"file": "audio/tn-words/9d9b3da998fc.mp3"
+},
+"la mère": {
+"ar": "الأم",
+"file": "audio/tn-words/79772fc5a2d3.mp3"
+},
+"le père": {
+"ar": "الأب",
+"file": "audio/tn-words/c535266c2862.mp3"
+},
+"les parents": {
+"ar": "الوالدين",
+"file": "audio/tn-words/7d409ee8a2fd.mp3"
+},
+"maman": {
+"ar": "أمي",
+"file": "audio/tn-words/50d743603974.mp3"
+},
+"papa": {
+"ar": "بابا",
+"file": "audio/tn-words/f722f20fc568.mp3"
+},
+"le bébé": {
+"ar": "البيبي",
+"file": "audio/tn-words/e5248cfc2b61.mp3"
+},
+"le frère": {
+"ar": "الخو",
+"file": "audio/tn-words/6d906674dc51.mp3"
+},
+"la sœur": {
+"ar": "الأخت",
+"file": "audio/tn-words/52f13faab360.mp3"
+},
+"le mari": {
+"ar": "الراجل",
+"file": "audio/tn-words/7dc1fdb68640.mp3"
+},
+"la femme": {
+"ar": "المرا",
+"file": "audio/tn-words/0697efec2a3d.mp3"
+},
+"la belle-sœur": {
+"ar": "النسيبة",
+"file": "audio/tn-words/82e86059cb57.mp3"
+},
+"le beau-frère": {
+"ar": "النسيب",
+"file": "audio/tn-words/0bfdd42f7a39.mp3"
+},
+"le fils": {
+"ar": "الولد",
+"file": "audio/tn-words/e0cb00092562.mp3"
+},
+"la fille": {
+"ar": "البنت",
+"file": "audio/tn-words/04cf0e2b461b.mp3"
+},
+"le garçon": {
+"ar": "الطفل",
+"file": "audio/tn-words/49cfabfccc55.mp3"
+},
+"grand": {
+"ar": "كبير",
+"file": "audio/tn-words/6d22906ec23d.mp3"
+},
+"petit": {
+"ar": "صغير",
+"file": "audio/tn-words/0f6878f15aa4.mp3"
+},
+"la grand-mère": {
+"ar": "الجدّة",
+"file": "audio/tn-words/a982caa221be.mp3"
+},
+"le grand-père": {
+"ar": "الجدّ",
+"file": "audio/tn-words/c898ea81c359.mp3"
+},
+"l'oncle": {
+"ar": "العم",
+"file": "audio/tn-words/a8b5d91ea697.mp3"
+},
+"la tante": {
+"ar": "العمّة",
+"file": "audio/tn-words/ddcd19743ed9.mp3"
+},
+"le cousin": {
+"ar": "ولد العم",
+"file": "audio/tn-words/c49ff3017902.mp3"
+},
+"la cousine": {
+"ar": "بنت العم",
+"file": "audio/tn-words/a6088eaad1bc.mp3"
+},
+"un an": {
+"ar": "عام",
+"file": "audio/tn-words/958ae707536d.mp3"
+},
+"deux ans": {
+"ar": "عامين",
+"file": "audio/tn-words/cbd1515b1135.mp3"
+},
+"quel âge ?": {
+"ar": "قدّاش عمرك؟",
+"file": "audio/tn-words/e5f89d4271af.mp3"
+},
+"l'anniversaire": {
+"ar": "عيد الميلاد",
+"file": "audio/tn-words/f1cd064b8316.mp3"
+},
+"jeune": {
+"ar": "صغير في العمر",
+"file": "audio/tn-words/1fe20e97ec09.mp3"
+},
+"vieux": {
+"ar": "كبير في العمر",
+"file": "audio/tn-words/ce584ac70734.mp3"
+},
+"voici": {
+"ar": "هاو",
+"file": "audio/tn-words/5f275dd81a9a.mp3"
+},
+"c'est": {
+"ar": "هذا",
+"file": "audio/tn-words/f47b8cdc5931.mp3"
+},
+"mon mari": {
+"ar": "راجلي",
+"file": "audio/tn-words/89a1f0e87d8c.mp3"
+},
+"ma fille": {
+"ar": "بنتي",
+"file": "audio/tn-words/edbbc8c6930a.mp3"
+},
+"mes enfants": {
+"ar": "صغاري",
+"file": "audio/tn-words/8d24bc326d77.mp3"
+},
+"mariée": {
+"ar": "معرّسة",
+"file": "audio/tn-words/91bb0737da8e.mp3"
+},
+"la cuisine": {
+"ar": "الكوجينة",
+"file": "audio/tn-words/b007bd919ca5.mp3"
+},
+"la chambre": {
+"ar": "بيت النوم",
+"file": "audio/tn-words/20dc28ea2a5f.mp3"
+},
+"le salon": {
+"ar": "الصالون",
+"file": "audio/tn-words/91e76043a333.mp3"
+},
+"la salle de bain": {
+"ar": "بيت البانو",
+"file": "audio/tn-words/8f4c158369e8.mp3"
+},
+"les toilettes": {
+"ar": "بيت الراحة",
+"file": "audio/tn-words/6221bc6cb1ad.mp3"
+},
+"la porte": {
+"ar": "الباب",
+"file": "audio/tn-words/757a4fdcf238.mp3"
+},
+"la table": {
+"ar": "الطاولة",
+"file": "audio/tn-words/ad92e2928aa1.mp3"
+},
+"la chaise": {
+"ar": "الكرسي",
+"file": "audio/tn-words/8f0cf5b04246.mp3"
+},
+"le lit": {
+"ar": "الفرش",
+"file": "audio/tn-words/19b6fd187acf.mp3"
+},
+"l'armoire": {
+"ar": "الخزانة",
+"file": "audio/tn-words/d5834e9164f4.mp3"
+},
+"le canapé": {
+"ar": "الكنابي",
+"file": "audio/tn-words/6ccdaba0e29b.mp3"
+},
+"la fenêtre": {
+"ar": "الشبّاك",
+"file": "audio/tn-words/32c4ab4d9066.mp3"
+},
+"le frigo": {
+"ar": "الفريجيدار",
+"file": "audio/tn-words/23099f3eafb5.mp3"
+},
+"le four": {
+"ar": "الفرن",
+"file": "audio/tn-words/f9918880baac.mp3"
+},
+"l'assiette": {
+"ar": "الصحن",
+"file": "audio/tn-words/ebe4be68e76b.mp3"
+},
+"le verre": {
+"ar": "الكاس",
+"file": "audio/tn-words/5d4795e6589e.mp3"
+},
+"la casserole": {
+"ar": "الكسرونة",
+"file": "audio/tn-words/2c474cd581f1.mp3"
+},
+"le couteau": {
+"ar": "السكينة",
+"file": "audio/tn-words/0672533164c0.mp3"
+},
+"laver": {
+"ar": "نغسل",
+"file": "audio/tn-words/11f8ebc475c0.mp3"
+},
+"balayer": {
+"ar": "نشطب",
+"file": "audio/tn-words/66cfc146689b.mp3"
+},
+"ranger": {
+"ar": "نلمّ",
+"file": "audio/tn-words/e8126c64c348.mp3"
+},
+"le linge": {
+"ar": "الحوايج",
+"file": "audio/tn-words/cf7b09ab823b.mp3"
+},
+"la vaisselle": {
+"ar": "الماعون",
+"file": "audio/tn-words/9e63478da893.mp3"
+},
+"l'adresse": {
+"ar": "العنوان",
+"file": "audio/tn-words/2b18f18ebdf5.mp3"
+},
+"la rue": {
+"ar": "النهج",
+"file": "audio/tn-words/d5008dfc7862.mp3"
+},
+"le numéro": {
+"ar": "النومرو",
+"file": "audio/tn-words/4d850f587cc7.mp3"
+},
+"l'étage": {
+"ar": "الطابق",
+"file": "audio/tn-words/991cbe47a2f4.mp3"
+},
+"la boîte aux lettres": {
+"ar": "صندوق البريد",
+"file": "audio/tn-words/862e25e029fe.mp3"
+},
+"la clé": {
+"ar": "المفتاح",
+"file": "audio/tn-words/4274967d2dc0.mp3"
+},
+"entrez": {
+"ar": "أدخل",
+"file": "audio/tn-words/15d26a2c45b4.mp3"
+},
+"asseyez-vous": {
+"ar": "أقعد",
+"file": "audio/tn-words/bb858a0e979a.mp3"
+},
+"bienvenue": {
+"ar": "مرحبا",
+"file": "audio/tn-words/bb7c6de54ccd.mp3"
+},
+"les gâteaux": {
+"ar": "الحلو",
+"file": "audio/tn-words/1a6f9b711689.mp3"
+},
+"servez-vous": {
+"ar": "تفضّل",
+"file": "audio/tn-words/21b131105195.mp3"
+},
+"la pomme": {
+"ar": "التفاحة",
+"file": "audio/tn-words/b9831b532fd8.mp3"
+},
+"la banane": {
+"ar": "البنانة",
+"file": "audio/tn-words/0c2a6983e308.mp3"
+},
+"la tomate": {
+"ar": "الطماطم",
+"file": "audio/tn-words/0dda94272027.mp3"
+},
+"la pomme de terre": {
+"ar": "البطاطا",
+"file": "audio/tn-words/439ed754df33.mp3"
+},
+"l'oignon": {
+"ar": "البصل",
+"file": "audio/tn-words/bee4e02a90ea.mp3"
+},
+"la carotte": {
+"ar": "السفنارية",
+"file": "audio/tn-words/96033db1bc8f.mp3"
+},
+"le pain": {
+"ar": "الخبز",
+"file": "audio/tn-words/ddc880e86d09.mp3"
+},
+"la baguette": {
+"ar": "الباقات",
+"file": "audio/tn-words/ae0b1046cab7.mp3"
+},
+"le croissant": {
+"ar": "الكرواسون",
+"file": "audio/tn-words/31cf89656e4a.mp3"
+},
+"le gâteau": {
+"ar": "الڤاطو",
+"file": "audio/tn-words/c83eb9033beb.mp3"
+},
+"la boulangerie": {
+"ar": "الكوشة",
+"file": "audio/tn-words/003667c54932.mp3"
+},
+"deux": {
+"ar": "زوز",
+"file": "audio/tn-words/503c02f0c435.mp3"
+},
+"un euro": {
+"ar": "أورو واحد",
+"file": "audio/tn-words/62c75d6e1efb.mp3"
+},
+"combien": {
+"ar": "قدّاش",
+"file": "audio/tn-words/f3f28a3bd5f3.mp3"
+},
+"cher": {
+"ar": "غالي",
+"file": "audio/tn-words/e925fcaa4cc4.mp3"
+},
+"pas cher": {
+"ar": "موش غالي",
+"file": "audio/tn-words/e39ef0b5ae40.mp3"
+},
+"la monnaie": {
+"ar": "الصرف",
+"file": "audio/tn-words/ccc0020858b2.mp3"
+},
+"payer": {
+"ar": "نخلّص",
+"file": "audio/tn-words/63ef7a06389e.mp3"
+},
+"le lait": {
+"ar": "الحليب",
+"file": "audio/tn-words/9c745ee5bff5.mp3"
+},
+"les œufs": {
+"ar": "العظم",
+"file": "audio/tn-words/460ce9ed851b.mp3"
+},
+"le riz": {
+"ar": "الروز",
+"file": "audio/tn-words/f1f974b78a57.mp3"
+},
+"l'huile": {
+"ar": "الزيت",
+"file": "audio/tn-words/21370eb83992.mp3"
+},
+"le sucre": {
+"ar": "السكّر",
+"file": "audio/tn-words/97b738faee06.mp3"
+},
+"le chariot": {
+"ar": "الكرّوسة",
+"file": "audio/tn-words/c8e3fff11940.mp3"
+},
+"un kilo": {
+"ar": "كيلو",
+"file": "audio/tn-words/e48f1d6a5b68.mp3"
+},
+"un litre": {
+"ar": "لتر",
+"file": "audio/tn-words/029a9a07b0b7.mp3"
+},
+"un paquet": {
+"ar": "باكو",
+"file": "audio/tn-words/6a6f0bad966a.mp3"
+},
+"une bouteille": {
+"ar": "دبّوزة",
+"file": "audio/tn-words/18afff06f145.mp3"
+},
+"beaucoup": {
+"ar": "برشا",
+"file": "audio/tn-words/87538fd45489.mp3"
+},
+"la caisse": {
+"ar": "الكاسة",
+"file": "audio/tn-words/6fb5aef6b4c6.mp3"
+},
+"la carte": {
+"ar": "الكارطة",
+"file": "audio/tn-words/fdb2a19bccec.mp3"
+},
+"le ticket": {
+"ar": "التيكي",
+"file": "audio/tn-words/157672c63f65.mp3"
+},
+"le sac": {
+"ar": "الساك",
+"file": "audio/tn-words/3620d94e3f17.mp3"
+},
+"le code": {
+"ar": "الكود",
+"file": "audio/tn-words/e56d6a861458.mp3"
+},
+"la tête": {
+"ar": "الراس",
+"file": "audio/tn-words/918d731d9bf0.mp3"
+},
+"le ventre": {
+"ar": "الكرش",
+"file": "audio/tn-words/36c2da2cc461.mp3"
+},
+"le dos": {
+"ar": "الظهر",
+"file": "audio/tn-words/9e84c7724a34.mp3"
+},
+"le bras": {
+"ar": "الذراع",
+"file": "audio/tn-words/e8894777b239.mp3"
+},
+"la jambe": {
+"ar": "الساق",
+"file": "audio/tn-words/125c32b92153.mp3"
+},
+"le pied": {
+"ar": "القدم",
+"file": "audio/tn-words/985537d6bb17.mp3"
+},
+"les yeux": {
+"ar": "العينين",
+"file": "audio/tn-words/29dfced8102c.mp3"
+},
+"le nez": {
+"ar": "الخشم",
+"file": "audio/tn-words/a203e63230e7.mp3"
+},
+"la bouche": {
+"ar": "الفم",
+"file": "audio/tn-words/2cf227a32292.mp3"
+},
+"les dents": {
+"ar": "السنين",
+"file": "audio/tn-words/27c6584e4a4a.mp3"
+},
+"l'oreille": {
+"ar": "الوذن",
+"file": "audio/tn-words/45045df97c7f.mp3"
+},
+"la gorge": {
+"ar": "الڨرجومة",
+"file": "audio/tn-words/9c5962fb0b93.mp3"
+},
+"le médecin": {
+"ar": "الطبيب",
+"file": "audio/tn-words/f89c4cce7f67.mp3"
+},
+"le rendez-vous": {
+"ar": "الموعد",
+"file": "audio/tn-words/977ccab3794c.mp3"
+},
+"la fièvre": {
+"ar": "السخانة",
+"file": "audio/tn-words/c0b4cefa3d8b.mp3"
+},
+"la toux": {
+"ar": "الكحّة",
+"file": "audio/tn-words/c8ec024f45f4.mp3"
+},
+"l'ordonnance": {
+"ar": "الوصفة",
+"file": "audio/tn-words/865fb7372a15.mp3"
+},
+"la pharmacie": {
+"ar": "الفرمسيان",
+"file": "audio/tn-words/67fb63cab4f2.mp3"
+},
+"le médicament": {
+"ar": "الدواء",
+"file": "audio/tn-words/cdfd189cdf5f.mp3"
+},
+"le sirop": {
+"ar": "الشروب",
+"file": "audio/tn-words/8207d685849f.mp3"
+},
+"le comprimé": {
+"ar": "الكينة",
+"file": "audio/tn-words/3562dc382de9.mp3"
+},
+"matin": {
+"ar": "الصباح",
+"file": "audio/tn-words/b3fb555e1b27.mp3"
+},
+"soir": {
+"ar": "العشية",
+"file": "audio/tn-words/292c1dc60458.mp3"
+},
+"au secours": {
+"ar": "النجدة",
+"file": "audio/tn-words/29a6cf852ea4.mp3"
+},
+"l'ambulance": {
+"ar": "الإسعاف",
+"file": "audio/tn-words/05d24f4c8e38.mp3"
+},
+"le quinze": {
+"ar": "الخمستاش",
+"file": "audio/tn-words/113bab5a6590.mp3"
+},
+"l'hôpital": {
+"ar": "السبيطار",
+"file": "audio/tn-words/8a839f5356b2.mp3"
+},
+"vite": {
+"ar": "بالزربة",
+"file": "audio/tn-words/9907d3c4bf84.mp3"
+},
+"aidez-moi": {
+"ar": "عاونّي",
+"file": "audio/tn-words/db4b0f91cc0c.mp3"
+},
+"dormir": {
+"ar": "نرقد",
+"file": "audio/tn-words/fc5ed9f5c6ff.mp3"
+},
+"manger": {
+"ar": "ناكل",
+"file": "audio/tn-words/707a62b12254.mp3"
+},
+"boire": {
+"ar": "نشرب",
+"file": "audio/tn-words/6a3aec982109.mp3"
+},
+"marcher": {
+"ar": "نمشي",
+"file": "audio/tn-words/ea77cf019605.mp3"
+},
+"se reposer": {
+"ar": "نرتاح",
+"file": "audio/tn-words/ed7d1cb79a9e.mp3"
+},
+"guérie": {
+"ar": "برات",
+"file": "audio/tn-words/9705d6531c66.mp3"
+},
+"le bus": {
+"ar": "الكار",
+"file": "audio/tn-words/11d2f028bb2e.mp3"
+},
+"le métro": {
+"ar": "الميترو",
+"file": "audio/tn-words/bc4e7ca87e76.mp3"
+},
+"le train": {
+"ar": "التران",
+"file": "audio/tn-words/463bc91a7e2c.mp3"
+},
+"la voiture": {
+"ar": "الكرهبة",
+"file": "audio/tn-words/8a771de100c7.mp3"
+},
+"à pied": {
+"ar": "على ساقيّ",
+"file": "audio/tn-words/2eb9508206a9.mp3"
+},
+"le tram": {
+"ar": "التراموي",
+"file": "audio/tn-words/cb0daba9130d.mp3"
+},
+"à droite": {
+"ar": "على اليمين",
+"file": "audio/tn-words/0bb35c1738ff.mp3"
+},
+"à gauche": {
+"ar": "على اليسار",
+"file": "audio/tn-words/9fc634bffbf8.mp3"
+},
+"tout droit": {
+"ar": "طول",
+"file": "audio/tn-words/edd09a486e08.mp3"
+},
+"ici": {
+"ar": "هوني",
+"file": "audio/tn-words/084c402a1ca4.mp3"
+},
+"loin": {
+"ar": "بعيد",
+"file": "audio/tn-words/1b1f310fb9ba.mp3"
+},
+"près": {
+"ar": "قريب",
+"file": "audio/tn-words/42b333ad9039.mp3"
+},
+"la gare": {
+"ar": "المحطة",
+"file": "audio/tn-words/dc67611aab51.mp3"
+},
+"la poste": {
+"ar": "البوستة",
+"file": "audio/tn-words/c1a12d5d3578.mp3"
+},
+"la mairie": {
+"ar": "البلدية",
+"file": "audio/tn-words/6e0750f43bf5.mp3"
+},
+"l'école": {
+"ar": "المدرسة",
+"file": "audio/tn-words/3fe632e86b2e.mp3"
+},
+"le marché": {
+"ar": "السوق",
+"file": "audio/tn-words/9d24afee0f15.mp3"
+},
+"la banque": {
+"ar": "البنكة",
+"file": "audio/tn-words/5af2f4c82876.mp3"
+},
+"l'arrêt": {
+"ar": "البلاصة متاع الكار",
+"file": "audio/tn-words/3d77572d3830.mp3"
+},
+"monter": {
+"ar": "نطلع",
+"file": "audio/tn-words/8ef603665929.mp3"
+},
+"descendre": {
+"ar": "نهبط",
+"file": "audio/tn-words/478694af063d.mp3"
+},
+"le chauffeur": {
+"ar": "الشيفور",
+"file": "audio/tn-words/e2136e8938d1.mp3"
+},
+"la ligne": {
+"ar": "الخط",
+"file": "audio/tn-words/f5d238108542.mp3"
+},
+"le quai": {
+"ar": "الرصيف",
+"file": "audio/tn-words/ebdc3c67082c.mp3"
+},
+"le billet": {
+"ar": "التذكرة",
+"file": "audio/tn-words/3310c17ac4a7.mp3"
+},
+"le départ": {
+"ar": "الخروج",
+"file": "audio/tn-words/17b1e4b50553.mp3"
+},
+"l'arrivée": {
+"ar": "الوصول",
+"file": "audio/tn-words/8dfef98f0be4.mp3"
+},
+"en retard": {
+"ar": "متأخّر",
+"file": "audio/tn-words/5865d4b60b7f.mp3"
+},
+"la valise": {
+"ar": "الفاليجة",
+"file": "audio/tn-words/d4f659a65e4d.mp3"
+},
+"devant": {
+"ar": "قدّام",
+"file": "audio/tn-words/83ac1c4ef14a.mp3"
+},
+"derrière": {
+"ar": "تالي",
+"file": "audio/tn-words/274ca4ed2850.mp3"
+},
+"à côté de": {
+"ar": "بحذا",
+"file": "audio/tn-words/2ce05b1a8c4a.mp3"
+},
+"en face de": {
+"ar": "قبالة",
+"file": "audio/tn-words/4b932fa47b03.mp3"
+},
+"entre": {
+"ar": "بين",
+"file": "audio/tn-words/ed7ad1f65906.mp3"
+},
+"le plan": {
+"ar": "الخريطة",
+"file": "audio/tn-words/d611be795914.mp3"
+},
+"un": {
+"ar": "واحد",
+"file": "audio/tn-words/dd3bc42b2cbb.mp3"
+},
+"trois": {
+"ar": "ثلاثة",
+"file": "audio/tn-words/dff3ee8d7473.mp3"
+},
+"quatre": {
+"ar": "أربعة",
+"file": "audio/tn-words/1f411ddac746.mp3"
+},
+"cinq": {
+"ar": "خمسة",
+"file": "audio/tn-words/64a7f9da472c.mp3"
+},
+"six": {
+"ar": "ستة",
+"file": "audio/tn-words/bec9703f7a45.mp3"
+},
+"lundi": {
+"ar": "الإثنين",
+"file": "audio/tn-words/de23adaa61f1.mp3"
+},
+"mardi": {
+"ar": "الثلاثاء",
+"file": "audio/tn-words/912a883ea50f.mp3"
+},
+"mercredi": {
+"ar": "الإربعاء",
+"file": "audio/tn-words/a6bbc9bcd5c5.mp3"
+},
+"jeudi": {
+"ar": "الخميس",
+"file": "audio/tn-words/86bdcfaadb87.mp3"
+},
+"vendredi": {
+"ar": "الجمعة",
+"file": "audio/tn-words/851996c0dc98.mp3"
+},
+"samedi": {
+"ar": "السبت",
+"file": "audio/tn-words/785ee49b7e2b.mp3"
+},
+"une heure": {
+"ar": "ساعة",
+"file": "audio/tn-words/65c39932354a.mp3"
+},
+"midi": {
+"ar": "نص النهار",
+"file": "audio/tn-words/8a25185f3c55.mp3"
+},
+"minuit": {
+"ar": "نص الليل",
+"file": "audio/tn-words/c2db7a58315b.mp3"
+},
+"et demie": {
+"ar": "ونص",
+"file": "audio/tn-words/8097444cd8ff.mp3"
+},
+"le quart": {
+"ar": "الربع",
+"file": "audio/tn-words/791e4c34f922.mp3"
+},
+"quelle heure ?": {
+"ar": "قدّاش الوقت؟",
+"file": "audio/tn-words/4e29c19d262e.mp3"
+},
+"le matin": {
+"ar": "الصباح",
+"file": "audio/tn-words/9f84dd600766.mp3"
+},
+"l'après-midi": {
+"ar": "بعد الظهر",
+"file": "audio/tn-words/16df9bcb5558.mp3"
+},
+"le soir": {
+"ar": "العشية",
+"file": "audio/tn-words/cafa42710e51.mp3"
+},
+"la nuit": {
+"ar": "الليل",
+"file": "audio/tn-words/ff6ace8b266e.mp3"
+},
+"aujourd'hui": {
+"ar": "اليوم",
+"file": "audio/tn-words/6df94695625d.mp3"
+},
+"demain": {
+"ar": "غدوة",
+"file": "audio/tn-words/6a7d17c8588e.mp3"
+},
+"janvier": {
+"ar": "جانفي",
+"file": "audio/tn-words/2d1cc489cefd.mp3"
+},
+"avril": {
+"ar": "أفريل",
+"file": "audio/tn-words/a028c8828218.mp3"
+},
+"juillet": {
+"ar": "جويلية",
+"file": "audio/tn-words/10bdde9a4a70.mp3"
+},
+"octobre": {
+"ar": "أكتوبر",
+"file": "audio/tn-words/1a4f501b71d8.mp3"
+},
+"la date": {
+"ar": "التاريخ",
+"file": "audio/tn-words/76fea621ec39.mp3"
+},
+"le mois": {
+"ar": "الشهر",
+"file": "audio/tn-words/813f1558fd43.mp3"
+},
+"libre": {
+"ar": "فارغة",
+"file": "audio/tn-words/89c7d69834f9.mp3"
+},
+"occupée": {
+"ar": "مشغولة",
+"file": "audio/tn-words/f678123f7d6b.mp3"
+},
+"plus tard": {
+"ar": "مبعد",
+"file": "audio/tn-words/aca8937f5945.mp3"
+},
+"tôt": {
+"ar": "بكري",
+"file": "audio/tn-words/72988ef4dc0d.mp3"
+},
+"tard": {
+"ar": "مخّر",
+"file": "audio/tn-words/9473d93666ab.mp3"
+},
+"allô": {
+"ar": "آلو",
+"file": "audio/tn-words/35c7173306fe.mp3"
+},
+"le téléphone": {
+"ar": "التلفون",
+"file": "audio/tn-words/743e4952381a.mp3"
+},
+"appeler": {
+"ar": "نكلّم",
+"file": "audio/tn-words/3f9a6a9ae0e3.mp3"
+},
+"rappeler": {
+"ar": "نعاود نكلّم",
+"file": "audio/tn-words/0fd8e6e508eb.mp3"
+},
+"le message": {
+"ar": "الميساج",
+"file": "audio/tn-words/64c988bcb857.mp3"
+},
+"sept": {
+"ar": "سبعة",
+"file": "audio/tn-words/56b0df750d26.mp3"
+},
+"huit": {
+"ar": "ثمنية",
+"file": "audio/tn-words/8b84f324b370.mp3"
+},
+"neuf": {
+"ar": "تسعة",
+"file": "audio/tn-words/1371484d6f72.mp3"
+},
+"dix": {
+"ar": "عشرة",
+"file": "audio/tn-words/26ecab457b84.mp3"
+},
+"zéro": {
+"ar": "صفر",
+"file": "audio/tn-words/efc58ff149d0.mp3"
+},
+"mon numéro": {
+"ar": "النومرو متاعي",
+"file": "audio/tn-words/4a101417262c.mp3"
+},
+"prendre rendez-vous": {
+"ar": "ناخذ موعد",
+"file": "audio/tn-words/e487806e46e1.mp3"
+},
+"le secrétariat": {
+"ar": "السكريتاريا",
+"file": "audio/tn-words/05d3b7a8f339.mp3"
+},
+"disponible": {
+"ar": "موجود",
+"file": "audio/tn-words/b3bb81fede1c.mp3"
+},
+"annuler": {
+"ar": "نبطّل",
+"file": "audio/tn-words/aba4aeb26e7e.mp3"
+},
+"confirmer": {
+"ar": "نأكّد",
+"file": "audio/tn-words/51f1c7a01889.mp3"
+},
+"la semaine prochaine": {
+"ar": "الجمعة الجاية",
+"file": "audio/tn-words/eb67bbb1a0f9.mp3"
+},
+"la carte d'identité": {
+"ar": "بطاقة التعريف",
+"file": "audio/tn-words/7037116df326.mp3"
+},
+"le passeport": {
+"ar": "الباسبور",
+"file": "audio/tn-words/1e0f72d6087f.mp3"
+},
+"le formulaire": {
+"ar": "الورقة",
+"file": "audio/tn-words/0d3ffe1d4fb7.mp3"
+},
+"signer": {
+"ar": "نصحّح",
+"file": "audio/tn-words/b9dc7faeea7b.mp3"
+},
+"la photo": {
+"ar": "التصويرة",
+"file": "audio/tn-words/524b2f4a4f35.mp3"
+},
+"le dossier": {
+"ar": "الملف",
+"file": "audio/tn-words/f30e7927ace2.mp3"
+},
+"la lettre": {
+"ar": "الجواب",
+"file": "audio/tn-words/65ea8dec037b.mp3"
+},
+"le colis": {
+"ar": "الكولي",
+"file": "audio/tn-words/e2ba4592bcfd.mp3"
+},
+"le timbre": {
+"ar": "التانبر",
+"file": "audio/tn-words/757a1c7b427b.mp3"
+},
+"envoyer": {
+"ar": "نبعث",
+"file": "audio/tn-words/74004a08b255.mp3"
+},
+"retirer de l'argent": {
+"ar": "نسحب فلوس",
+"file": "audio/tn-words/1e9ce2ac02e1.mp3"
+},
+"le compte": {
+"ar": "الكونط",
+"file": "audio/tn-words/810b2104ed0a.mp3"
+},
+"aider": {
+"ar": "نعاون",
+"file": "audio/tn-words/938a17478ed3.mp3"
+},
+"expliquer": {
+"ar": "نفسّر",
+"file": "audio/tn-words/32756bdeda75.mp3"
+},
+"écrire": {
+"ar": "نكتب",
+"file": "audio/tn-words/ee40af5a7c59.mp3"
+},
+"lire": {
+"ar": "نقرا",
+"file": "audio/tn-words/64be944d6e0c.mp3"
+},
+"je ne sais pas": {
+"ar": "ما نعرفش",
+"file": "audio/tn-words/cb8e66206b31.mp3"
+},
+"un interprète": {
+"ar": "مترجم",
+"file": "audio/tn-words/d999508ba7ca.mp3"
+},
+"je me lève": {
+"ar": "نقوم من النوم",
+"file": "audio/tn-words/1ca22e2fc906.mp3"
+},
+"je prépare": {
+"ar": "نحضّر",
+"file": "audio/tn-words/ead3b440354f.mp3"
+},
+"j'accompagne": {
+"ar": "نوصّل",
+"file": "audio/tn-words/1e8a2e744125.mp3"
+},
+"je fais les courses": {
+"ar": "نقضي",
+"file": "audio/tn-words/cd0f09688b57.mp3"
+},
+"je me repose": {
+"ar": "نرتاح",
+"file": "audio/tn-words/3043b7ddd614.mp3"
+},
+"je dors": {
+"ar": "نرقد",
+"file": "audio/tn-words/f164901708cd.mp3"
+},
+"perdu": {
+"ar": "ضايع",
+"file": "audio/tn-words/200b8fa96634.mp3"
+},
+"en panne": {
+"ar": "طايح",
+"file": "audio/tn-words/7763dfbff760.mp3"
+},
+"oublié": {
+"ar": "نسيت",
+"file": "audio/tn-words/3bf858da0e2e.mp3"
+},
+"fermé": {
+"ar": "مسكّر",
+"file": "audio/tn-words/00d500e4987b.mp3"
+},
+"ouvert": {
+"ar": "محلول",
+"file": "audio/tn-words/a2eb2f895863.mp3"
+},
+"attendre": {
+"ar": "نستنّى",
+"file": "audio/tn-words/8dc27547a250.mp3"
+},
+"je pense": {
+"ar": "نظنّ",
+"file": "audio/tn-words/f72a2a72b307.mp3"
+},
+"c'est bien": {
+"ar": "باهي",
+"file": "audio/tn-words/c2d4a61e71c5.mp3"
+},
+"c'est difficile": {
+"ar": "صعيب",
+"file": "audio/tn-words/804d52fabdc1.mp3"
+},
+"c'est facile": {
+"ar": "ساهل",
+"file": "audio/tn-words/afc102ae8f70.mp3"
+},
+"je préfère": {
+"ar": "نحب أكثر",
+"file": "audio/tn-words/6602410a2df7.mp3"
+},
+"d'accord": {
+"ar": "مريڨل",
+"file": "audio/tn-words/8ca9661f3c5d.mp3"
+},
+"hier": {
+"ar": "البارح",
+"file": "audio/tn-words/00cc01ace9aa.mp3"
+},
+"j'ai mangé": {
+"ar": "كليت",
+"file": "audio/tn-words/03ee4794c825.mp3"
+},
+"je suis allée": {
+"ar": "مشيت",
+"file": "audio/tn-words/a98e0ead66c3.mp3"
+},
+"j'ai vu": {
+"ar": "ريت",
+"file": "audio/tn-words/8ae8dc3cbca5.mp3"
+},
+"j'ai parlé": {
+"ar": "حكيت",
+"file": "audio/tn-words/54a83effd4d0.mp3"
+},
+"c'était bien": {
+"ar": "كان باهي",
+"file": "audio/tn-words/b5a7ff89fda2.mp3"
+},
+"je peux": {
+"ar": "نجّم",
+"file": "audio/tn-words/b63026b10e13.mp3"
+},
+"toute seule": {
+"ar": "وحدي",
+"file": "audio/tn-words/de8b246ad345.mp3"
+},
+"je sais": {
+"ar": "نعرف",
+"file": "audio/tn-words/7799553ddb66.mp3"
+},
+"parler": {
+"ar": "نحكي",
+"file": "audio/tn-words/c1c0b23407c5.mp3"
+},
+"entrée": {
+"ar": "الدخول",
+"file": "audio/tn-words/90ad87338d53.mp3"
+},
+"sortie": {
+"ar": "الخروج",
+"file": "audio/tn-words/092ec58085ae.mp3"
+},
+"poussez": {
+"ar": "ادفع",
+"file": "audio/tn-words/b6fa209edf8b.mp3"
+},
+"tirez": {
+"ar": "جبد",
+"file": "audio/tn-words/7534b2e722ee.mp3"
+},
+"pharmacie": {
+"ar": "فرمسيان",
+"file": "audio/tn-words/ef21f1b60d4a.mp3"
+},
+"hôpital": {
+"ar": "سبيطار",
+"file": "audio/tn-words/544ee82fe7f1.mp3"
+},
+"urgences": {
+"ar": "الاستعجالي",
+"file": "audio/tn-words/946679bc22aa.mp3"
+},
+"poste": {
+"ar": "بوستة",
+"file": "audio/tn-words/a28abde6e5a8.mp3"
+},
+"mairie": {
+"ar": "بلدية",
+"file": "audio/tn-words/9be786b2bb18.mp3"
+},
+"école": {
+"ar": "مدرسة",
+"file": "audio/tn-words/cd843a96bfed.mp3"
+},
+"arrêt": {
+"ar": "بلاصة الكار",
+"file": "audio/tn-words/9cb72eb7778a.mp3"
+},
+"bus": {
+"ar": "كار",
+"file": "audio/tn-words/32c70cebf110.mp3"
+},
+"gare": {
+"ar": "محطة",
+"file": "audio/tn-words/6de535fecbba.mp3"
+},
+"quai": {
+"ar": "رصيف",
+"file": "audio/tn-words/eaa00c3de441.mp3"
+},
+"métro": {
+"ar": "ميترو",
+"file": "audio/tn-words/9295ea4ccdca.mp3"
+},
+"ligne": {
+"ar": "خط",
+"file": "audio/tn-words/a47313275a53.mp3"
+},
+"danger": {
+"ar": "خطر",
+"file": "audio/tn-words/222b3e11200d.mp3"
+},
+"interdit": {
+"ar": "ممنوع",
+"file": "audio/tn-words/0aec3f81b92e.mp3"
+},
+"toilettes": {
+"ar": "بيت الراحة",
+"file": "audio/tn-words/33493e49f8be.mp3"
+},
+"hommes": {
+"ar": "رجال",
+"file": "audio/tn-words/0e3ba01a70ab.mp3"
+},
+"femmes": {
+"ar": "نساء",
+"file": "audio/tn-words/ae755f1b7c55.mp3"
+},
+"caisse": {
+"ar": "كاسة",
+"file": "audio/tn-words/abecdd24c34f.mp3"
+},
+"deux euros": {
+"ar": "زوز أورو",
+"file": "audio/tn-words/ca5196209094.mp3"
+},
+"cinq euros": {
+"ar": "خمسة أورو",
+"file": "audio/tn-words/bfd32210b9a0.mp3"
+},
+"dix euros": {
+"ar": "عشرة أورو",
+"file": "audio/tn-words/bf166def6969.mp3"
+},
+"soldes": {
+"ar": "الصولد",
+"file": "audio/tn-words/504abc84977d.mp3"
+},
+"prix": {
+"ar": "السوم",
+"file": "audio/tn-words/9352ee4da552.mp3"
+},
+"les cheveux": {
+"ar": "الشعر",
+"file": "audio/tn-words/9234527f9b1d.mp3"
+},
+"la langue": {
+"ar": "اللسان",
+"file": "audio/tn-words/5ead9b3ed134.mp3"
+},
+"le cou": {
+"ar": "الرقبة",
+"file": "audio/tn-words/a72ddd5b0eee.mp3"
+},
+"l'épaule": {
+"ar": "الكتف",
+"file": "audio/tn-words/82a2739bc314.mp3"
+},
+"le coude": {
+"ar": "المرفق",
+"file": "audio/tn-words/4aabdfbdab85.mp3"
+},
+"la main": {
+"ar": "اليد",
+"file": "audio/tn-words/8e4ccc7f6411.mp3"
+},
+"le doigt": {
+"ar": "الصبع",
+"file": "audio/tn-words/fba033a35ad2.mp3"
+},
+"le genou": {
+"ar": "الركبة",
+"file": "audio/tn-words/e4869f932200.mp3"
+},
+"la cheville": {
+"ar": "الكعبة",
+"file": "audio/tn-words/85003b3e761c.mp3"
+},
+"le savon": {
+"ar": "الصابون",
+"file": "audio/tn-words/ea7a10f0647e.mp3"
+},
+"la brosse à dents": {
+"ar": "الشيتة متاع السنين",
+"file": "audio/tn-words/501632f01de3.mp3"
+},
+"le peigne": {
+"ar": "المشط",
+"file": "audio/tn-words/72fd24af7924.mp3"
+},
+"la douche": {
+"ar": "الدوش",
+"file": "audio/tn-words/ea0229949800.mp3"
+},
+"la serviette": {
+"ar": "المنشفة",
+"file": "audio/tn-words/ec0a28f82b91.mp3"
+},
+"le shampoing": {
+"ar": "الشامبوان",
+"file": "audio/tn-words/5554b3ec0093.mp3"
+},
+"le pantalon": {
+"ar": "السروال",
+"file": "audio/tn-words/88db48e3f517.mp3"
+},
+"la chemise": {
+"ar": "السورية",
+"file": "audio/tn-words/aa438356caef.mp3"
+},
+"le t-shirt": {
+"ar": "التيشورت",
+"file": "audio/tn-words/08dc939e5302.mp3"
+},
+"la robe": {
+"ar": "الروبة",
+"file": "audio/tn-words/b0581891b330.mp3"
+},
+"le pull": {
+"ar": "البول",
+"file": "audio/tn-words/d1659728c1fd.mp3"
+},
+"le short": {
+"ar": "الشورط",
+"file": "audio/tn-words/6eff55a28b84.mp3"
+},
+"les chaussures": {
+"ar": "الصبابط",
+"file": "audio/tn-words/4bf41f9be5db.mp3"
+},
+"les chaussettes": {
+"ar": "الكلسيطة",
+"file": "audio/tn-words/90a7e24f3a28.mp3"
+},
+"le chapeau": {
+"ar": "البرنيطة",
+"file": "audio/tn-words/1d613dae32ca.mp3"
+},
+"l'écharpe": {
+"ar": "الكاشكول",
+"file": "audio/tn-words/04120fa2ba05.mp3"
+},
+"les gants": {
+"ar": "الليڨات",
+"file": "audio/tn-words/7a89acdbe103.mp3"
+},
+"le manteau": {
+"ar": "المونطو",
+"file": "audio/tn-words/81b4e241b5cf.mp3"
+},
+"le bonnet": {
+"ar": "الكبّوس",
+"file": "audio/tn-words/2a8c0df7419a.mp3"
+},
+"le parapluie": {
+"ar": "المظلة",
+"file": "audio/tn-words/ba4b16fbaa3b.mp3"
+},
+"les lunettes de soleil": {
+"ar": "مناظر الشمس",
+"file": "audio/tn-words/00af47621b4f.mp3"
+},
+"les sandales": {
+"ar": "الصندالة",
+"file": "audio/tn-words/ecf9958a0fd2.mp3"
+},
+"le maillot de bain": {
+"ar": "المايو",
+"file": "audio/tn-words/2884f378303b.mp3"
+},
+"la taille": {
+"ar": "القياس",
+"file": "audio/tn-words/e8a8b5778d9a.mp3"
+},
+"essayer": {
+"ar": "نجرّب",
+"file": "audio/tn-words/73185db12b3c.mp3"
+},
+"la cabine": {
+"ar": "الكابين",
+"file": "audio/tn-words/920ce0fd2e26.mp3"
+},
+"trop grand": {
+"ar": "كبير برشا",
+"file": "audio/tn-words/1005e5b378e1.mp3"
+},
+"trop petit": {
+"ar": "صغير برشا",
+"file": "audio/tn-words/952436bf3062.mp3"
+},
+"la couleur": {
+"ar": "اللون",
+"file": "audio/tn-words/cfb41c815d66.mp3"
+},
+"contente": {
+"ar": "فرحانة",
+"file": "audio/tn-words/797589203593.mp3"
+},
+"triste": {
+"ar": "مقلّقة",
+"file": "audio/tn-words/f47590ee586a.mp3"
+},
+"en colère": {
+"ar": "متغشّشة",
+"file": "audio/tn-words/ead3e1e40685.mp3"
+},
+"surprise": {
+"ar": "مستغربة",
+"file": "audio/tn-words/63e76d7b9e50.mp3"
+},
+"heureuse": {
+"ar": "فرحانة برشا",
+"file": "audio/tn-words/6db7ed87d6a5.mp3"
+},
+"j'ai faim": {
+"ar": "جعت",
+"file": "audio/tn-words/0184cf2544f8.mp3"
+},
+"j'ai soif": {
+"ar": "عطشت",
+"file": "audio/tn-words/304a2ac91e65.mp3"
+},
+"j'ai froid": {
+"ar": "بردت",
+"file": "audio/tn-words/40dec4882ccc.mp3"
+},
+"j'ai chaud": {
+"ar": "سخنت",
+"file": "audio/tn-words/90e98b94684c.mp3"
+},
+"j'ai peur": {
+"ar": "خايفة",
+"file": "audio/tn-words/ae152dee8c24.mp3"
+},
+"j'ai sommeil": {
+"ar": "جاني النوم",
+"file": "audio/tn-words/ae58b2b1f9f1.mp3"
+},
+"ça ne va pas": {
+"ar": "موش لاباس",
+"file": "audio/tn-words/2b5d57acc774.mp3"
+},
+"inquiète": {
+"ar": "شاغلة بالي",
+"file": "audio/tn-words/e277c6f1ef47.mp3"
+},
+"calme": {
+"ar": "هادية",
+"file": "audio/tn-words/9ae14605d555.mp3"
+},
+"stressée": {
+"ar": "متوتّرة",
+"file": "audio/tn-words/c20308c24f0c.mp3"
+},
+"fière": {
+"ar": "فخورة",
+"file": "audio/tn-words/dc560015b9bd.mp3"
+},
+"j'adore": {
+"ar": "نموت على",
+"file": "audio/tn-words/031eb89457aa.mp3"
+},
+"pas d'accord": {
+"ar": "موش مريڨل",
+"file": "audio/tn-words/c28a33499a14.mp3"
+},
+"la télé": {
+"ar": "التلفزة",
+"file": "audio/tn-words/dfcde9b7196f.mp3"
+},
+"la télécommande": {
+"ar": "التيليكوموند",
+"file": "audio/tn-words/4e0d466ca398.mp3"
+},
+"la lampe": {
+"ar": "الضوء",
+"file": "audio/tn-words/d4be509fc7e3.mp3"
+},
+"le tapis": {
+"ar": "الزربية",
+"file": "audio/tn-words/31973001dd8b.mp3"
+},
+"le coussin": {
+"ar": "المخدّة",
+"file": "audio/tn-words/bf95bc670a7d.mp3"
+},
+"le rideau": {
+"ar": "الريدو",
+"file": "audio/tn-words/378d1a708b1c.mp3"
+},
+"la cuillère": {
+"ar": "المغرفة",
+"file": "audio/tn-words/9d8763654e25.mp3"
+},
+"la fourchette": {
+"ar": "الفرشيطة",
+"file": "audio/tn-words/a79ae4323794.mp3"
+},
+"la tasse": {
+"ar": "الطاسة",
+"file": "audio/tn-words/d453f47f2c3d.mp3"
+},
+"la poêle": {
+"ar": "الطاوة",
+"file": "audio/tn-words/d622631303a5.mp3"
+},
+"la bouilloire": {
+"ar": "البرّاد",
+"file": "audio/tn-words/be4422cfb7e8.mp3"
+},
+"le micro-ondes": {
+"ar": "الميكروند",
+"file": "audio/tn-words/727520eee393.mp3"
+},
+"le balai": {
+"ar": "المكنسة",
+"file": "audio/tn-words/debf40374d24.mp3"
+},
+"la serpillière": {
+"ar": "الخيشة",
+"file": "audio/tn-words/8aba8b3511b9.mp3"
+},
+"le seau": {
+"ar": "السطل",
+"file": "audio/tn-words/6a088818025f.mp3"
+},
+"l'aspirateur": {
+"ar": "الأسبيراتور",
+"file": "audio/tn-words/01a0abd90072.mp3"
+},
+"la machine à laver": {
+"ar": "الماكينة متاع الصابون",
+"file": "audio/tn-words/2ae7d9463b01.mp3"
+},
+"le fer à repasser": {
+"ar": "الحديدة متاع التسقيم",
+"file": "audio/tn-words/b7214b9d9e69.mp3"
+},
+"l'oreiller": {
+"ar": "المخدّة متاع الراس",
+"file": "audio/tn-words/ee4318a2c9ee.mp3"
+},
+"la couverture": {
+"ar": "الغطاء",
+"file": "audio/tn-words/1b994e817c0f.mp3"
+},
+"le drap": {
+"ar": "الملحفة",
+"file": "audio/tn-words/d215bb0d57b9.mp3"
+},
+"le réveil": {
+"ar": "المنبّه",
+"file": "audio/tn-words/e91f33fe64a6.mp3"
+},
+"le miroir": {
+"ar": "المراية",
+"file": "audio/tn-words/405cb7571534.mp3"
+},
+"la commode": {
+"ar": "الكومود",
+"file": "audio/tn-words/f695557bff1b.mp3"
+},
+"couper": {
+"ar": "نقصّ",
+"file": "audio/tn-words/7def8be7817b.mp3"
+},
+"éplucher": {
+"ar": "نقشّر",
+"file": "audio/tn-words/894a05c8ed08.mp3"
+},
+"mélanger": {
+"ar": "نخلط",
+"file": "audio/tn-words/4d02cb102151.mp3"
+},
+"faire cuire": {
+"ar": "نطيّب",
+"file": "audio/tn-words/3c966850eaa8.mp3"
+},
+"goûter": {
+"ar": "نذوق",
+"file": "audio/tn-words/475d36adbc73.mp3"
+},
+"laver les légumes": {
+"ar": "نغسل الخضرة",
+"file": "audio/tn-words/05d92e242b85.mp3"
+},
+"le bol": {
+"ar": "الزلافة",
+"file": "audio/tn-words/a4b8748502af.mp3"
+},
+"la passoire": {
+"ar": "المصفاية",
+"file": "audio/tn-words/b4601533f18a.mp3"
+},
+"la planche à découper": {
+"ar": "اللوحة متاع القصّان",
+"file": "audio/tn-words/d049f129d40c.mp3"
+},
+"l'évier": {
+"ar": "البالوعة",
+"file": "audio/tn-words/5528f1d49aa0.mp3"
+},
+"le robinet": {
+"ar": "الروبيني",
+"file": "audio/tn-words/75cc879da1af.mp3"
+},
+"la cuisinière": {
+"ar": "الطابونة متاع الغاز",
+"file": "audio/tn-words/84705b0e58a3.mp3"
+},
+"le sel": {
+"ar": "الملح",
+"file": "audio/tn-words/c30b6ac5c8f7.mp3"
+},
+"le poivre": {
+"ar": "الفلفل الأكحل",
+"file": "audio/tn-words/8b955aea6ed4.mp3"
+},
+"l'ail": {
+"ar": "الثوم",
+"file": "audio/tn-words/697958bae5dc.mp3"
+},
+"le citron": {
+"ar": "القارص",
+"file": "audio/tn-words/cfb684949f0d.mp3"
+},
+"le cumin": {
+"ar": "الكمون",
+"file": "audio/tn-words/97b7d3ce0afb.mp3"
+},
+"la harissa": {
+"ar": "الهريسة",
+"file": "audio/tn-words/5203573c352d.mp3"
+},
+"la semoule": {
+"ar": "السميد",
+"file": "audio/tn-words/65e02521796f.mp3"
+},
+"le poulet": {
+"ar": "الدجاج",
+"file": "audio/tn-words/e6e2b2c99c76.mp3"
+},
+"la viande": {
+"ar": "اللحم",
+"file": "audio/tn-words/025aee41638f.mp3"
+},
+"le poisson": {
+"ar": "الحوت",
+"file": "audio/tn-words/6e2aae30e17d.mp3"
+},
+"les pois chiches": {
+"ar": "الحمّص",
+"file": "audio/tn-words/fd250af95958.mp3"
+},
+"la sauce": {
+"ar": "الصلصة",
+"file": "audio/tn-words/fec5c99eaf65.mp3"
+},
+"le docteur": {
+"ar": "الطبيب",
+"file": "audio/tn-words/bdddc6f55308.mp3"
+},
+"le pompier": {
+"ar": "البومبيي",
+"file": "audio/tn-words/1aa13084d043.mp3"
+},
+"le policier": {
+"ar": "البوليس",
+"file": "audio/tn-words/bdc15a33aaf3.mp3"
+},
+"le boulanger": {
+"ar": "الخبّاز",
+"file": "audio/tn-words/e4dbbcc069d7.mp3"
+},
+"le professeur": {
+"ar": "المعلّم",
+"file": "audio/tn-words/e9b8388b1b4a.mp3"
+},
+"le facteur": {
+"ar": "الفاكتور",
+"file": "audio/tn-words/489a9f5b014b.mp3"
+},
+"le vendeur": {
+"ar": "البيّاع",
+"file": "audio/tn-words/b775af450a15.mp3"
+},
+"la coiffeuse": {
+"ar": "الحجّامة",
+"file": "audio/tn-words/4a6ded1d80d9.mp3"
+},
+"le cuisinier": {
+"ar": "الطبّاخ",
+"file": "audio/tn-words/fd6990964812.mp3"
+},
+"la caissière": {
+"ar": "الكاسيرة",
+"file": "audio/tn-words/de1526f1ad38.mp3"
+},
+"l'infirmière": {
+"ar": "الفرملية",
+"file": "audio/tn-words/d9868b7dc76e.mp3"
+},
+"le fermier": {
+"ar": "الفلاّح",
+"file": "audio/tn-words/8cf3406cea37.mp3"
+},
+"le juge": {
+"ar": "القاضي",
+"file": "audio/tn-words/b5a5857a652d.mp3"
+},
+"l'artiste": {
+"ar": "الفنّان",
+"file": "audio/tn-words/c9ac166feea2.mp3"
+},
+"le chanteur": {
+"ar": "المغنّي",
+"file": "audio/tn-words/d00be9689f83.mp3"
+},
+"le mécanicien": {
+"ar": "الميكانيسيان",
+"file": "audio/tn-words/22f88dcea6c8.mp3"
+},
+"la couturière": {
+"ar": "الخيّاطة",
+"file": "audio/tn-words/e6f128942740.mp3"
+},
+"travailler": {
+"ar": "نخدم",
+"file": "audio/tn-words/faa00b144e19.mp3"
+},
+"le travail": {
+"ar": "الخدمة",
+"file": "audio/tn-words/bea1a5ffa9e5.mp3"
+},
+"chercher du travail": {
+"ar": "نلوّج على خدمة",
+"file": "audio/tn-words/a3ef8a2b7724.mp3"
+},
+"une formation": {
+"ar": "تكوين",
+"file": "audio/tn-words/1f4e8bcedf81.mp3"
+},
+"un CV": {
+"ar": "سي في",
+"file": "audio/tn-words/86ca74266d61.mp3"
+},
+"un entretien": {
+"ar": "مقابلة خدمة",
+"file": "audio/tn-words/c48907d86e14.mp3"
+},
+"le chat": {
+"ar": "القطّوس",
+"file": "audio/tn-words/281b6d7d1b74.mp3"
+},
+"le chien": {
+"ar": "الكلب",
+"file": "audio/tn-words/bae779aa28b9.mp3"
+},
+"le poisson rouge": {
+"ar": "الحوتة الحمراء",
+"file": "audio/tn-words/810dab317849.mp3"
+},
+"l'oiseau": {
+"ar": "العصفور",
+"file": "audio/tn-words/4dba66e90caf.mp3"
+},
+"le lapin": {
+"ar": "الأرنب",
+"file": "audio/tn-words/ed4ad742d639.mp3"
+},
+"le hamster": {
+"ar": "الهامستر",
+"file": "audio/tn-words/e45781336e3a.mp3"
+},
+"la vache": {
+"ar": "البقرة",
+"file": "audio/tn-words/8d4f4c7caaea.mp3"
+},
+"le mouton": {
+"ar": "العلّوش",
+"file": "audio/tn-words/5ff0f2a4e1a4.mp3"
+},
+"la chèvre": {
+"ar": "المعزة",
+"file": "audio/tn-words/d94502f21124.mp3"
+},
+"la poule": {
+"ar": "الدجاجة",
+"file": "audio/tn-words/ab447c8662b9.mp3"
+},
+"le cheval": {
+"ar": "العود",
+"file": "audio/tn-words/568cb3937a20.mp3"
+},
+"l'âne": {
+"ar": "الحمار",
+"file": "audio/tn-words/35dd0289f0d8.mp3"
+},
+"nourrir": {
+"ar": "نوكّل",
+"file": "audio/tn-words/c6bb48405770.mp3"
+},
+"les croquettes": {
+"ar": "الكروكات",
+"file": "audio/tn-words/796e6a575d76.mp3"
+},
+"la laisse": {
+"ar": "الحبل متاع الكلب",
+"file": "audio/tn-words/d85573edbd99.mp3"
+},
+"promener le chien": {
+"ar": "نحوّس بالكلب",
+"file": "audio/tn-words/7de669f46e84.mp3"
+},
+"caresser": {
+"ar": "نمسّح عليه",
+"file": "audio/tn-words/3f382ade080b.mp3"
+},
+"le vétérinaire": {
+"ar": "البيطري",
+"file": "audio/tn-words/6ee144efd367.mp3"
+},
+"le chaton": {
+"ar": "القطّوس الصغير",
+"file": "audio/tn-words/88e175486438.mp3"
+},
+"le chiot": {
+"ar": "الكلب الصغير",
+"file": "audio/tn-words/d1c9e5e43aee.mp3"
+},
+"le poussin": {
+"ar": "الفلّوس",
+"file": "audio/tn-words/d133b8159fd1.mp3"
+},
+"l'agneau": {
+"ar": "العلّوش الصغير",
+"file": "audio/tn-words/e50d4f86dc89.mp3"
+},
+"il miaule": {
+"ar": "يميّو",
+"file": "audio/tn-words/541484eb1d74.mp3"
+},
+"il aboie": {
+"ar": "ينبح",
+"file": "audio/tn-words/12c89c468ce2.mp3"
+},
+"une pièce": {
+"ar": "فرنك",
+"file": "audio/tn-words/d4d6d619785b.mp3"
+},
+"un billet": {
+"ar": "ورقة فلوس",
+"file": "audio/tn-words/4b72134eb40f.mp3"
+},
+"un centime": {
+"ar": "سانتيم",
+"file": "audio/tn-words/5846d68aad87.mp3"
+},
+"le porte-monnaie": {
+"ar": "البزطام",
+"file": "audio/tn-words/909bb26d27b4.mp3"
+},
+"la carte bancaire": {
+"ar": "الكارطة البنكية",
+"file": "audio/tn-words/8ae7dccb3f81.mp3"
+},
+"l'argent": {
+"ar": "الفلوس",
+"file": "audio/tn-words/2bb9f7970208.mp3"
+},
+"le prix": {
+"ar": "السوم",
+"file": "audio/tn-words/8008914bf6cf.mp3"
+},
+"c'est cher": {
+"ar": "غالي",
+"file": "audio/tn-words/53878b8f627d.mp3"
+},
+"ce n'est pas cher": {
+"ar": "موش غالي",
+"file": "audio/tn-words/49fdc6f32849.mp3"
+},
+"le ticket de caisse": {
+"ar": "التيكي متاع الكاسة",
+"file": "audio/tn-words/200ddf75d111.mp3"
+},
+"le distributeur": {
+"ar": "الموزّع متاع الفلوس",
+"file": "audio/tn-words/8a34cdbffd42.mp3"
+},
+"le conseiller": {
+"ar": "المستشار في البنك",
+"file": "audio/tn-words/45c2fa724a85.mp3"
+},
+"économiser": {
+"ar": "نلمّ الفلوس",
+"file": "audio/tn-words/21c14d21dc9f.mp3"
+},
+"dépenser": {
+"ar": "نصرف",
+"file": "audio/tn-words/56c62e007c4a.mp3"
+},
+"la facture": {
+"ar": "الفاتورة",
+"file": "audio/tn-words/e555137fc94e.mp3"
+},
+"le loyer": {
+"ar": "الكراء",
+"file": "audio/tn-words/0477b0300db5.mp3"
+},
+"les courses": {
+"ar": "القضية",
+"file": "audio/tn-words/9d64aa8f5dd5.mp3"
+},
+"le budget": {
+"ar": "الميزانية",
+"file": "audio/tn-words/7b19acfa9e45.mp3"
+},
+"au centre": {
+"ar": "في الوسط",
+"file": "audio/tn-words/7e4824c68932.mp3"
+},
+"en haut": {
+"ar": "الفوق",
+"file": "audio/tn-words/d172348f8077.mp3"
+},
+"en bas": {
+"ar": "اللوطا",
+"file": "audio/tn-words/4577cedc1caa.mp3"
+},
+"sur": {
+"ar": "على",
+"file": "audio/tn-words/3d54fd66df56.mp3"
+},
+"sous": {
+"ar": "تحت",
+"file": "audio/tn-words/c42f1b72ae17.mp3"
+},
+"au-dessus": {
+"ar": "فوق",
+"file": "audio/tn-words/12cc25025419.mp3"
+},
+"en dessous": {
+"ar": "من تحت",
+"file": "audio/tn-words/dd1f4cef74cc.mp3"
+},
+"dans": {
+"ar": "في",
+"file": "audio/tn-words/d2c149c49f47.mp3"
+},
+"près de": {
+"ar": "قريب من",
+"file": "audio/tn-words/6ecffa5a4fc9.mp3"
+},
+"loin de": {
+"ar": "بعيد على",
+"file": "audio/tn-words/fbd0b3f6cbbe.mp3"
+},
+"vers": {
+"ar": "لجهة",
+"file": "audio/tn-words/b5dae048a6a0.mp3"
+},
+"jusqu'à": {
+"ar": "حتّى لـ",
+"file": "audio/tn-words/269b13e98da5.mp3"
+},
+"traverser": {
+"ar": "نقطع",
+"file": "audio/tn-words/a997877693ad.mp3"
+},
+"tourner": {
+"ar": "ندور",
+"file": "audio/tn-words/639cb145f813.mp3"
+},
+"continuer": {
+"ar": "نكمّل",
+"file": "audio/tn-words/26de07301694.mp3"
+},
+"s'arrêter": {
+"ar": "نوقف",
+"file": "audio/tn-words/4f351954e05a.mp3"
+},
+"Tu rencontres ta nouvelle voisine dans l'escalier.": {
+"ar": "تتلاقى مع جارتك الجديدة في الدروج.",
+"file": "audio/tn-words/c112a1346bd2.mp3"
+},
+"Bonjour ! Je suis votre nouvelle voisine.": {
+"ar": "صباح الخير! أنا جارتك الجديدة.",
+"file": "audio/tn-words/ababce202c82.mp3"
+},
+"Bonjour ! Bienvenue.": {
+"ar": "صباح الخير! مرحبا بيك.",
+"file": "audio/tn-words/f8f4d4c6a2a0.mp3"
+},
+"Je m'appelle Claire. Et vous ?": {
+"ar": "أنا اسمي كلير. وإنتي؟",
+"file": "audio/tn-words/9852c8bf6ec8.mp3"
+},
+"Je m'appelle Sondes.": {
+"ar": "أنا اسمي سندس.",
+"file": "audio/tn-words/1b13179d861e.mp3"
+},
+"Enchantée, Sondes. Bonne journée !": {
+"ar": "متشرّفة، سندس. نهارك زين!",
+"file": "audio/tn-words/85dd8096d718.mp3"
+},
+"Merci, bonne journée !": {
+"ar": "يعيشك، نهارك زين!",
+"file": "audio/tn-words/8ed8256b51f2.mp3"
+},
+"Tu attends ton enfant devant l'école. Une maman te parle.": {
+"ar": "تستنّى في وليدك قدّام المكتب. أمّ تحكي معاك.",
+"file": "audio/tn-words/e1c949948f45.mp3"
+},
+"Bonjour ! Vous êtes la maman de qui ?": {
+"ar": "صباح الخير! إنتي أمّ شكون؟",
+"file": "audio/tn-words/3fa248875d5e.mp3"
+},
+"Je suis la maman de Yanis.": {
+"ar": "أنا أمّ يانيس.",
+"file": "audio/tn-words/fd0478aed58f.mp3"
+},
+"Vous êtes d'où ?": {
+"ar": "إنتي منين؟",
+"file": "audio/tn-words/a9542044cbef.mp3"
+},
+"Je viens de Tunisie.": {
+"ar": "أنا جاية من تونس.",
+"file": "audio/tn-words/8fcf2f77b30b.mp3"
+},
+"Vous habitez près d'ici ?": {
+"ar": "تسكني قريب من هنا؟",
+"file": "audio/tn-words/b2901f9a0ce5.mp3"
+},
+"Oui, j'habite à côté.": {
+"ar": "إيه، نسكن قريب.",
+"file": "audio/tn-words/d3291fa9f28e.mp3"
+},
+"Ton amie regarde les photos de ta famille.": {
+"ar": "صاحبتك تتفرّج في تصاور عايلتك.",
+"file": "audio/tn-words/a269222732f1.mp3"
+},
+"C'est qui, sur la photo ?": {
+"ar": "شكون هاذي في التصويرة؟",
+"file": "audio/tn-words/0f20075bf136.mp3"
+},
+"C'est ma maman.": {
+"ar": "هاذي أمّي.",
+"file": "audio/tn-words/ff93f7115312.mp3"
+},
+"Elle est belle ! Et le garçon ?": {
+"ar": "مزيانة! والولد؟",
+"file": "audio/tn-words/95cd23060b9a.mp3"
+},
+"C'est mon frère.": {
+"ar": "هذا خويا.",
+"file": "audio/tn-words/2e8caeb496d6.mp3"
+},
+"Il habite en France ?": {
+"ar": "يسكن في فرنسا؟",
+"file": "audio/tn-words/65d1f3f1b61e.mp3"
+},
+"Non, il habite en Tunisie.": {
+"ar": "لا، يسكن في تونس.",
+"file": "audio/tn-words/1d491a0b5f1b.mp3"
+},
+"Ton amie vient chez toi pour la première fois.": {
+"ar": "صاحبتك جاية لدارك لأوّل مرّة.",
+"file": "audio/tn-words/18c9d2bb3add.mp3"
+},
+"Bonjour Sondes ! Ta maison est jolie.": {
+"ar": "عسلامة سندس! دارك مزيانة.",
+"file": "audio/tn-words/f43c0f205930.mp3"
+},
+"Merci ! Entre, s'il te plaît.": {
+"ar": "يعيشك! تفضّلي، ادخلي.",
+"file": "audio/tn-words/980dba17de23.mp3"
+},
+"Où sont les toilettes ?": {
+"ar": "وين بيت الراحة؟",
+"file": "audio/tn-words/d0b0e97c7907.mp3"
+},
+"Les toilettes sont à droite.": {
+"ar": "بيت الراحة على اليمين.",
+"file": "audio/tn-words/c48636f72a15.mp3"
+},
+"Merci. Et la cuisine ?": {
+"ar": "يعيشك. والكوجينة؟",
+"file": "audio/tn-words/fd506003a348.mp3"
+},
+"La cuisine est ici.": {
+"ar": "الكوجينة هوني.",
+"file": "audio/tn-words/a240224b1069.mp3"
+},
+"Tu achètes des légumes au marché.": {
+"ar": "تشري في الخضرة في السوق.",
+"file": "audio/tn-words/0cc4f4423c35.mp3"
+},
+"Bonjour madame, vous désirez ?": {
+"ar": "صباح الخير مدام، آش تحبّي؟",
+"file": "audio/tn-words/abbf3f64bd82.mp3"
+},
+"Un kilo de tomates, s'il vous plaît.": {
+"ar": "كيلو طماطم، يعيشك.",
+"file": "audio/tn-words/cbd15cadf243.mp3"
+},
+"Voilà. Et avec ça ?": {
+"ar": "هاو. وزيد؟",
+"file": "audio/tn-words/2c3aca28acad.mp3"
+},
+"C'est tout. Combien ça coûte ?": {
+"ar": "هذا كل شي. قدّاش؟",
+"file": "audio/tn-words/6e252457229f.mp3"
+},
+"Deux euros, s'il vous plaît.": {
+"ar": "زوز أورو، يعيشك.",
+"file": "audio/tn-words/0a6c0164810a.mp3"
+},
+"Voilà. Merci, au revoir !": {
+"ar": "هاو. يعيشك، بالسلامة!",
+"file": "audio/tn-words/90dcb2d02c66.mp3"
+},
+"Tu es malade. Tu vas chez le médecin.": {
+"ar": "إنتي مريضة. مشيتي للطبيب.",
+"file": "audio/tn-words/f38ec85ba2af.mp3"
+},
+"Bonjour madame. Qu'est-ce qui ne va pas ?": {
+"ar": "صباح الخير مدام. آش بيك؟",
+"file": "audio/tn-words/5b21b6b3d579.mp3"
+},
+"J'ai mal à la tête.": {
+"ar": "راسي يوجعني.",
+"file": "audio/tn-words/a490b2399ac6.mp3"
+},
+"Depuis quand ?": {
+"ar": "من وقتاش؟",
+"file": "audio/tn-words/e644e007d1a5.mp3"
+},
+"Depuis deux jours.": {
+"ar": "من نهارين.",
+"file": "audio/tn-words/8d4c45d77a6c.mp3"
+},
+"Vous avez de la fièvre ?": {
+"ar": "عندك السخانة؟",
+"file": "audio/tn-words/f5a6889f7ca3.mp3"
+},
+"Oui, un peu.": {
+"ar": "إيه، شويّة.",
+"file": "audio/tn-words/1bcdec28493b.mp3"
+},
+"Tu prends le bus pour aller à la gare.": {
+"ar": "تركب في الكار باش تمشي للمحطّة.",
+"file": "audio/tn-words/f345f3f7636a.mp3"
+},
+"Bonjour, votre ticket, s'il vous plaît.": {
+"ar": "صباح الخير، التيكي متاعك يعيشك.",
+"file": "audio/tn-words/aa32d3b2beb0.mp3"
+},
+"Voilà mon ticket.": {
+"ar": "هاو التيكي متاعي.",
+"file": "audio/tn-words/dc497efaa07e.mp3"
+},
+"Merci. Vous allez où ?": {
+"ar": "يعيشك. وين ماشية؟",
+"file": "audio/tn-words/5b67cbdf8a89.mp3"
+},
+"Je vais à la gare.": {
+"ar": "ماشية للمحطّة.",
+"file": "audio/tn-words/a0b278777199.mp3"
+},
+"C'est le prochain arrêt.": {
+"ar": "هي المحطّة الجاية.",
+"file": "audio/tn-words/06be47676be8.mp3"
+},
+"Merci beaucoup !": {
+"ar": "يعيشك برشا!",
+"file": "audio/tn-words/82367858d3bd.mp3"
+},
+"Tu téléphones pour prendre rendez-vous chez la coiffeuse.": {
+"ar": "تطلب باش تاخو موعد عند الحجّامة.",
+"file": "audio/tn-words/bcc6932ddf39.mp3"
+},
+"Bonjour, le salon de coiffure, j'écoute.": {
+"ar": "صباح الخير، صالون الحجامة، نسمع فيك.",
+"file": "audio/tn-words/68f3574b3e5c.mp3"
+},
+"Bonjour, je voudrais un rendez-vous.": {
+"ar": "صباح الخير، نحبّ موعد.",
+"file": "audio/tn-words/7b05dc6b18f9.mp3"
+},
+"Quel jour ?": {
+"ar": "آما نهار؟",
+"file": "audio/tn-words/31e18176c36d.mp3"
+},
+"Mardi, s'il vous plaît.": {
+"ar": "نهار الثلاثاء، يعيشك.",
+"file": "audio/tn-words/5003a9927af6.mp3"
+},
+"Mardi à dix heures, ça va ?": {
+"ar": "الثلاثاء على العشرة، يصلح؟",
+"file": "audio/tn-words/5b49411f95ab.mp3"
+},
+"Oui, dix heures, c'est bien.": {
+"ar": "إيه، العشرة، باهي.",
+"file": "audio/tn-words/297c20eedb35.mp3"
+},
+"Ton enfant est malade. Tu téléphones à l'école.": {
+"ar": "وليدك مريض. تطلب للمكتب.",
+"file": "audio/tn-words/606fc779f433.mp3"
+},
+"Allô, ici l'école, bonjour.": {
+"ar": "آلو، هوني المكتب، صباح الخير.",
+"file": "audio/tn-words/76a96b38e6cd.mp3"
+},
+"Bonjour, je suis la maman de Yanis.": {
+"ar": "صباح الخير، أنا أمّ يانيس.",
+"file": "audio/tn-words/90ec615873da.mp3"
+},
+"Oui, madame, je vous écoute.": {
+"ar": "إيه مدام، نسمع فيك.",
+"file": "audio/tn-words/dcf73bb479f0.mp3"
+},
+"Mon fils est malade aujourd'hui.": {
+"ar": "وليدي مريض اليوم.",
+"file": "audio/tn-words/e1df40a1e0f0.mp3"
+},
+"D'accord. Il reste à la maison ?": {
+"ar": "باهي. يقعد في الدار؟",
+"file": "audio/tn-words/6c48ff4254bd.mp3"
+},
+"Oui, il reste à la maison.": {
+"ar": "إيه، يقعد في الدار.",
+"file": "audio/tn-words/b95bed8009c9.mp3"
+},
+"Tu t'inscris à un cours de français dans une association.": {
+"ar": "تتسجّل في كور فرنسيس في جمعيّة.",
+"file": "audio/tn-words/8bd86fde63e6.mp3"
+},
+"Bonjour ! Comment vous appelez-vous ?": {
+"ar": "صباح الخير! شنوّة اسمك؟",
+"file": "audio/tn-words/2040440cd58d.mp3"
+},
+"Vous venez d'où ?": {
+"ar": "إنتي منين؟",
+"file": "audio/tn-words/7e868a3652b9.mp3"
+},
+"Pourquoi voulez-vous apprendre le français ?": {
+"ar": "علاش تحبّي تتعلّمي الفرنسيس؟",
+"file": "audio/tn-words/e8e6c7d9f3fe.mp3"
+},
+"Pour parler avec les gens.": {
+"ar": "باش نحكي مع الناس.",
+"file": "audio/tn-words/1d186cfdcadd.mp3"
+},
+"Tu cherches la pharmacie dans la rue.": {
+"ar": "تلوّج على الفرمسيّة في الشارع.",
+"file": "audio/tn-words/fb12ff5871f4.mp3"
+},
+"Bonjour, je peux vous aider ?": {
+"ar": "صباح الخير، نجّم نعاونك؟",
+"file": "audio/tn-words/70c09bd347ea.mp3"
+},
+"Oui. Où est la pharmacie ?": {
+"ar": "إيه. وين الفرمسيّة؟",
+"file": "audio/tn-words/835c25ac908b.mp3"
+},
+"Allez tout droit, puis à gauche.": {
+"ar": "امشي طول، من بعد على اليسار.",
+"file": "audio/tn-words/299b42ed6969.mp3"
+},
+"Tout droit, puis à gauche. Merci !": {
+"ar": "طول، من بعد على اليسار. يعيشك!",
+"file": "audio/tn-words/81a55939e724.mp3"
+},
+"La pharmacie est à côté de la banque.": {
+"ar": "الفرمسيّة بحذا البنك.",
+"file": "audio/tn-words/6c70054421ec.mp3"
+},
+"D'accord, merci beaucoup !": {
+"ar": "باهي، يعيشك برشا!",
+"file": "audio/tn-words/8eb240966142.mp3"
+},
+"Tu as mal au genou. Tu vas à la pharmacie.": {
+"ar": "ركبتك توجع فيك. مشيتي للفرمسيّة.",
+"file": "audio/tn-words/bed2e0d8ae60.mp3"
+},
+"Bonjour madame, qu'est-ce que je peux faire pour vous ?": {
+"ar": "صباح الخير مدام، آش نجّم نعملّك؟",
+"file": "audio/tn-words/f476a91b1570.mp3"
+},
+"J'ai mal au genou.": {
+"ar": "ركبتي توجعني.",
+"file": "audio/tn-words/ab769fed1158.mp3"
+},
+"Vous êtes tombée ?": {
+"ar": "طحتي؟",
+"file": "audio/tn-words/085a2d8f502c.mp3"
+},
+"Oui, hier.": {
+"ar": "إيه، البارح.",
+"file": "audio/tn-words/cd6c3febd3a1.mp3"
+},
+"Voici une crème. Deux fois par jour.": {
+"ar": "هاو كريمة. مرّتين في النهار.",
+"file": "audio/tn-words/969e7ddf8b52.mp3"
+},
+"Merci, deux fois par jour.": {
+"ar": "يعيشك، مرّتين في النهار.",
+"file": "audio/tn-words/884a8a455720.mp3"
+},
+"Tu veux acheter un manteau pour l'hiver.": {
+"ar": "تحبّي تشري مونطو للشتاء.",
+"file": "audio/tn-words/5a9a64e27d94.mp3"
+},
+"Bonjour, vous cherchez quelque chose ?": {
+"ar": "صباح الخير، تلوّجي على حاجة؟",
+"file": "audio/tn-words/e3ff7dc9adff.mp3"
+},
+"Je cherche un manteau.": {
+"ar": "نلوّج على مونطو.",
+"file": "audio/tn-words/61063f214e33.mp3"
+},
+"Quelle taille ?": {
+"ar": "آما قياس؟",
+"file": "audio/tn-words/fc376e0d25f3.mp3"
+},
+"Taille quarante, s'il vous plaît.": {
+"ar": "قياس أربعين، يعيشك.",
+"file": "audio/tn-words/251bbdd63aaf.mp3"
+},
+"Voilà. La cabine est là-bas.": {
+"ar": "هاو. الكابين غادي.",
+"file": "audio/tn-words/ed85738d361d.mp3"
+},
+"Merci, je vais l'essayer.": {
+"ar": "يعيشك، باش نجرّبو.",
+"file": "audio/tn-words/743773b5702e.mp3"
+},
+"Ton amie te trouve triste. Elle te pose des questions.": {
+"ar": "صاحبتك لقاتك حزينة. تسألك.",
+"file": "audio/tn-words/00d42da52576.mp3"
+},
+"Sondes, ça va ? Tu as l'air triste.": {
+"ar": "سندس، لاباس؟ تبان حزينة.",
+"file": "audio/tn-words/25a3bc6ff2ba.mp3"
+},
+"Non, ça ne va pas. Je suis fatiguée.": {
+"ar": "لا، موش لاباس. أنا عيّانة.",
+"file": "audio/tn-words/3f231b3fff72.mp3"
+},
+"Tu as bien dormi ?": {
+"ar": "رقدتي مليح؟",
+"file": "audio/tn-words/a02704d7ed3a.mp3"
+},
+"Non, j'ai mal dormi.": {
+"ar": "لا، ما رقدتش مليح.",
+"file": "audio/tn-words/bc1e16db58d5.mp3"
+},
+"Viens, on boit un thé ensemble.": {
+"ar": "إيجا، نشربو تاي مع بعضنا.",
+"file": "audio/tn-words/e4562b28d6cb.mp3"
+},
+"Merci, tu es gentille.": {
+"ar": "يعيشك، قلبك طيّب.",
+"file": "audio/tn-words/bf58c934d15e.mp3"
+},
+"Ton fils cherche des objets dans la maison.": {
+"ar": "وليدك يلوّج على حوايج في الدار.",
+"file": "audio/tn-words/32e6bb1b78b9.mp3"
+},
+"Maman, où est la télécommande ?": {
+"ar": "ماما، وين التيليكوموند؟",
+"file": "audio/tn-words/94fd7f9da98f.mp3"
+},
+"Elle est sur le canapé.": {
+"ar": "راهي على الكنابي.",
+"file": "audio/tn-words/71b0876e5388.mp3"
+},
+"Je peux allumer la lampe ?": {
+"ar": "نجّم نشعل الضو؟",
+"file": "audio/tn-words/9333f6d5097c.mp3"
+},
+"Oui, la lampe est à côté de la télé.": {
+"ar": "إيه، الضو بحذا التلفزة.",
+"file": "audio/tn-words/d6578450e06b.mp3"
+},
+"Maman, j'ai froid.": {
+"ar": "ماما، نحسّ بالبرد.",
+"file": "audio/tn-words/3c0cf90275a5.mp3"
+},
+"Prends la couverture.": {
+"ar": "خوذ الغطاء.",
+"file": "audio/tn-words/ee64161a1a7c.mp3"
+},
+"Ton amie vient cuisiner avec toi.": {
+"ar": "صاحبتك جاية تطيّب معاك.",
+"file": "audio/tn-words/8c4449d91f78.mp3"
+},
+"Qu'est-ce qu'on prépare aujourd'hui ?": {
+"ar": "آش باش نطيّبو اليوم؟",
+"file": "audio/tn-words/eac84362c2db.mp3"
+},
+"Un couscous au poulet.": {
+"ar": "كسكسي بالدجاج.",
+"file": "audio/tn-words/cd5df1ea9f89.mp3"
+},
+"Je peux t'aider ?": {
+"ar": "نجّم نعاونك؟",
+"file": "audio/tn-words/814726fc64f5.mp3"
+},
+"Oui, épluche les carottes.": {
+"ar": "إيه، قشّري الكرّوط.",
+"file": "audio/tn-words/6ed1651caff2.mp3"
+},
+"Je mets du sel ?": {
+"ar": "نحطّ الملح؟",
+"file": "audio/tn-words/20a4f90bbede.mp3"
+},
+"Oui, et un peu de harissa.": {
+"ar": "إيه، وشويّة هريسة.",
+"file": "audio/tn-words/cf5426ff4c7e.mp3"
+},
+"Tu vas à l'agence pour l'emploi. Une conseillère te parle.": {
+"ar": "مشيتي لمكتب التشغيل. مستشارة تحكي معاك.",
+"file": "audio/tn-words/15d6fa82bc90.mp3"
+},
+"Bonjour madame. Quel travail cherchez-vous ?": {
+"ar": "صباح الخير مدام. آما خدمة تلوّجي عليها؟",
+"file": "audio/tn-words/e484d8c1c701.mp3"
+},
+"Je cherche un travail dans la cuisine.": {
+"ar": "نلوّج على خدمة في الكوجينة.",
+"file": "audio/tn-words/fb396b87762d.mp3"
+},
+"Vous avez déjà travaillé ?": {
+"ar": "خدمتي قبل؟",
+"file": "audio/tn-words/42ba533b5c9b.mp3"
+},
+"Non, mais j'aime cuisiner.": {
+"ar": "لا، أما نحبّ نطيّب.",
+"file": "audio/tn-words/2a0ff5688819.mp3"
+},
+"Vous pouvez travailler le matin ?": {
+"ar": "تنجّمي تخدمي الصباح؟",
+"file": "audio/tn-words/8eda30b1ac2d.mp3"
+},
+"Oui, je peux travailler le matin.": {
+"ar": "إيه، نجّم نخدم الصباح.",
+"file": "audio/tn-words/71229b61a94a.mp3"
+},
+"Ta voisine part en vacances. Elle te demande de garder son chat.": {
+"ar": "جارتك ماشية في عطلة. طلبت منك تشدّي القطّوس متاعها.",
+"file": "audio/tn-words/13632a3da8ed.mp3"
+},
+"Sondes, tu peux garder mon chat ?": {
+"ar": "سندس، تنجّمي تشدّي القطّوس متاعي؟",
+"file": "audio/tn-words/eb714ec5a75f.mp3"
+},
+"Oui, bien sûr !": {
+"ar": "إيه، أكيد!",
+"file": "audio/tn-words/0d5b41b97154.mp3"
+},
+"Il mange deux fois par jour.": {
+"ar": "ياكل مرّتين في النهار.",
+"file": "audio/tn-words/f2ef5fd57c9b.mp3"
+},
+"D'accord, le matin et le soir.": {
+"ar": "باهي، الصباح والعشيّة.",
+"file": "audio/tn-words/4e34e9d91681.mp3"
+},
+"Merci beaucoup, tu es gentille !": {
+"ar": "يعيشك برشا، قلبك طيّب!",
+"file": "audio/tn-words/321100259b47.mp3"
+},
+"De rien. Bonnes vacances !": {
+"ar": "ما فمّا علاش. عطلة سعيدة!",
+"file": "audio/tn-words/17a2a33a8135.mp3"
+},
+"Tu fais les courses. Tu paies à la caisse.": {
+"ar": "تعمل في القضية. تخلّص في الكاسة.",
+"file": "audio/tn-words/fa06765a60ae.mp3"
+},
+"Bonjour ! Ça fait vingt-trois euros.": {
+"ar": "صباح الخير! هاذي ثلاثة وعشرين أورو.",
+"file": "audio/tn-words/2ef535fb203c.mp3"
+},
+"Voilà un billet de cinquante euros.": {
+"ar": "هاو ورقة خمسين أورو.",
+"file": "audio/tn-words/55d9f361b91c.mp3"
+},
+"Vous avez la carte du magasin ?": {
+"ar": "عندك الكارطة متاع المغازة؟",
+"file": "audio/tn-words/bff15761148a.mp3"
+},
+"Non, je n'ai pas la carte.": {
+"ar": "لا، ما عنديش الكارطة.",
+"file": "audio/tn-words/2341af0bcf34.mp3"
+},
+"Voilà votre monnaie : vingt-sept euros.": {
+"ar": "هاو الصرف متاعك: سبعة وعشرين أورو.",
+"file": "audio/tn-words/ed0f22a58d11.mp3"
+},
+"Merci. Le ticket, s'il vous plaît.": {
+"ar": "يعيشك. التيكي، يعيشك.",
+"file": "audio/tn-words/22314f0b3e8b.mp3"
+},
+"Ta fille cherche ses affaires dans la maison.": {
+"ar": "بنتك تلوّج على حوايجها في الدار.",
+"file": "audio/tn-words/64b841309fc9.mp3"
+},
+"Maman, où sont mes clés ?": {
+"ar": "ماما، وين المفاتح متاعي؟",
+"file": "audio/tn-words/070fe64f0057.mp3"
+},
+"Elles sont sur la table.": {
+"ar": "راهم على الطاولة.",
+"file": "audio/tn-words/b88806ed41f3.mp3"
+},
+"Et mon sac ?": {
+"ar": "والساك متاعي؟",
+"file": "audio/tn-words/d3cf6220ffb7.mp3"
+},
+"Il est sous la chaise.": {
+"ar": "راهو تحت الكرسي.",
+"file": "audio/tn-words/ec3ec7396465.mp3"
+},
+"Et mes chaussures ?": {
+"ar": "والصبابط متاعي؟",
+"file": "audio/tn-words/82b1053de25e.mp3"
+},
+"Elles sont à côté de la porte.": {
+"ar": "راهم بحذا الباب.",
+"file": "audio/tn-words/d3699c2f30d1.mp3"
+},
+"banane": {
+"ar": "بنانة",
+"file": "audio/tn-words/93ef5dde44b5.mp3"
+},
+"bébé": {
+"ar": "بيبي",
+"file": "audio/tn-words/bf3ccfa1706b.mp3"
+},
+"bol": {
+"ar": "زلافة",
+"file": "audio/tn-words/44b15b2b2080.mp3"
+},
+"moto": {
+"ar": "موتور",
+"file": "audio/tn-words/1f7f1c7a647c.mp3"
+},
+"mamie": {
+"ar": "جدّة",
+"file": "audio/tn-words/26cf6b5908e1.mp3"
+},
+"mur": {
+"ar": "حيط",
+"file": "audio/tn-words/119f494d5dbb.mp3"
+},
+"lune": {
+"ar": "قمرة",
+"file": "audio/tn-words/2f7d415329bf.mp3"
+},
+"lit": {
+"ar": "فرش",
+"file": "audio/tn-words/f12ecf748ae9.mp3"
+},
+"lama": {
+"ar": "لاما",
+"file": "audio/tn-words/7fe3c01c6cc5.mp3"
+},
+"pomme": {
+"ar": "تفّاحة",
+"file": "audio/tn-words/752c14ea195c.mp3"
+},
+"pile": {
+"ar": "بيلة",
+"file": "audio/tn-words/eb212bb2faee.mp3"
+},
+"tomate": {
+"ar": "طماطم",
+"file": "audio/tn-words/13f20098aaeb.mp3"
+},
+"télé": {
+"ar": "تلفزة",
+"file": "audio/tn-words/69e880938ef6.mp3"
+},
+"tulipe": {
+"ar": "توليب",
+"file": "audio/tn-words/1cb00c182bb5.mp3"
+},
+"salade": {
+"ar": "سلاطة",
+"file": "audio/tn-words/61c64adcb73e.mp3"
+},
+"sofa": {
+"ar": "كنابي",
+"file": "audio/tn-words/68e0dce54a9e.mp3"
+},
+"sac": {
+"ar": "ساك",
+"file": "audio/tn-words/05297834ce7e.mp3"
+},
+"riz": {
+"ar": "روز",
+"file": "audio/tn-words/6a55e7f2cf8a.mp3"
+},
+"robe": {
+"ar": "روبة",
+"file": "audio/tn-words/341b3b3bddab.mp3"
+},
+"radio": {
+"ar": "راديو",
+"file": "audio/tn-words/d432c3525b9d.mp3"
+},
+"nez": {
+"ar": "خشم",
+"file": "audio/tn-words/953bd24ca8ae.mp3"
+},
+"nid": {
+"ar": "عشّ",
+"file": "audio/tn-words/0a5e128dd0ef.mp3"
+},
+"ananas": {
+"ar": "أناناس",
+"file": "audio/tn-words/755bd810d2be.mp3"
+},
+"dodo": {
+"ar": "نوم",
+"file": "audio/tn-words/3edd00c7c6b6.mp3"
+},
+"dé": {
+"ar": "زهر",
+"file": "audio/tn-words/984c87d78cfe.mp3"
+},
+"fée": {
+"ar": "جنّية",
+"file": "audio/tn-words/ba4531d404aa.mp3"
+},
+"fusée": {
+"ar": "صاروخ",
+"file": "audio/tn-words/fd66f398b186.mp3"
+},
+"vélo": {
+"ar": "بشكلات",
+"file": "audio/tn-words/60d6c4b5bc1e.mp3"
+},
+"valise": {
+"ar": "فاليجة",
+"file": "audio/tn-words/f5a9b571cc4e.mp3"
+},
+"lavabo": {
+"ar": "لافابو",
+"file": "audio/tn-words/795a103517e8.mp3"
+},
+"jupe": {
+"ar": "جيبة",
+"file": "audio/tn-words/969b01ecd58a.mp3"
+},
+"pyjama": {
+"ar": "بيجامة",
+"file": "audio/tn-words/c74395bd12c5.mp3"
+},
+"judo": {
+"ar": "جودو",
+"file": "audio/tn-words/95513ec3b211.mp3"
+},
+"chat": {
+"ar": "قطّوس",
+"file": "audio/tn-words/7ecde348ff9c.mp3"
+},
+"chemise": {
+"ar": "سورية",
+"file": "audio/tn-words/32c10e77240b.mp3"
+},
+"vache": {
+"ar": "بقرة",
+"file": "audio/tn-words/e1b588bfe640.mp3"
+},
+"loup": {
+"ar": "ذيب",
+"file": "audio/tn-words/b460b91e0a57.mp3"
+},
+"poule": {
+"ar": "دجاجة",
+"file": "audio/tn-words/d5c130623bfd.mp3"
+},
+"bouche": {
+"ar": "فمّ",
+"file": "audio/tn-words/1af1b12c5e22.mp3"
+},
+"bonbon": {
+"ar": "حلوى",
+"file": "audio/tn-words/381a49c72ee0.mp3"
+},
+"mouton": {
+"ar": "علّوش",
+"file": "audio/tn-words/329a03c9a02d.mp3"
+},
+"maison": {
+"ar": "دار",
+"file": "audio/tn-words/996c8da3ca1c.mp3"
+},
+"enfant": {
+"ar": "صغير",
+"file": "audio/tn-words/ae31f93bc10b.mp3"
+},
+"dimanche": {
+"ar": "الأحد",
+"file": "audio/tn-words/786dc31c2e95.mp3"
+},
+"Bonjour madame.": {
+"ar": "صباح الخير مدام.",
+"file": "audio/tn-words/bea191c644b0.mp3"
+},
+"Bonsoir monsieur.": {
+"ar": "مساء الخير سيدي.",
+"file": "audio/tn-words/b500879329e8.mp3"
+},
+"Au revoir, à bientôt.": {
+"ar": "بالسلامة، نتلاقاو قريب.",
+"file": "audio/tn-words/60e668e0f4d5.mp3"
+},
+"Bonjour madame !": {
+"ar": "صباح الخير مدام!",
+"file": "audio/tn-words/2829d09b3a8c.mp3"
+},
+"Bonjour !": {
+"ar": "صباح الخير!",
+"file": "audio/tn-words/245469f3c41b.mp3"
+},
+"Bonne journée !": {
+"ar": "نهارك زين!",
+"file": "audio/tn-words/54749b461d04.mp3"
+},
+"Merci, au revoir !": {
+"ar": "يعيشك، بالسلامة!",
+"file": "audio/tn-words/9af8a1d4a9ee.mp3"
+},
+"Le matin, tu rencontres ta voisine. Qu'est-ce que tu dis ?": {
+"ar": "الصباح، تتلاقى مع جارتك. آش تقولّها؟",
+"file": "audio/tn-words/c8e572c08cf8.mp3"
+},
+"Merci beaucoup.": {
+"ar": "يعيشك برشا.",
+"file": "audio/tn-words/771593ed3044.mp3"
+},
+"Pardon, madame.": {
+"ar": "سامحني، مدام.",
+"file": "audio/tn-words/c01966cdb1a3.mp3"
+},
+"Oui, s'il vous plaît.": {
+"ar": "إيه، يعيشك.",
+"file": "audio/tn-words/736e901279e7.mp3"
+},
+"Bonjour ! Une baguette ?": {
+"ar": "صباح الخير! باقات؟",
+"file": "audio/tn-words/33b2df686698.mp3"
+},
+"Voilà !": {
+"ar": "هاو!",
+"file": "audio/tn-words/321c617efa91.mp3"
+},
+"De rien. Au revoir !": {
+"ar": "ما فمّا علاش. بالسلامة!",
+"file": "audio/tn-words/56b808581621.mp3"
+},
+"Une amie te donne un cadeau. Qu'est-ce que tu dis ?": {
+"ar": "صاحبتك عطاتك كادو. آش تقولّها؟",
+"file": "audio/tn-words/8c5fb9b41cf5.mp3"
+},
+"Comment vous appelez-vous ?": {
+"ar": "شنوّة اسمك؟",
+"file": "audio/tn-words/d5d1d01d1984.mp3"
+},
+"Enchantée.": {
+"ar": "متشرّفة.",
+"file": "audio/tn-words/131a641fd0b5.mp3"
+},
+"Enchantée, Sondes. Moi, je m'appelle Claire.": {
+"ar": "متشرّفة، سندس. وأنا اسمي كلير.",
+"file": "audio/tn-words/e7928685dd4d.mp3"
+},
+"À l'accueil, la dame demande ton nom. Qu'est-ce que tu dis ?": {
+"ar": "في الاستقبال، المدام تسألك على اسمك. آش تقولّها؟",
+"file": "audio/tn-words/2b589330986d.mp3"
+},
+"Ça va ?": {
+"ar": "لاباس؟",
+"file": "audio/tn-words/370830d50496.mp3"
+},
+"Ça va très bien, merci.": {
+"ar": "لاباس برشا، يعيشك.",
+"file": "audio/tn-words/641022164439.mp3"
+},
+"Je suis fatiguée.": {
+"ar": "أنا عيّانة.",
+"file": "audio/tn-words/84afbd827b6f.mp3"
+},
+"Salut Sondes ! Ça va ?": {
+"ar": "عسلامة سندس! لاباس؟",
+"file": "audio/tn-words/54eb73bbd55c.mp3"
+},
+"Ça va très bien, merci. Et toi ?": {
+"ar": "لاباس برشا، يعيشك. وإنتي؟",
+"file": "audio/tn-words/f860f1038be1.mp3"
+},
+"Ça va. Un peu fatiguée.": {
+"ar": "لاباس. شويّة عيّانة.",
+"file": "audio/tn-words/5a4d8d85fddd.mp3"
+},
+"Repose-toi bien !": {
+"ar": "ارتاحي مليح!",
+"file": "audio/tn-words/bf19fa29636f.mp3"
+},
+"Ta voisine demande : ça va ? Réponds-lui.": {
+"ar": "جارتك تسألك: لاباس؟ جاوبها.",
+"file": "audio/tn-words/f27eb78477c3.mp3"
+},
+"J'habite en France.": {
+"ar": "نسكن في فرنسا.",
+"file": "audio/tn-words/56c1bb880f55.mp3"
+},
+"Je suis tunisienne.": {
+"ar": "أنا تونسية.",
+"file": "audio/tn-words/6949fbeee9e2.mp3"
+},
+"Et vous habitez où ?": {
+"ar": "وإنتي وين تسكني؟",
+"file": "audio/tn-words/fcaa3ebcb7c6.mp3"
+},
+"Quelqu'un te demande : vous venez d'où ? Réponds.": {
+"ar": "واحد يسألك: إنتي منين؟ جاوبو.",
+"file": "audio/tn-words/67cc18e378d7.mp3"
+},
+"Je ne comprends pas.": {
+"ar": "ما فهمتش.",
+"file": "audio/tn-words/714e6aa5d25a.mp3"
+},
+"Répétez, s'il vous plaît.": {
+"ar": "عاود، يعيشك.",
+"file": "audio/tn-words/b43972553d67.mp3"
+},
+"Parlez lentement, s'il vous plaît.": {
+"ar": "احكي بالشويّة، يعيشك.",
+"file": "audio/tn-words/8864ebdcec53.mp3"
+},
+"Vous habitez à quel étage ?": {
+"ar": "تسكني في آما طابق؟",
+"file": "audio/tn-words/8a4f2a2757f5.mp3"
+},
+"Pardon, je ne comprends pas.": {
+"ar": "سامحني، ما فهمتش.",
+"file": "audio/tn-words/f3688d85f929.mp3"
+},
+"Quel étage ? Un, deux, trois ?": {
+"ar": "آما طابق؟ واحد، زوز، ثلاثة؟",
+"file": "audio/tn-words/263fc4374613.mp3"
+},
+"Ah ! Deuxième étage. Merci.": {
+"ar": "آه! الطابق الثاني. يعيشك.",
+"file": "audio/tn-words/0ac712acd94c.mp3"
+},
+"Un monsieur parle très vite. Tu ne comprends pas. Qu'est-ce que tu dis ?": {
+"ar": "راجل يحكي بالزربة برشا. ما فهمتوش. آش تقولّو؟",
+"file": "audio/tn-words/711f1c65dcfd.mp3"
+},
+"Je suis Sondes.": {
+"ar": "أنا سندس.",
+"file": "audio/tn-words/d4e02c7e7ef5.mp3"
+},
+"Tu es mon amie.": {
+"ar": "إنتي صاحبتي.",
+"file": "audio/tn-words/9cd6035a3980.mp3"
+},
+"Moi, je suis tunisienne. Et toi ?": {
+"ar": "أنا تونسية. وإنتي؟",
+"file": "audio/tn-words/d74ad0f669f0.mp3"
+},
+"Moi, je suis Léa. Et toi ?": {
+"ar": "أنا ليا. وإنتي؟",
+"file": "audio/tn-words/11db21dfa409.mp3"
+},
+"Moi, je suis Sondes.": {
+"ar": "أنا سندس.",
+"file": "audio/tn-words/5af9f6ef7c31.mp3"
+},
+"Tu es tunisienne ?": {
+"ar": "إنتي تونسية؟",
+"file": "audio/tn-words/27f678f85d56.mp3"
+},
+"Oui, je suis tunisienne.": {
+"ar": "إيه، أنا تونسية.",
+"file": "audio/tn-words/d00e351c2795.mp3"
+},
+"Une femme te dit : moi, je suis Léa. Et toi ? Réponds.": {
+"ar": "مرا تقلّك: أنا ليا. وإنتي؟ جاوبها.",
+"file": "audio/tn-words/2699ec5845d0.mp3"
+},
+"Il est mon frère.": {
+"ar": "هو خويا.",
+"file": "audio/tn-words/40cce58279c6.mp3"
+},
+"Elle est ma sœur.": {
+"ar": "هي أختي.",
+"file": "audio/tn-words/a71cf5af4dc7.mp3"
+},
+"Lui, il travaille. Elle, elle cuisine.": {
+"ar": "هو يخدم. هي، تطيّب.",
+"file": "audio/tn-words/7e52407679ba.mp3"
+},
+"Lui, c'est mon frère. Il s'appelle Karim.": {
+"ar": "هذا خويا. اسمو كريم.",
+"file": "audio/tn-words/9e6fba7a8837.mp3"
+},
+"Et elle ?": {
+"ar": "وهي؟",
+"file": "audio/tn-words/49a7aceb8dc0.mp3"
+},
+"Elle, c'est ma sœur. Elle s'appelle Amel.": {
+"ar": "هاذي أختي. اسمها أمل.",
+"file": "audio/tn-words/d89322748d13.mp3"
+},
+"Montre un homme. Dis : il est mon frère.": {
+"ar": "ورّي راجل. قول: هو خويا.",
+"file": "audio/tn-words/9a2df6e58882.mp3"
+},
+"Nous sommes une famille.": {
+"ar": "إحنا عايلة.",
+"file": "audio/tn-words/27441cccb4d1.mp3"
+},
+"Vous êtes gentils.": {
+"ar": "إنتوما ظراف.",
+"file": "audio/tn-words/e671d225ab0f.mp3"
+},
+"Nous habitons ensemble.": {
+"ar": "نسكنو مع بعضنا.",
+"file": "audio/tn-words/56a10858b9b3.mp3"
+},
+"Vous êtes la maman d'Inès ?": {
+"ar": "إنتي أمّ إيناس؟",
+"file": "audio/tn-words/84ef6f3dc02a.mp3"
+},
+"Non, je suis sa tante.": {
+"ar": "لا، أنا خالتها.",
+"file": "audio/tn-words/86cd8878aaee.mp3"
+},
+"Vous habitez ensemble ?": {
+"ar": "تسكنو مع بعضكم؟",
+"file": "audio/tn-words/a9b9bad07d02.mp3"
+},
+"Oui, nous habitons ensemble.": {
+"ar": "إيه، نسكنو مع بعضنا.",
+"file": "audio/tn-words/bb1689a8d62f.mp3"
+},
+"Parle de ta famille. Dis : nous sommes une famille.": {
+"ar": "احكي على عايلتك. قولي: إحنا عايلة.",
+"file": "audio/tn-words/d8f9bea79ed7.mp3"
+},
+"Ils sont à l'école.": {
+"ar": "هوما في المكتب.",
+"file": "audio/tn-words/62ef9fc39d1d.mp3"
+},
+"Elles sont à la maison.": {
+"ar": "هوما في الدار.",
+"file": "audio/tn-words/6aaff648ccb7.mp3"
+},
+"Les enfants jouent.": {
+"ar": "الصغار يلعبو.",
+"file": "audio/tn-words/b84d75790c16.mp3"
+},
+"Où sont les enfants ?": {
+"ar": "وين الصغار؟",
+"file": "audio/tn-words/9a93c9954347.mp3"
+},
+"Et les filles ?": {
+"ar": "والبنات؟",
+"file": "audio/tn-words/3c4c46467fee.mp3"
+},
+"Les enfants sont à l'école. Dis-le.": {
+"ar": "الصغار في المكتب. قوليها.",
+"file": "audio/tn-words/5431829aab88.mp3"
+},
+"J'ai un sac.": {
+"ar": "عندي ساك.",
+"file": "audio/tn-words/fd1809bc27dd.mp3"
+},
+"Tu as un téléphone ?": {
+"ar": "عندك تليفون؟",
+"file": "audio/tn-words/0e95d1b9c36b.mp3"
+},
+"Elle a deux enfants.": {
+"ar": "عندها زوز صغار.",
+"file": "audio/tn-words/e1729639f08e.mp3"
+},
+"Tu as ton téléphone ?": {
+"ar": "عندك التليفون متاعك؟",
+"file": "audio/tn-words/cf271eb46b08.mp3"
+},
+"Oui, j'ai mon téléphone.": {
+"ar": "إيه، عندي التليفون متاعي.",
+"file": "audio/tn-words/7b1ba7fef923.mp3"
+},
+"Et ton sac ?": {
+"ar": "والساك متاعك؟",
+"file": "audio/tn-words/81e6d24b37b2.mp3"
+},
+"J'ai mon sac aussi.": {
+"ar": "عندي الساك متاعي زادة.",
+"file": "audio/tn-words/4df8e76b7b11.mp3"
+},
+"Montre ton sac. Dis : j'ai un sac.": {
+"ar": "ورّي الساك متاعك. قولي: عندي ساك.",
+"file": "audio/tn-words/5da451217241.mp3"
+},
+"J'aime le thé.": {
+"ar": "نحبّ التاي.",
+"file": "audio/tn-words/037fb29b11e6.mp3"
+},
+"Je n'aime pas le café.": {
+"ar": "ما نحبّش القهوة.",
+"file": "audio/tn-words/ae2a70459c4b.mp3"
+},
+"J'aime cuisiner.": {
+"ar": "نحبّ نطيّب.",
+"file": "audio/tn-words/1ecaead530bf.mp3"
+},
+"Tu veux un café ?": {
+"ar": "تحبّي قهوة؟",
+"file": "audio/tn-words/20c834a7c434.mp3"
+},
+"Non merci, je n'aime pas le café.": {
+"ar": "لا يعيشك، ما نحبّش القهوة.",
+"file": "audio/tn-words/68fd799bf2a3.mp3"
+},
+"Un thé, alors ?": {
+"ar": "تاي، إذا؟",
+"file": "audio/tn-words/8cc58e96537e.mp3"
+},
+"Oui ! J'aime le thé.": {
+"ar": "إيه! نحبّ التاي.",
+"file": "audio/tn-words/febc9726781e.mp3"
+},
+"On te propose un café. Tu n'aimes pas le café. Réponds.": {
+"ar": "عرضو عليك قهوة. ما تحبّيش القهوة. جاوب.",
+"file": "audio/tn-words/7101ac0e2634.mp3"
+},
+"Ma mère s'appelle Fatma.": {
+"ar": "أمّي اسمها فاطمة.",
+"file": "audio/tn-words/a90785ac131a.mp3"
+},
+"Mon père est en Tunisie.": {
+"ar": "بابا في تونس.",
+"file": "audio/tn-words/e869bcbab161.mp3"
+},
+"Mes parents vont bien.": {
+"ar": "والديّا لاباس عليهم.",
+"file": "audio/tn-words/1d7504edf54d.mp3"
+},
+"Comment vont tes parents ?": {
+"ar": "والديك لاباس عليهم؟",
+"file": "audio/tn-words/111b475b3d5b.mp3"
+},
+"Ils vont bien, merci.": {
+"ar": "لاباس عليهم، يعيشك.",
+"file": "audio/tn-words/b6a604f87717.mp3"
+},
+"Ils sont en France ?": {
+"ar": "هوما في فرنسا؟",
+"file": "audio/tn-words/25752e23a872.mp3"
+},
+"Non, ils sont en Tunisie.": {
+"ar": "لا، هوما في تونس.",
+"file": "audio/tn-words/0d9454a14201.mp3"
+},
+"On te demande : comment vont tes parents ? Réponds.": {
+"ar": "يسألوك: والديك لاباس عليهم؟ جاوب.",
+"file": "audio/tn-words/24d3f778e3bc.mp3"
+},
+"J'ai deux frères.": {
+"ar": "عندي زوز خوة.",
+"file": "audio/tn-words/9b4ef999183d.mp3"
+},
+"Ma sœur habite à Tunis.": {
+"ar": "أختي تسكن في تونس.",
+"file": "audio/tn-words/e51b4878ba6c.mp3"
+},
+"Imen est ma belle-sœur.": {
+"ar": "إيمان هي مرت خويا.",
+"file": "audio/tn-words/e37fa9688704.mp3"
+},
+"Tu as des frères et sœurs ?": {
+"ar": "عندك خوة؟",
+"file": "audio/tn-words/0141fa9828db.mp3"
+},
+"Oui, j'ai deux frères et une sœur.": {
+"ar": "إيه، عندي زوز خوة وأخت.",
+"file": "audio/tn-words/a2cdbca9f360.mp3"
+},
+"Ils habitent où ?": {
+"ar": "وين يسكنو؟",
+"file": "audio/tn-words/0f70513d0b1a.mp3"
+},
+"Dis combien de frères tu as.": {
+"ar": "قولي قدّاش عندك من خو.",
+"file": "audio/tn-words/b07ab8a72679.mp3"
+},
+"Mon fils a dix ans.": {
+"ar": "وليدي عندو عشرة سنين.",
+"file": "audio/tn-words/91e63775dfca.mp3"
+},
+"Ma fille est petite.": {
+"ar": "بنتي صغيرة.",
+"file": "audio/tn-words/174c8ab843f2.mp3"
+},
+"Les enfants sont grands.": {
+"ar": "الصغار كبار.",
+"file": "audio/tn-words/f86800a71a54.mp3"
+},
+"C'est votre fille ?": {
+"ar": "هاذي بنتك؟",
+"file": "audio/tn-words/cf3ca696e23e.mp3"
+},
+"Oui, c'est ma fille.": {
+"ar": "إيه، هاذي بنتي.",
+"file": "audio/tn-words/db908e97cd76.mp3"
+},
+"Elle a quel âge ?": {
+"ar": "قدّاش عمرها؟",
+"file": "audio/tn-words/f90a60655530.mp3"
+},
+"Elle a six ans.": {
+"ar": "عمرها ستّة سنين.",
+"file": "audio/tn-words/4e8f34b4296f.mp3"
+},
+"La maîtresse demande : c'est votre fille ? Réponds oui.": {
+"ar": "المعلّمة تسألك: هاذي بنتك؟ جاوب بإيه.",
+"file": "audio/tn-words/2393765e8eb7.mp3"
+},
+"Ma grand-mère est gentille.": {
+"ar": "جدّتي ظريفة.",
+"file": "audio/tn-words/d8d6860f4c65.mp3"
+},
+"Mon oncle habite à Sfax.": {
+"ar": "عمّي يسكن في صفاقس.",
+"file": "audio/tn-words/cdc33be007dc.mp3"
+},
+"J'ai beaucoup de cousins.": {
+"ar": "عندي برشا ولاد عم.",
+"file": "audio/tn-words/e4f3be73a98f.mp3"
+},
+"Qui vient manger dimanche ?": {
+"ar": "شكون جاي ياكل نهار الأحد؟",
+"file": "audio/tn-words/51c16d76b206.mp3"
+},
+"Ma grand-mère et mon oncle.": {
+"ar": "جدّتي وعمّي.",
+"file": "audio/tn-words/a5119a3d3681.mp3"
+},
+"Et les cousins ?": {
+"ar": "وولاد العم؟",
+"file": "audio/tn-words/9bb07bdc14a0.mp3"
+},
+"Les cousins viennent aussi.": {
+"ar": "ولاد العم جايين زادة.",
+"file": "audio/tn-words/6d121250e773.mp3"
+},
+"Parle de ta grand-mère. Dis : ma grand-mère est gentille.": {
+"ar": "احكي على جدّتك. قولي: جدّتي ظريفة.",
+"file": "audio/tn-words/3851692d8ff6.mp3"
+},
+"J'ai quarante ans.": {
+"ar": "عمري أربعين سنة.",
+"file": "audio/tn-words/c056f7d3db47.mp3"
+},
+"Quel âge as-tu ?": {
+"ar": "قدّاش عمرك؟",
+"file": "audio/tn-words/e65b7b59dbc2.mp3"
+},
+"Joyeux anniversaire !": {
+"ar": "عيد ميلاد سعيد!",
+"file": "audio/tn-words/a1c8345d2f8b.mp3"
+},
+"Joyeux anniversaire, Sondes !": {
+"ar": "عيد ميلاد سعيد، سندس!",
+"file": "audio/tn-words/c07f38cbdecb.mp3"
+},
+"Tu as quel âge ?": {
+"ar": "قدّاش عمرك؟",
+"file": "audio/tn-words/ff447afc1832.mp3"
+},
+"C'est l'anniversaire de ton amie. Qu'est-ce que tu dis ?": {
+"ar": "عيد ميلاد صاحبتك. آش تقولّها؟",
+"file": "audio/tn-words/b74ce775a067.mp3"
+},
+"Voici mon mari.": {
+"ar": "هذا راجلي.",
+"file": "audio/tn-words/17088db9056a.mp3"
+},
+"C'est ma fille.": {
+"ar": "هاذي بنتي.",
+"file": "audio/tn-words/c66ab4cb0214.mp3"
+},
+"Je suis mariée.": {
+"ar": "أنا معرّسة.",
+"file": "audio/tn-words/5a12eb1661eb.mp3"
+},
+"Bonjour ! Vous êtes ?": {
+"ar": "صباح الخير! شكونك؟",
+"file": "audio/tn-words/4da11488705c.mp3"
+},
+"Je suis Sondes. Voici mon mari.": {
+"ar": "أنا سندس. هذا راجلي.",
+"file": "audio/tn-words/61b0d6f6481c.mp3"
+},
+"Bonjour, enchanté.": {
+"ar": "صباح الخير، متشرّف.",
+"file": "audio/tn-words/3a5cb27047a7.mp3"
+},
+"Enchantée !": {
+"ar": "متشرّفة!",
+"file": "audio/tn-words/b3be62f42d9d.mp3"
+},
+"Présente ton mari. Dis : voici mon mari.": {
+"ar": "عرّف براجلك. قولي: هذا راجلي.",
+"file": "audio/tn-words/4279db415630.mp3"
+},
+"Je suis dans la cuisine.": {
+"ar": "أنا في الكوجينة.",
+"file": "audio/tn-words/e4930fa14348.mp3"
+},
+"La chambre est grande.": {
+"ar": "البيت كبيرة.",
+"file": "audio/tn-words/64d4832127fe.mp3"
+},
+"Sondes, tu es où ?": {
+"ar": "سندس، وينك؟",
+"file": "audio/tn-words/2e01a17febdc.mp3"
+},
+"Et les enfants ?": {
+"ar": "والصغار؟",
+"file": "audio/tn-words/8eecc72164d6.mp3"
+},
+"Ils sont dans la chambre.": {
+"ar": "هوما في البيت.",
+"file": "audio/tn-words/10ea31a2a74e.mp3"
+},
+"Chez une amie, tu cherches les toilettes. Qu'est-ce que tu demandes ?": {
+"ar": "عند صاحبتك، تلوّجي على بيت الراحة. آش تسأل؟",
+"file": "audio/tn-words/68461cd6eb88.mp3"
+},
+"Le livre est sur la table.": {
+"ar": "الكتاب على الطاولة.",
+"file": "audio/tn-words/b2385c005392.mp3"
+},
+"Le chat est sous le lit.": {
+"ar": "القطّوس تحت الفرش.",
+"file": "audio/tn-words/8afee608a05f.mp3"
+},
+"Ouvre la fenêtre, s'il te plaît.": {
+"ar": "حلّ الشبّاك، يعيشك.",
+"file": "audio/tn-words/39f1ff925a08.mp3"
+},
+"Où est la télécommande ?": {
+"ar": "وين التيليكوموند؟",
+"file": "audio/tn-words/8b053e8bc2bd.mp3"
+},
+"Elle est sur la table.": {
+"ar": "راهي على الطاولة.",
+"file": "audio/tn-words/35f0f00d003d.mp3"
+},
+"Je ne la vois pas.": {
+"ar": "ما نشوفهاش.",
+"file": "audio/tn-words/88c1066e0824.mp3"
+},
+"Alors, regarde sous le canapé.": {
+"ar": "إذا، شوف تحت الكنابي.",
+"file": "audio/tn-words/ec2da8ff49ce.mp3"
+},
+"Il fait chaud. Demande d'ouvrir la fenêtre.": {
+"ar": "الدنيا سخونة. اطلب تحلّ الشبّاك.",
+"file": "audio/tn-words/c2bfa9d0f171.mp3"
+},
+"Je mets la table.": {
+"ar": "نحضّر الطاولة.",
+"file": "audio/tn-words/a5e087871cf2.mp3"
+},
+"Le lait est dans le frigo.": {
+"ar": "الحليب في الفريجيدار.",
+"file": "audio/tn-words/b47ab237cc32.mp3"
+},
+"Passe-moi un verre, s'il te plaît.": {
+"ar": "عدّيلي كاس، يعيشك.",
+"file": "audio/tn-words/174d2a3acc14.mp3"
+},
+"Oui, mets la table, s'il te plaît.": {
+"ar": "إيه، حضّر الطاولة، يعيشك.",
+"file": "audio/tn-words/8e0a9310a1b7.mp3"
+},
+"Combien d'assiettes ?": {
+"ar": "قدّاش من صحن؟",
+"file": "audio/tn-words/f759690a80db.mp3"
+},
+"Quatre assiettes.": {
+"ar": "أربعة صحون.",
+"file": "audio/tn-words/c811a22984db.mp3"
+},
+"Tu as soif. Demande un verre.": {
+"ar": "إنتي عطشانة. اطلبي كاس.",
+"file": "audio/tn-words/3c6565ffb30e.mp3"
+},
+"Je fais la vaisselle.": {
+"ar": "نغسل الماعون.",
+"file": "audio/tn-words/ac2915dd0023.mp3"
+},
+"Je lave le linge.": {
+"ar": "نغسل الحوايج.",
+"file": "audio/tn-words/7f6f6f0293b4.mp3"
+},
+"Je range la chambre.": {
+"ar": "نرتّب البيت.",
+"file": "audio/tn-words/e4edf5af4360.mp3"
+},
+"Qu'est-ce que tu fais ?": {
+"ar": "آش تعمل؟",
+"file": "audio/tn-words/d1a534d3db4c.mp3"
+},
+"Je peux balayer ?": {
+"ar": "نجّم نكنّس؟",
+"file": "audio/tn-words/b89632bfb223.mp3"
+},
+"Oui, merci !": {
+"ar": "إيه، يعيشك!",
+"file": "audio/tn-words/d27d9b648990.mp3"
+},
+"On te demande ce que tu fais. Tu laves les assiettes. Réponds.": {
+"ar": "يسألوك آش تعمل. تغسل في الصحون. جاوب.",
+"file": "audio/tn-words/053167a666ef.mp3"
+},
+"J'habite 12 rue Victor Hugo.": {
+"ar": "نسكن 12 نهج فيكتور هوغو.",
+"file": "audio/tn-words/785116c5fce4.mp3"
+},
+"J'habite au deuxième étage.": {
+"ar": "نسكن في الطابق الثاني.",
+"file": "audio/tn-words/846f86280d02.mp3"
+},
+"J'ai perdu ma clé.": {
+"ar": "ضيّعت المفتاح متاعي.",
+"file": "audio/tn-words/30d453233235.mp3"
+},
+"C'est quoi, votre adresse ?": {
+"ar": "شنوّة العنوان متاعك؟",
+"file": "audio/tn-words/c09e41a7558d.mp3"
+},
+"Quel étage ?": {
+"ar": "آما طابق؟",
+"file": "audio/tn-words/81419163148a.mp3"
+},
+"Au deuxième étage.": {
+"ar": "في الطابق الثاني.",
+"file": "audio/tn-words/cc40274442ad.mp3"
+},
+"Le livreur demande ton étage. Réponds.": {
+"ar": "اللي جايب الكوليّة يسألك على الطابق. جاوب.",
+"file": "audio/tn-words/15df45872b81.mp3"
+},
+"Entrez, bienvenue !": {
+"ar": "ادخل، مرحبا!",
+"file": "audio/tn-words/28d7dbfee296.mp3"
+},
+"Asseyez-vous, s'il vous plaît.": {
+"ar": "اقعد، يعيشك.",
+"file": "audio/tn-words/734f1bc51369.mp3"
+},
+"Vous voulez du thé ?": {
+"ar": "تحبّ تاي؟",
+"file": "audio/tn-words/4a703cdf9494.mp3"
+},
+"Bonjour Sondes !": {
+"ar": "عسلامة سندس!",
+"file": "audio/tn-words/b2529e9e806c.mp3"
+},
+"Bonjour ! Entrez, bienvenue !": {
+"ar": "عسلامة! ادخلي، مرحبا!",
+"file": "audio/tn-words/952f266588c5.mp3"
+},
+"Merci, c'est très joli chez toi.": {
+"ar": "يعيشك، دارك مزيانة برشا.",
+"file": "audio/tn-words/2c2c9e2175e6.mp3"
+},
+"Asseyez-vous. Vous voulez du thé ?": {
+"ar": "اقعدي. تحبّي تاي؟",
+"file": "audio/tn-words/ab7f8094191c.mp3"
+},
+"Ta voisine arrive chez toi. Accueille-la.": {
+"ar": "جارتك جات لدارك. استقبلها.",
+"file": "audio/tn-words/0313b01f8065.mp3"
+},
+"Je voudrais des tomates.": {
+"ar": "نحبّ طماطم.",
+"file": "audio/tn-words/b912047d281c.mp3"
+},
+"Un kilo de pommes, s'il vous plaît.": {
+"ar": "كيلو تفّاح، يعيشك.",
+"file": "audio/tn-words/65cd6f4b7bd7.mp3"
+},
+"C'est combien ?": {
+"ar": "قدّاش؟",
+"file": "audio/tn-words/2796f8dfe2cb.mp3"
+},
+"Et avec ça ?": {
+"ar": "وزيد؟",
+"file": "audio/tn-words/4d53972c638c.mp3"
+},
+"C'est tout. C'est combien ?": {
+"ar": "هذا كل شي. قدّاش؟",
+"file": "audio/tn-words/6a6048bf0418.mp3"
+},
+"Deux euros.": {
+"ar": "زوز أورو.",
+"file": "audio/tn-words/58d9bca17561.mp3"
+},
+"Au marché, tu veux des tomates. Qu'est-ce que tu dis ?": {
+"ar": "في السوق، تحبّي طماطم. آش تقول؟",
+"file": "audio/tn-words/a53fe91adf46.mp3"
+},
+"Une baguette, s'il vous plaît.": {
+"ar": "باقات، يعيشك.",
+"file": "audio/tn-words/4343a0948b87.mp3"
+},
+"Deux croissants.": {
+"ar": "زوز كرواسون.",
+"file": "audio/tn-words/1b0ca958a471.mp3"
+},
+"Merci, bonne journée.": {
+"ar": "يعيشك، نهارك زين.",
+"file": "audio/tn-words/7d1cb024f4c5.mp3"
+},
+"Bonjour ! Qu'est-ce que je vous sers ?": {
+"ar": "صباح الخير! آش نعطيك؟",
+"file": "audio/tn-words/aedcb15ab287.mp3"
+},
+"Une baguette et deux croissants, s'il vous plaît.": {
+"ar": "باقات وزوز كرواسون، يعيشك.",
+"file": "audio/tn-words/efed650f6882.mp3"
+},
+"Trois euros, s'il vous plaît.": {
+"ar": "ثلاثة أورو، يعيشك.",
+"file": "audio/tn-words/6cdc28a82edb.mp3"
+},
+"Voilà. Merci, bonne journée.": {
+"ar": "هاو. يعيشك، نهارك زين.",
+"file": "audio/tn-words/a49a56a9f08a.mp3"
+},
+"Tu es à la boulangerie. Demande une baguette.": {
+"ar": "إنتي في الكوشة. اطلبي باقات.",
+"file": "audio/tn-words/cabedeaa377c.mp3"
+},
+"C'est trop cher.": {
+"ar": "غالي برشا.",
+"file": "audio/tn-words/b6e10a55ddfb.mp3"
+},
+"Je peux payer par carte ?": {
+"ar": "نجّم نخلّص بالكارطة؟",
+"file": "audio/tn-words/1ed8af9ffb29.mp3"
+},
+"Bonjour. C'est combien, le melon ?": {
+"ar": "صباح الخير. قدّاش البطّيخ؟",
+"file": "audio/tn-words/02cb95309015.mp3"
+},
+"Trois euros.": {
+"ar": "ثلاثة أورو.",
+"file": "audio/tn-words/fac2458a037b.mp3"
+},
+"C'est cher ! Je prends deux pommes.": {
+"ar": "غالي! باش نهزّ زوز تفّاحات.",
+"file": "audio/tn-words/3cbf634eb01f.mp3"
+},
+"Un euro, madame.": {
+"ar": "أورو، مدام.",
+"file": "audio/tn-words/ac8ef0a000d3.mp3"
+},
+"Tu veux savoir le prix. Qu'est-ce que tu demandes ?": {
+"ar": "تحبّي تعرفي السوم. آش تسأل؟",
+"file": "audio/tn-words/6c22d213ea96.mp3"
+},
+"Où est le lait ?": {
+"ar": "وين الحليب؟",
+"file": "audio/tn-words/40a1b1fb2d32.mp3"
+},
+"Je cherche le riz.": {
+"ar": "نلوّج على الروز.",
+"file": "audio/tn-words/21eb7bd4ce9b.mp3"
+},
+"Il me faut des œufs.": {
+"ar": "لازمني العظم.",
+"file": "audio/tn-words/499aff326dbb.mp3"
+},
+"Pardon monsieur, où est le riz ?": {
+"ar": "سامحني سيدي، وين الروز؟",
+"file": "audio/tn-words/de0dc0b39974.mp3"
+},
+"Allée trois, à gauche.": {
+"ar": "الممشى ثلاثة، على اليسار.",
+"file": "audio/tn-words/d97710a11830.mp3"
+},
+"Et le lait ?": {
+"ar": "والحليب؟",
+"file": "audio/tn-words/eb057ad10e9a.mp3"
+},
+"Au fond, à droite.": {
+"ar": "في اللوطا، على اليمين.",
+"file": "audio/tn-words/011a20c15529.mp3"
+},
+"Merci !": {
+"ar": "يعيشك!",
+"file": "audio/tn-words/8dd5c0c6c686.mp3"
+},
+"Tu ne trouves pas le lait. Demande au vendeur.": {
+"ar": "ما لقيتش الحليب. اسأل البيّاع.",
+"file": "audio/tn-words/a3026118f763.mp3"
+},
+"Pardon monsieur, où est le lait ?": {
+"ar": "سامحني سيدي، وين الحليب؟",
+"file": "audio/tn-words/3cd8fec94daf.mp3"
+},
+"Un kilo de riz.": {
+"ar": "كيلو روز.",
+"file": "audio/tn-words/95a0dbc31a6a.mp3"
+},
+"Une bouteille d'eau.": {
+"ar": "دبّوزة ماء.",
+"file": "audio/tn-words/b68395bcd755.mp3"
+},
+"Un paquet de sucre.": {
+"ar": "باكو سكّر.",
+"file": "audio/tn-words/06f83068e802.mp3"
+},
+"Qu'est-ce qu'il faut acheter ?": {
+"ar": "آش لازم نشريو؟",
+"file": "audio/tn-words/0483cbd1e2a9.mp3"
+},
+"Un kilo de riz et une bouteille d'huile.": {
+"ar": "كيلو روز ودبّوزة زيت.",
+"file": "audio/tn-words/96b18ca69280.mp3"
+},
+"Et du lait ?": {
+"ar": "وحليب؟",
+"file": "audio/tn-words/19d73a136113.mp3"
+},
+"Oui, deux litres de lait.": {
+"ar": "إيه، زوز لترات حليب.",
+"file": "audio/tn-words/96f88dc3b9fa.mp3"
+},
+"Tu veux de l'eau. Demande une bouteille d'eau.": {
+"ar": "تحبّي ماء. اطلبي دبّوزة ماء.",
+"file": "audio/tn-words/6afe6c439309.mp3"
+},
+"Une bouteille d'eau, s'il vous plaît.": {
+"ar": "دبّوزة ماء، يعيشك.",
+"file": "audio/tn-words/20fa3b435949.mp3"
+},
+"Je paie par carte.": {
+"ar": "نخلّص بالكارطة.",
+"file": "audio/tn-words/9b13ea120954.mp3"
+},
+"Je voudrais un sac, s'il vous plaît.": {
+"ar": "نحبّ ساك، يعيشك.",
+"file": "audio/tn-words/9be2bf08670e.mp3"
+},
+"Bonjour. Vous avez la carte du magasin ?": {
+"ar": "صباح الخير. عندك الكارطة متاع المغازة؟",
+"file": "audio/tn-words/27df59d8a140.mp3"
+},
+"Vingt euros, s'il vous plaît.": {
+"ar": "عشرين أورو، يعيشك.",
+"file": "audio/tn-words/4396b59365b2.mp3"
+},
+"Tapez votre code. Merci, bonne journée !": {
+"ar": "اكتب الكود متاعك. يعيشك، نهارك زين!",
+"file": "audio/tn-words/14f25a3bd6dc.mp3"
+},
+"À la caisse, on te demande comment tu paies. Réponds.": {
+"ar": "في الكاسة، يسألوك كيفاش باش تخلّص. جاوب.",
+"file": "audio/tn-words/af393c02a55d.mp3"
+},
+"J'ai mal au ventre.": {
+"ar": "كرشي توجعني.",
+"file": "audio/tn-words/69b21bf05e78.mp3"
+},
+"J'ai mal au dos.": {
+"ar": "ظهري يوجعني.",
+"file": "audio/tn-words/a68f7210a774.mp3"
+},
+"Ça ne va pas, Sondes ?": {
+"ar": "موش لاباس، سندس؟",
+"file": "audio/tn-words/592bafb54529.mp3"
+},
+"Tu veux un médicament ?": {
+"ar": "تحبّي دواء؟",
+"file": "audio/tn-words/69706335a7ff.mp3"
+},
+"Oui, merci.": {
+"ar": "إيه، يعيشك.",
+"file": "audio/tn-words/609c93f58a24.mp3"
+},
+"Tu as mal à la tête. Dis-le.": {
+"ar": "راسك يوجعك. قوليها.",
+"file": "audio/tn-words/aa7c732d8d94.mp3"
+},
+"J'ai mal aux dents.": {
+"ar": "سنيني يوجعوني.",
+"file": "audio/tn-words/5eb1af6c39e4.mp3"
+},
+"J'ai mal à la gorge.": {
+"ar": "حلقي يوجعني.",
+"file": "audio/tn-words/5053fc8ae74b.mp3"
+},
+"J'ai mal à l'oreille.": {
+"ar": "وذني توجعني.",
+"file": "audio/tn-words/0fa0d30e69cd.mp3"
+},
+"Depuis trois jours.": {
+"ar": "من ثلاثة أيّام.",
+"file": "audio/tn-words/043391dbdbaa.mp3"
+},
+"Chez le dentiste. Dis que tu as mal aux dents.": {
+"ar": "عند طبيب السنين. قول إلّي سنينك يوجعوك.",
+"file": "audio/tn-words/2646d0931397.mp3"
+},
+"Je voudrais un rendez-vous.": {
+"ar": "نحبّ موعد.",
+"file": "audio/tn-words/d484ed0d442c.mp3"
+},
+"J'ai de la fièvre.": {
+"ar": "عندي السخانة.",
+"file": "audio/tn-words/5dfdccb1b3b1.mp3"
+},
+"Je tousse beaucoup.": {
+"ar": "نكحّ برشا.",
+"file": "audio/tn-words/59db9bb3c21e.mp3"
+},
+"Bonjour. Qu'est-ce qui ne va pas ?": {
+"ar": "صباح الخير. آش بيك؟",
+"file": "audio/tn-words/090d2c992b9d.mp3"
+},
+"J'ai de la fièvre et je tousse.": {
+"ar": "عندي السخانة ونكحّ.",
+"file": "audio/tn-words/b9bc6c87bc17.mp3"
+},
+"Depuis combien de jours ?": {
+"ar": "من قدّاش من نهار؟",
+"file": "audio/tn-words/d863077f009a.mp3"
+},
+"Voici une ordonnance.": {
+"ar": "هاي الوصفة.",
+"file": "audio/tn-words/d6bc29483490.mp3"
+},
+"Le médecin demande ce qui ne va pas. Tu as de la fièvre. Réponds.": {
+"ar": "الطبيب يسألك آش بيك. عندك السخانة. جاوب.",
+"file": "audio/tn-words/e2f3a8cd45f0.mp3"
+},
+"Voici mon ordonnance.": {
+"ar": "هاي الوصفة متاعي.",
+"file": "audio/tn-words/b0573d6458f9.mp3"
+},
+"Un comprimé le matin et le soir.": {
+"ar": "حبّة الصباح والعشيّة.",
+"file": "audio/tn-words/dca49cc7880d.mp3"
+},
+"C'est pour mon fils.": {
+"ar": "هذا لوليدي.",
+"file": "audio/tn-words/34812081b26d.mp3"
+},
+"Bonjour. Voici mon ordonnance.": {
+"ar": "صباح الخير. هاي الوصفة متاعي.",
+"file": "audio/tn-words/06a811d0a7d0.mp3"
+},
+"Merci. Un comprimé le matin et un le soir.": {
+"ar": "يعيشك. حبّة الصباح وحبّة العشيّة.",
+"file": "audio/tn-words/4b95aa280592.mp3"
+},
+"Pendant combien de jours ?": {
+"ar": "قدّاش من نهار؟",
+"file": "audio/tn-words/e65f9b219364.mp3"
+},
+"Pendant cinq jours.": {
+"ar": "خمسة أيّام.",
+"file": "audio/tn-words/0214495f3592.mp3"
+},
+"À la pharmacie, tu donnes ton papier du médecin. Qu'est-ce que tu dis ?": {
+"ar": "في الفرمسيّة، تعطي الورقة متاع الطبيب. آش تقول؟",
+"file": "audio/tn-words/3e067e472ba4.mp3"
+},
+"Au secours !": {
+"ar": "النجدة!",
+"file": "audio/tn-words/70a69e4e0ff2.mp3"
+},
+"Appelez une ambulance !": {
+"ar": "اطلبو الإسعاف!",
+"file": "audio/tn-words/71035fa0bf87.mp3"
+},
+"Aidez-moi, s'il vous plaît.": {
+"ar": "عاونوني، يعيشكم.",
+"file": "audio/tn-words/ceabdb1b846f.mp3"
+},
+"SAMU, j'écoute.": {
+"ar": "الإسعاف، نسمع فيك.",
+"file": "audio/tn-words/2a6063dc8cff.mp3"
+},
+"Bonjour, mon fils est tombé. Il a très mal.": {
+"ar": "صباح الخير، وليدي طاح. يوجع فيه برشا.",
+"file": "audio/tn-words/41e6d69391ac.mp3"
+},
+"Quelle est votre adresse ?": {
+"ar": "شنوّة العنوان متاعك؟",
+"file": "audio/tn-words/9eded1613020.mp3"
+},
+"12 rue Victor Hugo.": {
+"ar": "12 نهج فيكتور هوغو.",
+"file": "audio/tn-words/af6784695738.mp3"
+},
+"L'ambulance arrive.": {
+"ar": "الإسعاف جاية.",
+"file": "audio/tn-words/4122fd76d84d.mp3"
+},
+"Il y a un danger. Tu as besoin d'aide. Crie.": {
+"ar": "فمّا خطر. تحتاج معاونة. صيّح.",
+"file": "audio/tn-words/7301d068c863.mp3"
+},
+"Je dors bien.": {
+"ar": "نرقد مليح.",
+"file": "audio/tn-words/96d42c9aedea.mp3"
+},
+"Je bois beaucoup d'eau.": {
+"ar": "نشرب برشا ماء.",
+"file": "audio/tn-words/8fb6d80953ca.mp3"
+},
+"Je vais mieux, merci.": {
+"ar": "ولّيت خير، يعيشك.",
+"file": "audio/tn-words/dbd18c3a5c38.mp3"
+},
+"Tu vas mieux, Sondes ?": {
+"ar": "ولّيتي خير، سندس؟",
+"file": "audio/tn-words/e789c3ad2967.mp3"
+},
+"Oui, je vais mieux, merci.": {
+"ar": "إيه، ولّيت خير، يعيشك.",
+"file": "audio/tn-words/2cd7d0763dc3.mp3"
+},
+"Tu te reposes ?": {
+"ar": "قاعدة ترتاح؟",
+"file": "audio/tn-words/7dfb18a9f2c5.mp3"
+},
+"Oui, je dors bien et je bois beaucoup d'eau.": {
+"ar": "إيه، نرقد مليح ونشرب برشا ماء.",
+"file": "audio/tn-words/a23aa7fced10.mp3"
+},
+"Ton amie demande si tu vas mieux. Réponds.": {
+"ar": "صاحبتك تسألك إذا ولّيتي خير. جاوب.",
+"file": "audio/tn-words/07e45d563a81.mp3"
+},
+"Je prends le bus.": {
+"ar": "نركب في الكار.",
+"file": "audio/tn-words/86b632245337.mp3"
+},
+"Je vais au travail à pied.": {
+"ar": "نمشي للخدمة على ساقيّا.",
+"file": "audio/tn-words/2c9e85e8b1fd.mp3"
+},
+"Le métro est rapide.": {
+"ar": "المترو يزرب.",
+"file": "audio/tn-words/fc30e7249d90.mp3"
+},
+"Tu viens comment ?": {
+"ar": "كيفاش تجي؟",
+"file": "audio/tn-words/07f7683592d0.mp3"
+},
+"Quel bus ?": {
+"ar": "آما كار؟",
+"file": "audio/tn-words/b3d16570a6d6.mp3"
+},
+"Le bus numéro cinq.": {
+"ar": "الكار نومرو خمسة.",
+"file": "audio/tn-words/39b4a2d7adab.mp3"
+},
+"On te demande comment tu viens. Tu viens en bus. Réponds.": {
+"ar": "يسألوك كيفاش تجي. تجي بالكار. جاوب.",
+"file": "audio/tn-words/aceeb8fd7d1f.mp3"
+},
+"Où est la gare, s'il vous plaît ?": {
+"ar": "وين المحطّة، يعيشك؟",
+"file": "audio/tn-words/77c12a1212f7.mp3"
+},
+"Tournez à droite.": {
+"ar": "دور على اليمين.",
+"file": "audio/tn-words/89ee500e9d53.mp3"
+},
+"Allez tout droit.": {
+"ar": "امشي طول.",
+"file": "audio/tn-words/1d418f02e663.mp3"
+},
+"Pardon madame, où est la gare ?": {
+"ar": "سامحني مدام، وين المحطّة؟",
+"file": "audio/tn-words/75e6f2dd62f0.mp3"
+},
+"Allez tout droit, puis tournez à gauche.": {
+"ar": "امشي طول، من بعد دور على اليسار.",
+"file": "audio/tn-words/35fa942a5848.mp3"
+},
+"C'est loin ?": {
+"ar": "بعيدة؟",
+"file": "audio/tn-words/c327fcea066f.mp3"
+},
+"Non, c'est tout près. Cinq minutes.": {
+"ar": "لا، قريبة برشا. خمسة دقايق.",
+"file": "audio/tn-words/30ef6bfd6ca9.mp3"
+},
+"Tu cherches la gare. Demande à une dame.": {
+"ar": "تلوّجي على المحطّة. اسألي مدام.",
+"file": "audio/tn-words/4ced78c1cf31.mp3"
+},
+"Je vais à la poste.": {
+"ar": "ماشية للبوسطة.",
+"file": "audio/tn-words/fcf60cdf5534.mp3"
+},
+"L'école est près de la mairie.": {
+"ar": "المكتب قريب من البلدية.",
+"file": "audio/tn-words/6ca57738dada.mp3"
+},
+"Je cherche la banque.": {
+"ar": "نلوّج على البنك.",
+"file": "audio/tn-words/52bcea10fdac.mp3"
+},
+"Tu vas où, Sondes ?": {
+"ar": "وين ماشية، سندس؟",
+"file": "audio/tn-words/0babf93db9c0.mp3"
+},
+"Moi aussi ! On y va ensemble ?": {
+"ar": "حتّى أنا! نمشيو مع بعضنا؟",
+"file": "audio/tn-words/fab639359c4e.mp3"
+},
+"D'accord !": {
+"ar": "باهي!",
+"file": "audio/tn-words/0073257575ae.mp3"
+},
+"Ton amie demande où tu vas. Tu vas à la poste. Réponds.": {
+"ar": "صاحبتك تسألك وين ماشية. ماشية للبوسطة. جاوب.",
+"file": "audio/tn-words/b7008f944487.mp3"
+},
+"Un ticket, s'il vous plaît.": {
+"ar": "تيكي، يعيشك.",
+"file": "audio/tn-words/31463375d469.mp3"
+},
+"Ce bus va à la gare ?": {
+"ar": "الكار هذا يمشي للمحطّة؟",
+"file": "audio/tn-words/f37335f4c47f.mp3"
+},
+"Je descends ici.": {
+"ar": "نهبط هوني.",
+"file": "audio/tn-words/bdb8beb480f0.mp3"
+},
+"Bonjour. Ce bus va à la gare ?": {
+"ar": "صباح الخير. الكار هذا يمشي للمحطّة؟",
+"file": "audio/tn-words/bd3faf86e204.mp3"
+},
+"Oui, madame.": {
+"ar": "إيه، مدام.",
+"file": "audio/tn-words/f7a9989caea2.mp3"
+},
+"Le bus arrive. Tu veux aller à la gare. Demande au chauffeur.": {
+"ar": "الكار جاي. تحبّي تمشي للمحطّة. اسأل الشوفور.",
+"file": "audio/tn-words/13960741cf9d.mp3"
+},
+"Un billet pour Lyon, s'il vous plaît.": {
+"ar": "تيكي لليون، يعيشك.",
+"file": "audio/tn-words/5eff9b62198d.mp3"
+},
+"Le train part à quelle heure ?": {
+"ar": "التران يخرج على آما ساعة؟",
+"file": "audio/tn-words/5dde45ef9311.mp3"
+},
+"Le train est en retard.": {
+"ar": "التران فاخر.",
+"file": "audio/tn-words/80147e9cf971.mp3"
+},
+"Bonjour. Un billet pour Lyon, s'il vous plaît.": {
+"ar": "صباح الخير. تيكي لليون، يعيشك.",
+"file": "audio/tn-words/ba365b1be777.mp3"
+},
+"Aller simple ou aller-retour ?": {
+"ar": "مشية برك ولّا مشية وجية؟",
+"file": "audio/tn-words/fbae5d0828e6.mp3"
+},
+"Aller-retour.": {
+"ar": "مشية وجية.",
+"file": "audio/tn-words/ffa394bea296.mp3"
+},
+"Trente euros. Quai numéro deux.": {
+"ar": "ثلاثين أورو. الرصيف نومرو زوز.",
+"file": "audio/tn-words/9b4c79b2cecd.mp3"
+},
+"Au guichet, tu veux un billet pour Lyon. Demande.": {
+"ar": "في الشبّاك، تحبّي تيكي لليون. اطلب.",
+"file": "audio/tn-words/03e234186097.mp3"
+},
+"La pharmacie est en face de la poste.": {
+"ar": "الفرمسيّة قبالة البوسطة.",
+"file": "audio/tn-words/91d5ca94f6d0.mp3"
+},
+"Le marché est à côté de l'école.": {
+"ar": "السوق بحذا المكتب.",
+"file": "audio/tn-words/db8613bf7c08.mp3"
+},
+"J'attends devant la gare.": {
+"ar": "نستنّى قدّام المحطّة.",
+"file": "audio/tn-words/a67ca38bd0ef.mp3"
+},
+"Tu es où ? Je ne te vois pas.": {
+"ar": "وينك؟ ما نشوفكش.",
+"file": "audio/tn-words/1e076d43a248.mp3"
+},
+"Je suis devant la pharmacie.": {
+"ar": "أنا قدّام الفرمسيّة.",
+"file": "audio/tn-words/c0c0ed9bd2ce.mp3"
+},
+"La pharmacie en face de la poste ?": {
+"ar": "الفرمسيّة اللي قبالة البوسطة؟",
+"file": "audio/tn-words/8169e8f1f445.mp3"
+},
+"Oui, c'est ça. J'attends.": {
+"ar": "إيه، هي هاذيكا. نستنّى.",
+"file": "audio/tn-words/9433c8778b6b.mp3"
+},
+"Ton amie te cherche. Tu es devant la pharmacie. Dis-le.": {
+"ar": "صاحبتك تلوّج عليك. إنتي قدّام الفرمسيّة. قوليها.",
+"file": "audio/tn-words/521d84a171f1.mp3"
+},
+"Un, deux, trois.": {
+"ar": "واحد، زوز، ثلاثة.",
+"file": "audio/tn-words/b5c70555a7c0.mp3"
+},
+"J'ai cinq enfants.": {
+"ar": "عندي خمسة صغار.",
+"file": "audio/tn-words/17a5b68512bc.mp3"
+},
+"Sept, huit, neuf, dix.": {
+"ar": "سبعة، ثمنية، تسعة، عشرة.",
+"file": "audio/tn-words/06037b9f07ec.mp3"
+},
+"Combien de pommes ?": {
+"ar": "قدّاش من تفّاحة؟",
+"file": "audio/tn-words/fab6d8ee14da.mp3"
+},
+"Six pommes, s'il vous plaît.": {
+"ar": "ستّة تفّاحات، يعيشك.",
+"file": "audio/tn-words/a799985375e8.mp3"
+},
+"Et des bananes ?": {
+"ar": "وبنان؟",
+"file": "audio/tn-words/f64537759f5f.mp3"
+},
+"Trois bananes.": {
+"ar": "ثلاثة بنانات.",
+"file": "audio/tn-words/7baf53977603.mp3"
+},
+"Le vendeur demande combien de pommes. Tu en veux six. Réponds.": {
+"ar": "البيّاع يسألك قدّاش من تفّاحة. تحبّي ستّة. جاوب.",
+"file": "audio/tn-words/a5cf4988d56b.mp3"
+},
+"Aujourd'hui, c'est lundi.": {
+"ar": "اليوم الاثنين.",
+"file": "audio/tn-words/5ad5c0775f92.mp3"
+},
+"Dimanche, je me repose.": {
+"ar": "نهار الأحد، نرتاح.",
+"file": "audio/tn-words/6a266506cc39.mp3"
+},
+"Le marché, c'est le samedi.": {
+"ar": "السوق نهار السبت.",
+"file": "audio/tn-words/f0c623e5c277.mp3"
+},
+"On est quel jour aujourd'hui ?": {
+"ar": "اليوم آما نهار؟",
+"file": "audio/tn-words/3ba8e855bd0e.mp3"
+},
+"Aujourd'hui, c'est mardi.": {
+"ar": "اليوم الثلاثاء.",
+"file": "audio/tn-words/bffa174bc2cc.mp3"
+},
+"Le rendez-vous, c'est quand ?": {
+"ar": "الموعد وقتاش؟",
+"file": "audio/tn-words/3daa6d2e0613.mp3"
+},
+"C'est jeudi.": {
+"ar": "نهار الخميس.",
+"file": "audio/tn-words/cbc463221181.mp3"
+},
+"On te demande quel jour on est. C'est lundi. Réponds.": {
+"ar": "يسألوك اليوم آما نهار. الاثنين. جاوب.",
+"file": "audio/tn-words/62cdd25951b8.mp3"
+},
+"Quelle heure est-il ?": {
+"ar": "قدّاش الوقت؟",
+"file": "audio/tn-words/89f6afe4fb5f.mp3"
+},
+"Il est trois heures.": {
+"ar": "الساعة ثلاثة.",
+"file": "audio/tn-words/ce816a67d972.mp3"
+},
+"Il est midi et demie.": {
+"ar": "الساعة ماضي ونصف.",
+"file": "audio/tn-words/c61f61a4ead3.mp3"
+},
+"Pardon, quelle heure est-il ?": {
+"ar": "سامحني، قدّاش الوقت؟",
+"file": "audio/tn-words/15c459b26022.mp3"
+},
+"Il est dix heures et quart.": {
+"ar": "الساعة عشرة وربع.",
+"file": "audio/tn-words/af50bfd791db.mp3"
+},
+"Merci. Le bus arrive à quelle heure ?": {
+"ar": "يعيشك. الكار يوصل على قدّاش؟",
+"file": "audio/tn-words/09fc3acf797f.mp3"
+},
+"À dix heures et demie.": {
+"ar": "على العشرة ونصف.",
+"file": "audio/tn-words/f1afb20c95bc.mp3"
+},
+"Tu veux savoir l'heure. Demande à quelqu'un.": {
+"ar": "تحبّي تعرفي الوقت. اسألي حدّ.",
+"file": "audio/tn-words/375ab4abe1cb.mp3"
+},
+"Le matin, je bois du thé.": {
+"ar": "الصباح، نشرب التاي.",
+"file": "audio/tn-words/e3bb183038fb.mp3"
+},
+"Le soir, je cuisine.": {
+"ar": "العشيّة، نطيّب.",
+"file": "audio/tn-words/a4ec13a16568.mp3"
+},
+"À demain !": {
+"ar": "نتلاقاو غدوة!",
+"file": "audio/tn-words/e47397238fe0.mp3"
+},
+"On se voit demain ?": {
+"ar": "نتلاقاو غدوة؟",
+"file": "audio/tn-words/0435f425d04e.mp3"
+},
+"Oui, demain matin.": {
+"ar": "إيه، غدوة الصباح.",
+"file": "audio/tn-words/b00480747353.mp3"
+},
+"À quelle heure ?": {
+"ar": "على قدّاش؟",
+"file": "audio/tn-words/e35c34d539d2.mp3"
+},
+"À neuf heures. À demain !": {
+"ar": "على التسعة. نتلاقاو غدوة!",
+"file": "audio/tn-words/8bb365d9a588.mp3"
+},
+"Tu quittes ton amie. Tu la revois demain. Qu'est-ce que tu dis ?": {
+"ar": "تفارقي صاحبتك. تشوفيها غدوة. آش تقولّها؟",
+"file": "audio/tn-words/378adbe1eaf1.mp3"
+},
+"Je suis née le cinq avril.": {
+"ar": "أنا مولودة في خمسة أفريل.",
+"file": "audio/tn-words/f4941c84b6ac.mp3"
+},
+"En juillet, il fait chaud.": {
+"ar": "في جويلية، الدنيا سخونة.",
+"file": "audio/tn-words/60ca9fde6295.mp3"
+},
+"Le rendez-vous est le dix janvier.": {
+"ar": "الموعد في عشرة جانفي.",
+"file": "audio/tn-words/9057f3f44c6e.mp3"
+},
+"Votre date de naissance ?": {
+"ar": "تاريخ ميلادك؟",
+"file": "audio/tn-words/395bdf601b49.mp3"
+},
+"Le cinq avril.": {
+"ar": "خمسة أفريل.",
+"file": "audio/tn-words/525efcb89595.mp3"
+},
+"En quelle année ?": {
+"ar": "آما عام؟",
+"file": "audio/tn-words/948d6f796b91.mp3"
+},
+"En mille neuf cent quatre-vingt-cinq.": {
+"ar": "ألف وتسعمية وخمسة وثمانين.",
+"file": "audio/tn-words/a74554eeff4f.mp3"
+},
+"À la mairie, on demande ta date de naissance. Réponds : le cinq avril.": {
+"ar": "في البلدية، يسألوك على تاريخ ميلادك. جاوب: خمسة أفريل.",
+"file": "audio/tn-words/d5ba618a3f98.mp3"
+},
+"Je suis libre mardi.": {
+"ar": "أنا فارغة نهار الثلاثاء.",
+"file": "audio/tn-words/2c62befba3a3.mp3"
+},
+"Mercredi, je suis occupée.": {
+"ar": "الأربعاء، أنا مشغولة.",
+"file": "audio/tn-words/d10cf5504853.mp3"
+},
+"On peut changer le rendez-vous ?": {
+"ar": "نجّمو نبدّلو الموعد؟",
+"file": "audio/tn-words/a10be203276f.mp3"
+},
+"Vous êtes libre mardi à dix heures ?": {
+"ar": "إنتي فارغة الثلاثاء على العشرة؟",
+"file": "audio/tn-words/4f49eeee6ce5.mp3"
+},
+"Non, mardi je suis occupée.": {
+"ar": "لا، الثلاثاء أنا مشغولة.",
+"file": "audio/tn-words/12a89f96e0e5.mp3"
+},
+"Et jeudi ?": {
+"ar": "والخميس؟",
+"file": "audio/tn-words/d03573c2d364.mp3"
+},
+"Jeudi, c'est parfait.": {
+"ar": "الخميس، باهي برشا.",
+"file": "audio/tn-words/f7fb45057bf9.mp3"
+},
+"On te propose mercredi, mais tu es occupée. Réponds.": {
+"ar": "عرضو عليك الأربعاء، أما إنتي مشغولة. جاوب.",
+"file": "audio/tn-words/534c017134ee.mp3"
+},
+"Allô, bonjour.": {
+"ar": "آلو، صباح الخير.",
+"file": "audio/tn-words/01a9f5a56cc7.mp3"
+},
+"C'est Sondes.": {
+"ar": "أنا سندس.",
+"file": "audio/tn-words/6d20ea22979d.mp3"
+},
+"Vous pouvez rappeler plus tard ?": {
+"ar": "تنجّم تطلب من بعد؟",
+"file": "audio/tn-words/a914b9301ce3.mp3"
+},
+"Allô ?": {
+"ar": "آلو؟",
+"file": "audio/tn-words/9e59a566594e.mp3"
+},
+"Allô, bonjour. C'est Sondes.": {
+"ar": "آلو، صباح الخير. أنا سندس.",
+"file": "audio/tn-words/85b3ad95ca05.mp3"
+},
+"Bonjour Sondes ! Ça va ?": {
+"ar": "عسلامة سندس! لاباس؟",
+"file": "audio/tn-words/a4a261a09e50.mp3"
+},
+"Ça va. Imen est là ?": {
+"ar": "لاباس. إيمان موجودة؟",
+"file": "audio/tn-words/c46c365b4221.mp3"
+},
+"Le téléphone sonne. Tu réponds. Qu'est-ce que tu dis ?": {
+"ar": "التليفون يرنّ. تجاوب. آش تقول؟",
+"file": "audio/tn-words/642fcf4cc364.mp3"
+},
+"Mon numéro, c'est le zéro six…": {
+"ar": "النومرو متاعي، صفر ستّة…",
+"file": "audio/tn-words/cdaa22ab10e1.mp3"
+},
+"Vous pouvez répéter le numéro ?": {
+"ar": "تنجّم تعاود النومرو؟",
+"file": "audio/tn-words/0c1572a55eed.mp3"
+},
+"Je vous donne mon numéro.": {
+"ar": "باش نعطيك النومرو متاعي.",
+"file": "audio/tn-words/477ca7633ef3.mp3"
+},
+"Votre numéro de téléphone ?": {
+"ar": "النومرو متاع التليفون متاعك؟",
+"file": "audio/tn-words/a68d967a4c29.mp3"
+},
+"Zéro six, douze, trente-quatre…": {
+"ar": "صفر ستّة، اثناش، أربعة وثلاثين…",
+"file": "audio/tn-words/828afebd033b.mp3"
+},
+"Pardon, vous pouvez répéter ?": {
+"ar": "سامحني، تنجّم تعاود؟",
+"file": "audio/tn-words/ebfd78f8ec84.mp3"
+},
+"Zéro six, douze, trente-quatre.": {
+"ar": "صفر ستّة، اثناش، أربعة وثلاثين.",
+"file": "audio/tn-words/787ffc5b0fcd.mp3"
+},
+"On te demande ton numéro. Commence par dire : mon numéro, c'est…": {
+"ar": "يسألوك على النومرو متاعك. ابدا بـ: النومرو متاعي…",
+"file": "audio/tn-words/9e15f38d1e16.mp3"
+},
+"Mon numéro, c'est le zéro six.": {
+"ar": "النومرو متاعي، صفر ستّة.",
+"file": "audio/tn-words/52997bebece2.mp3"
+},
+"Je voudrais prendre rendez-vous.": {
+"ar": "نحبّ ناخو موعد.",
+"file": "audio/tn-words/cfda18b24478.mp3"
+},
+"Je dois annuler mon rendez-vous.": {
+"ar": "لازمني نبطّل الموعد متاعي.",
+"file": "audio/tn-words/3f14be899e2d.mp3"
+},
+"C'est d'accord, merci.": {
+"ar": "باهي، يعيشك.",
+"file": "audio/tn-words/5e1ddaad9bc0.mp3"
+},
+"Cabinet médical, bonjour.": {
+"ar": "عيادة الطبيب، صباح الخير.",
+"file": "audio/tn-words/a259a6b2dd46.mp3"
+},
+"Bonjour, je voudrais prendre rendez-vous.": {
+"ar": "صباح الخير، نحبّ ناخو موعد.",
+"file": "audio/tn-words/f03a2d86c624.mp3"
+},
+"Lundi à quinze heures, ça vous va ?": {
+"ar": "الاثنين على الثلاثة العشيّة، يصلحلك؟",
+"file": "audio/tn-words/add93cc92831.mp3"
+},
+"Tu appelles le médecin. Demande un rendez-vous.": {
+"ar": "تطلب للطبيب. اطلب موعد.",
+"file": "audio/tn-words/84caffbc854e.mp3"
+},
+"Voici ma carte d'identité.": {
+"ar": "هاي بطاقة التعريف متاعي.",
+"file": "audio/tn-words/f5608a29259d.mp3"
+},
+"Où est-ce que je signe ?": {
+"ar": "وين نصحّح؟",
+"file": "audio/tn-words/369f2e02c14c.mp3"
+},
+"Il manque un papier ?": {
+"ar": "تنقص ورقة؟",
+"file": "audio/tn-words/2cad9df69263.mp3"
+},
+"Bonjour. Vous avez votre passeport ?": {
+"ar": "صباح الخير. عندك الباسبور متاعك؟",
+"file": "audio/tn-words/ef4aeddbd804.mp3"
+},
+"Oui, voici mon passeport.": {
+"ar": "إيه، هاو الباسبور متاعي.",
+"file": "audio/tn-words/925a14d0ec90.mp3"
+},
+"Merci. Signez ici, s'il vous plaît.": {
+"ar": "يعيشك. صحّح هوني، يعيشك.",
+"file": "audio/tn-words/5cea960b40f7.mp3"
+},
+"Ici ? D'accord.": {
+"ar": "هوني؟ باهي.",
+"file": "audio/tn-words/f04fc7b43090.mp3"
+},
+"On te demande une pièce d'identité. Donne ta carte. Qu'est-ce que tu dis ?": {
+"ar": "يطلبو منك ورقة تعريف. عطي الكارطة متاعك. آش تقول؟",
+"file": "audio/tn-words/34c5d26198b2.mp3"
+},
+"Je voudrais envoyer ce colis.": {
+"ar": "نحبّ نبعث الكوليه هذا.",
+"file": "audio/tn-words/bb0e0be6aa4f.mp3"
+},
+"Un timbre pour la Tunisie, s'il vous plaît.": {
+"ar": "تانبر لتونس، يعيشك.",
+"file": "audio/tn-words/122c674e41eb.mp3"
+},
+"Je viens chercher un colis.": {
+"ar": "جيت ناخو كوليه.",
+"file": "audio/tn-words/2de4f00b51e4.mp3"
+},
+"Bonjour. Je voudrais envoyer ce colis en Tunisie.": {
+"ar": "صباح الخير. نحبّ نبعث الكوليه هذا لتونس.",
+"file": "audio/tn-words/2c2938ac2737.mp3"
+},
+"Posez-le ici. Huit euros, s'il vous plaît.": {
+"ar": "حطّو هوني. ثمنية أورو، يعيشك.",
+"file": "audio/tn-words/32790431838f.mp3"
+},
+"Il arrive quand ?": {
+"ar": "يوصل وقتاش؟",
+"file": "audio/tn-words/7e769d73740a.mp3"
+},
+"Dans une semaine.": {
+"ar": "في جمعة.",
+"file": "audio/tn-words/48f2cfe2849e.mp3"
+},
+"À la poste, tu veux envoyer un colis. Qu'est-ce que tu dis ?": {
+"ar": "في البوسطة، تحبّي تبعثي كوليه. آش تقول؟",
+"file": "audio/tn-words/c94205dcaf71.mp3"
+},
+"Vous pouvez m'aider, s'il vous plaît ?": {
+"ar": "تنجّم تعاوني، يعيشك؟",
+"file": "audio/tn-words/c68f6ab0da82.mp3"
+},
+"Je ne sais pas lire.": {
+"ar": "ما نعرفش نقرا.",
+"file": "audio/tn-words/a1cbfcc130b6.mp3"
+},
+"Vous pouvez écrire pour moi ?": {
+"ar": "تنجّم تكتبلي؟",
+"file": "audio/tn-words/26bbd9237b03.mp3"
+},
+"Pardon, vous pouvez m'aider, s'il vous plaît ?": {
+"ar": "سامحني، تنجّم تعاوني، يعيشك؟",
+"file": "audio/tn-words/994cd8fc3269.mp3"
+},
+"Oui, bien sûr.": {
+"ar": "إيه، أكيد.",
+"file": "audio/tn-words/fd12e6179446.mp3"
+},
+"Je ne sais pas remplir ce papier.": {
+"ar": "ما نعرفش نعمّر الورقة هاذي.",
+"file": "audio/tn-words/5ebcabcb84fd.mp3"
+},
+"Je vais vous expliquer.": {
+"ar": "باش نفسّرلك.",
+"file": "audio/tn-words/064b567555a0.mp3"
+},
+"Tu as un papier à remplir. Demande de l'aide.": {
+"ar": "عندك ورقة تعمّرها. اطلب المعاونة.",
+"file": "audio/tn-words/58872b4b10f4.mp3"
+},
+"Je m'appelle Sondes, je viens de Tunisie.": {
+"ar": "اسمي سندس، جاية من تونس.",
+"file": "audio/tn-words/d1e244d9a4f8.mp3"
+},
+"J'habite en France avec ma famille.": {
+"ar": "نسكن في فرانسا مع عايلتي.",
+"file": "audio/tn-words/fdfa2e5c7a6b.mp3"
+},
+"Je parle arabe et un peu français.": {
+"ar": "نحكي عربي وشويّة فرنسي.",
+"file": "audio/tn-words/362c96febce4.mp3"
+},
+"Présentez-vous, s'il vous plaît.": {
+"ar": "عرّف بروحك، يعيشك.",
+"file": "audio/tn-words/a8c2d88ca4dd.mp3"
+},
+"Je m'appelle Sondes. Je viens de Tunisie.": {
+"ar": "اسمي سندس. جاية من تونس.",
+"file": "audio/tn-words/7e59cce6eac9.mp3"
+},
+"Vous parlez français ?": {
+"ar": "تحكي فرنسي؟",
+"file": "audio/tn-words/f12f636bb4a7.mp3"
+},
+"Je parle un peu français. J'apprends.": {
+"ar": "نحكي شويّة فرنسي. قاعدة نتعلّم.",
+"file": "audio/tn-words/ab9a99370e4e.mp3"
+},
+"Présente-toi : ton prénom et ton pays.": {
+"ar": "عرّف بروحك: اسمك وبلادك.",
+"file": "audio/tn-words/72b1629d846d.mp3"
+},
+"Je me lève à sept heures.": {
+"ar": "نقوم على السبعة.",
+"file": "audio/tn-words/d6d596d7edfa.mp3"
+},
+"J'accompagne les enfants à l'école.": {
+"ar": "نوصّل الصغار للمكتب.",
+"file": "audio/tn-words/09abe61a309e.mp3"
+},
+"Le soir, je me repose.": {
+"ar": "في العشيّة، نرتاح.",
+"file": "audio/tn-words/b51713553161.mp3"
+},
+"Qu'est-ce que tu fais le matin ?": {
+"ar": "آش تعمل في الصباح؟",
+"file": "audio/tn-words/82b0bc709ea9.mp3"
+},
+"Je me lève à sept heures et je prépare le petit déjeuner.": {
+"ar": "نقوم على السبعة ونحضّر فطور الصباح.",
+"file": "audio/tn-words/92fe403e13cf.mp3"
+},
+"Et après ?": {
+"ar": "ومن بعد؟",
+"file": "audio/tn-words/7c001f8c45bb.mp3"
+},
+"Dis à quelle heure tu te lèves. Sept heures.": {
+"ar": "قول على قدّاش تقوم. السبعة.",
+"file": "audio/tn-words/47517fff49a1.mp3"
+},
+"J'ai perdu mon chemin.": {
+"ar": "تلفتلي الثنية.",
+"file": "audio/tn-words/e73662546e22.mp3"
+},
+"Le magasin est fermé.": {
+"ar": "الحانوت مسكّر.",
+"file": "audio/tn-words/5e04414bbd13.mp3"
+},
+"J'ai oublié mon sac.": {
+"ar": "نسيت الساك متاعي.",
+"file": "audio/tn-words/0ba88f3390cf.mp3"
+},
+"Pardon, j'ai perdu mon chemin. Où est la rue Victor Hugo ?": {
+"ar": "سامحني، تلفتلي الثنية. وين نهج فيكتور هوغو؟",
+"file": "audio/tn-words/512d905d541e.mp3"
+},
+"C'est à gauche, après la banque.": {
+"ar": "على اليسار، بعد البنك.",
+"file": "audio/tn-words/fcdd67de4116.mp3"
+},
+"Non, deux minutes à pied.": {
+"ar": "لا، زوز دقايق على الساقين.",
+"file": "audio/tn-words/290a94314860.mp3"
+},
+"Tu es perdue. Dis-le à quelqu'un.": {
+"ar": "إنتي تالفة. قوليها لحدّ.",
+"file": "audio/tn-words/63bdb264be15.mp3"
+},
+"Pardon, j'ai perdu mon chemin.": {
+"ar": "سامحني، تلفتلي الثنية.",
+"file": "audio/tn-words/9212d5ab0307.mp3"
+},
+"C'est difficile, mais j'apprends.": {
+"ar": "صعيب، أما قاعدة نتعلّم.",
+"file": "audio/tn-words/733923b9a2c6.mp3"
+},
+"Je préfère le thé.": {
+"ar": "نفضّل التاي.",
+"file": "audio/tn-words/f198ea98ef49.mp3"
+},
+"Je suis d'accord.": {
+"ar": "أنا موافقة.",
+"file": "audio/tn-words/17c94fa80908.mp3"
+},
+"Le français, c'est difficile ?": {
+"ar": "الفرنسي صعيب؟",
+"file": "audio/tn-words/6b5c78b43f9a.mp3"
+},
+"Tu préfères parler ou écrire ?": {
+"ar": "تفضّل تحكي ولّا تكتب؟",
+"file": "audio/tn-words/4bd75af9b9b6.mp3"
+},
+"Je préfère parler.": {
+"ar": "نفضّل نحكي.",
+"file": "audio/tn-words/18945b8d3245.mp3"
+},
+"On te demande si le français est difficile. Réponds.": {
+"ar": "يسألوك إذا الفرنسي صعيب. جاوب.",
+"file": "audio/tn-words/3ea3dfa8cf5a.mp3"
+},
+"Hier, je suis allée au marché.": {
+"ar": "البارح، مشيت للسوق.",
+"file": "audio/tn-words/75109538c956.mp3"
+},
+"J'ai vu mon amie.": {
+"ar": "شفت صاحبتي.",
+"file": "audio/tn-words/19134dfc5743.mp3"
+},
+"C'était bien.": {
+"ar": "كانت باهية.",
+"file": "audio/tn-words/2e06543017f9.mp3"
+},
+"Qu'est-ce que tu as fait hier ?": {
+"ar": "آش عملت البارح؟",
+"file": "audio/tn-words/519068a9cdbb.mp3"
+},
+"Avec qui ?": {
+"ar": "مع شكون؟",
+"file": "audio/tn-words/87b931bc12a9.mp3"
+},
+"Avec ma belle-sœur. C'était bien.": {
+"ar": "مع سلفتي. كانت باهية.",
+"file": "audio/tn-words/c1608bc1345a.mp3"
+},
+"Raconte : hier, tu es allée au marché.": {
+"ar": "احكي: البارح، مشيتي للسوق.",
+"file": "audio/tn-words/9cbd6c136a87.mp3"
+},
+"Je peux le faire toute seule.": {
+"ar": "نجّم نعملها وحدي.",
+"file": "audio/tn-words/dc074e4214f9.mp3"
+},
+"Je sais écrire mon prénom.": {
+"ar": "نعرف نكتب اسمي.",
+"file": "audio/tn-words/a7cdbe180884.mp3"
+},
+"Je parle français !": {
+"ar": "نحكي فرنسي!",
+"file": "audio/tn-words/dd4159f05437.mp3"
+},
+"Bravo Sondes ! Tu parles bien français maintenant.": {
+"ar": "برافو سندس! ولّيتي تحكي فرنسي مليح.",
+"file": "audio/tn-words/bc6d8354c227.mp3"
+},
+"Merci ! Je sais écrire mon prénom.": {
+"ar": "يعيشك! نعرف نكتب اسمي.",
+"file": "audio/tn-words/2f64fa5ed07d.mp3"
+},
+"Tu peux l'écrire ?": {
+"ar": "تنجّم تكتبو؟",
+"file": "audio/tn-words/fa91da27e2e6.mp3"
+},
+"Oui, je peux le faire toute seule !": {
+"ar": "إيه، نجّم نعملها وحدي!",
+"file": "audio/tn-words/e266ef257d3a.mp3"
+},
+"Dis fièrement : je parle français !": {
+"ar": "قولي وإنتي فرحانة: نحكي فرنسي!",
+"file": "audio/tn-words/b210c1279903.mp3"
+},
+"C'est la sortie.": {
+"ar": "هاذي الخرجة.",
+"file": "audio/tn-words/90558ebcabc5.mp3"
+},
+"La porte est fermée.": {
+"ar": "الباب مسكّر.",
+"file": "audio/tn-words/f6b397c68325.mp3"
+},
+"Le magasin est ouvert.": {
+"ar": "الحانوت محلول.",
+"file": "audio/tn-words/e6a29d78d0cb.mp3"
+},
+"Excusez-moi, c'est ouvert ?": {
+"ar": "سامحني، محلول؟",
+"file": "audio/tn-words/4fdd9188b5e0.mp3"
+},
+"Non, c'est fermé.": {
+"ar": "لا، مسكّر.",
+"file": "audio/tn-words/455bf0be0216.mp3"
+},
+"Ah, merci !": {
+"ar": "آه، يعيشك!",
+"file": "audio/tn-words/8d07e3d2a0eb.mp3"
+},
+"De rien.": {
+"ar": "بلا مزيّة.",
+"file": "audio/tn-words/22181018031f.mp3"
+},
+"Sur la porte, c'est écrit : poussez. Qu'est-ce que tu fais ?": {
+"ar": "على الباب مكتوب: ادفع. آش تعمل؟",
+"file": "audio/tn-words/c818dfd7120b.mp3"
+},
+"Je pousse la porte.": {
+"ar": "ندفع الباب.",
+"file": "audio/tn-words/86d49a8d72c0.mp3"
+},
+"Où est la pharmacie ?": {
+"ar": "وين الفرمسيّة؟",
+"file": "audio/tn-words/9430eedd0988.mp3"
+},
+"Je cherche l'hôpital.": {
+"ar": "نلوّج على السبيطار.",
+"file": "audio/tn-words/15a76158075c.mp3"
+},
+"La poste est fermée.": {
+"ar": "البوسطة مسكّرة.",
+"file": "audio/tn-words/c8b9ef29801e.mp3"
+},
+"Pardon monsieur, où est la pharmacie ?": {
+"ar": "سامحني سيدي، وين الفرمسيّة؟",
+"file": "audio/tn-words/240ae80a089f.mp3"
+},
+"La pharmacie ? Tout droit, puis à droite.": {
+"ar": "الفرمسيّة؟ امشي طول، من بعد على اليمين.",
+"file": "audio/tn-words/68e1b81cbef8.mp3"
+},
+"De rien, madame.": {
+"ar": "بلا مزيّة، مدام.",
+"file": "audio/tn-words/fff321f95ca1.mp3"
+},
+"Ton enfant est malade le soir. Tu cherches des médicaments. Où est-ce que tu vas ?": {
+"ar": "وليدك مريض في الليل. تلوّجي على دواء. وين تمشي؟",
+"file": "audio/tn-words/97a39ac5c3f3.mp3"
+},
+"Je vais à la pharmacie.": {
+"ar": "نمشي للفرمسيّة.",
+"file": "audio/tn-words/71674baf26ae.mp3"
+},
+"Où est l'arrêt de bus ?": {
+"ar": "وين محطّة الكار؟",
+"file": "audio/tn-words/b9305a7367d4.mp3"
+},
+"Le bus numéro trois.": {
+"ar": "الكار نومرو ثلاثة.",
+"file": "audio/tn-words/dacdde6bb4fb.mp3"
+},
+"Bonjour, ce bus va à la gare ?": {
+"ar": "صباح الخير، الكار هذا يمشي للمحطّة؟",
+"file": "audio/tn-words/54432bfa86bf.mp3"
+},
+"Oui, montez !": {
+"ar": "إيه، اطلع!",
+"file": "audio/tn-words/6c0c5582db6a.mp3"
+},
+"Merci. Un ticket, s'il vous plaît.": {
+"ar": "يعيشك. تيكي، يعيشك.",
+"file": "audio/tn-words/002d5fffa065.mp3"
+},
+"Voilà. Deux euros.": {
+"ar": "هاو. زوز أورو.",
+"file": "audio/tn-words/86fa8fd0a372.mp3"
+},
+"Le bus arrive. Tu veux savoir s'il va à la gare. Qu'est-ce que tu demandes au chauffeur ?": {
+"ar": "الكار جاي. تحبّي تعرفي إذا يمشي للمحطّة. آش تسألي الشوفور؟",
+"file": "audio/tn-words/3a9c930d461a.mp3"
+},
+"Attention, danger !": {
+"ar": "ردّ بالك، خطر!",
+"file": "audio/tn-words/de5655392c69.mp3"
+},
+"C'est interdit.": {
+"ar": "ممنوع.",
+"file": "audio/tn-words/7330f5435c33.mp3"
+},
+"Pardon madame, où sont les toilettes ?": {
+"ar": "سامحني مدام، وين التواليت؟",
+"file": "audio/tn-words/0f40c239661f.mp3"
+},
+"Au fond, à gauche.": {
+"ar": "في اللوطا، على اليسار.",
+"file": "audio/tn-words/b7609f3544de.mp3"
+},
+"Merci. Et la caisse ?": {
+"ar": "يعيشك. والكاسة؟",
+"file": "audio/tn-words/764eb4657c3c.mp3"
+},
+"La caisse est là-bas.": {
+"ar": "الكاسة غادي.",
+"file": "audio/tn-words/7ca1fa4d4fea.mp3"
+},
+"Tu es au supermarché. Tu cherches les toilettes. Qu'est-ce que tu demandes ?": {
+"ar": "إنتي في المغازة. تلوّجي على التواليت. آش تسألي؟",
+"file": "audio/tn-words/d0c3014d7ed6.mp3"
+},
+"Ça fait cinq euros.": {
+"ar": "تعمل خمسة أورو.",
+"file": "audio/tn-words/ac593879109c.mp3"
+},
+"Bonjour, c'est combien ?": {
+"ar": "صباح الخير، بقدّاش؟",
+"file": "audio/tn-words/f291ab1c551f.mp3"
+},
+"Deux euros, madame.": {
+"ar": "زوز أورو، مدام.",
+"file": "audio/tn-words/d731cbd28368.mp3"
+},
+"Voilà deux euros.": {
+"ar": "هاو زوز أورو.",
+"file": "audio/tn-words/326213c8c50d.mp3"
+},
+"Au marché, tu veux savoir le prix des tomates. Qu'est-ce que tu dis ?": {
+"ar": "في السوق، تحبّي تعرفي سوم الطماطم. آش تقول؟",
+"file": "audio/tn-words/c487ce96c562.mp3"
+},
+"Je me lave les cheveux.": {
+"ar": "نغسل شعري.",
+"file": "audio/tn-words/34c095a0435e.mp3"
+},
+"Ouvre la bouche.": {
+"ar": "حلّ فمّك.",
+"file": "audio/tn-words/44d64cb037e1.mp3"
+},
+"Bonjour Sondes. Ouvre la bouche, s'il te plaît.": {
+"ar": "صباح الخير سندس. حلّ فمّك، يعيشك.",
+"file": "audio/tn-words/1814e5676bc1.mp3"
+},
+"Comme ça ?": {
+"ar": "هكّا؟",
+"file": "audio/tn-words/2710c40018ec.mp3"
+},
+"Oui, très bien. Tu as mal où ?": {
+"ar": "إيه، مليح برشا. وين يوجعك؟",
+"file": "audio/tn-words/9f567ddc0c1e.mp3"
+},
+"Le médecin demande où tu as mal. Tu as mal à l'oreille. Réponds.": {
+"ar": "الطبيب يسألك وين يوجعك. وذنك توجعك. جاوب.",
+"file": "audio/tn-words/b187605bc0d7.mp3"
+},
+"J'ai mal à l'épaule.": {
+"ar": "كتفي يوجعني.",
+"file": "audio/tn-words/91133abdea78.mp3"
+},
+"Je lève le bras.": {
+"ar": "نرفع ذراعي.",
+"file": "audio/tn-words/b1a6c2185e18.mp3"
+},
+"Je me suis coupé le doigt.": {
+"ar": "قصّيت صبعي.",
+"file": "audio/tn-words/b6ba251616de.mp3"
+},
+"Qu'est-ce que tu as, Sondes ?": {
+"ar": "آش بيك، سندس؟",
+"file": "audio/tn-words/a36cd0169642.mp3"
+},
+"Montre-moi ta main.": {
+"ar": "ورّيني يدّك.",
+"file": "audio/tn-words/db8994af04bf.mp3"
+},
+"Voilà. Ça saigne un peu.": {
+"ar": "هاو. تسيل فيه شويّة دمّ.",
+"file": "audio/tn-words/3ca692ea748a.mp3"
+},
+"Tu as mal à l'épaule. Dis-le au médecin.": {
+"ar": "كتفك يوجعك. قولها للطبيب.",
+"file": "audio/tn-words/a2aba2ba8833.mp3"
+},
+"Je me suis tordu la cheville.": {
+"ar": "تفكّكت ساقي.",
+"file": "audio/tn-words/8485afaabfc2.mp3"
+},
+"Pourquoi tu marches doucement ?": {
+"ar": "علاش تمشي بالشويّة؟",
+"file": "audio/tn-words/da7a7e4ae684.mp3"
+},
+"Je suis tombée. J'ai mal au genou.": {
+"ar": "طحت. ركبتي توجعني.",
+"file": "audio/tn-words/45d9962cc032.mp3"
+},
+"Assieds-toi. Tu veux de la glace ?": {
+"ar": "اقعد. تحبّ الثلج؟",
+"file": "audio/tn-words/ee494ad4b907.mp3"
+},
+"Tu es tombée. Ton amie demande ce que tu as. Tu as mal au genou. Réponds.": {
+"ar": "طحتي. صاحبتك تسألك آش بيك. ركبتك توجعك. جاوب.",
+"file": "audio/tn-words/6273254a4d43.mp3"
+},
+"Je me lave les mains.": {
+"ar": "نغسل يديّا.",
+"file": "audio/tn-words/69e5148757e1.mp3"
+},
+"Je me brosse les dents.": {
+"ar": "نفرك سنيني.",
+"file": "audio/tn-words/1d539ca188e6.mp3"
+},
+"Je prends une douche.": {
+"ar": "ناخو دوش.",
+"file": "audio/tn-words/7b9bfc6722d8.mp3"
+},
+"Les enfants, à table !": {
+"ar": "يا صغار، للطاولة!",
+"file": "audio/tn-words/56305d9a9ead.mp3"
+},
+"Attendez, d'abord on se lave les mains.": {
+"ar": "استنّاو، قبل نغسلو يدينا.",
+"file": "audio/tn-words/42d4c3f62efe.mp3"
+},
+"Avec du savon ?": {
+"ar": "بالصابون؟",
+"file": "audio/tn-words/b90e8de027b5.mp3"
+},
+"Oui, avec du savon.": {
+"ar": "إيه، بالصابون.",
+"file": "audio/tn-words/1628b8515fa6.mp3"
+},
+"Avant de manger, qu'est-ce que tu fais ? Dis-le.": {
+"ar": "قبل ما تاكل، آش تعمل؟ قولها.",
+"file": "audio/tn-words/757c637c609d.mp3"
+},
+"Je mets mon pantalon.": {
+"ar": "نلبس السروال متاعي.",
+"file": "audio/tn-words/c9a545f22ee5.mp3"
+},
+"J'aime cette robe.": {
+"ar": "نحبّ الروبة هاذي.",
+"file": "audio/tn-words/4507592aa55a.mp3"
+},
+"Où est mon pull ?": {
+"ar": "وين البول متاعي؟",
+"file": "audio/tn-words/f47ad63321ea.mp3"
+},
+"Maman, où est mon pull ?": {
+"ar": "ماما، وين البول متاعي؟",
+"file": "audio/tn-words/9fc6d583ddc1.mp3"
+},
+"Il est dans l'armoire.": {
+"ar": "في الخزانة.",
+"file": "audio/tn-words/e2f47f48baeb.mp3"
+},
+"Et mon pantalon ?": {
+"ar": "والسروال متاعي؟",
+"file": "audio/tn-words/b075170f7fb7.mp3"
+},
+"Sur la chaise.": {
+"ar": "على الكرسي.",
+"file": "audio/tn-words/ef5db8b31134.mp3"
+},
+"Tu cherches ton pull. Qu'est-ce que tu demandes ?": {
+"ar": "تلوّجي على البول متاعك. آش تسألي؟",
+"file": "audio/tn-words/420c53f201d5.mp3"
+},
+"Je mets mes chaussures.": {
+"ar": "نلبس صبابطي.",
+"file": "audio/tn-words/fe868d91433d.mp3"
+},
+"Il me faut des chaussettes.": {
+"ar": "لازمني كلاسط.",
+"file": "audio/tn-words/da0d1267dc70.mp3"
+},
+"On y va, Sondes ?": {
+"ar": "نمشيو، سندس؟",
+"file": "audio/tn-words/9c101001a222.mp3"
+},
+"Attends, je mets mes chaussures.": {
+"ar": "استنّى، نلبس صبابطي.",
+"file": "audio/tn-words/b0de59944c73.mp3"
+},
+"Prends ton écharpe, il fait froid.": {
+"ar": "هزّ الشاش متاعك، الدنيا بردة.",
+"file": "audio/tn-words/f1a8d4a7f8e1.mp3"
+},
+"D'accord. Et mes gants aussi.": {
+"ar": "باهي. وحتّى الليڨات متاعي.",
+"file": "audio/tn-words/a71ae3360164.mp3"
+},
+"Tu es partie sans ton sac. Dis-le à ton amie.": {
+"ar": "خرجتي بلاش الساك متاعك. قولها لصاحبتك.",
+"file": "audio/tn-words/5d5b405735a2.mp3"
+},
+"Il fait froid, mets ton manteau.": {
+"ar": "الدنيا بردة، البس الكبّوط متاعك.",
+"file": "audio/tn-words/b465c1b77baa.mp3"
+},
+"Il pleut, prends le parapluie.": {
+"ar": "الدنيا تصبّ، هزّ المظلّة.",
+"file": "audio/tn-words/6a3b6ae7528a.mp3"
+},
+"Il fait chaud aujourd'hui.": {
+"ar": "الدنيا سخونة اليوم.",
+"file": "audio/tn-words/3985006d232a.mp3"
+},
+"Maman, il pleut !": {
+"ar": "ماما، الدنيا تصبّ!",
+"file": "audio/tn-words/4b69be192473.mp3"
+},
+"Prends le parapluie.": {
+"ar": "هزّ المظلّة.",
+"file": "audio/tn-words/14d2f0e3b7f8.mp3"
+},
+"Et il fait froid ?": {
+"ar": "والدنيا بردة؟",
+"file": "audio/tn-words/18cb10e9690e.mp3"
+},
+"Oui, mets ton manteau et ton bonnet.": {
+"ar": "إيه، البس الكبّوط والشاشيّة.",
+"file": "audio/tn-words/f258fc3b2845.mp3"
+},
+"Il pleut. Ton fils sort. Qu'est-ce que tu lui dis ?": {
+"ar": "الدنيا تصبّ. وليدك خارج. آش تقولّو؟",
+"file": "audio/tn-words/12cf66c01114.mp3"
+},
+"Je peux essayer ?": {
+"ar": "نجّم نجرّب؟",
+"file": "audio/tn-words/eaa2a1d2bdab.mp3"
+},
+"C'est trop petit.": {
+"ar": "صغير برشا.",
+"file": "audio/tn-words/cbf17f844f5a.mp3"
+},
+"Vous avez plus grand ?": {
+"ar": "عندكم أكبر؟",
+"file": "audio/tn-words/3d65e98a6087.mp3"
+},
+"Bonjour. Je peux essayer cette robe ?": {
+"ar": "صباح الخير. نجّم نجرّب الروبة هاذي؟",
+"file": "audio/tn-words/5c6aee3f4c56.mp3"
+},
+"Oui, la cabine est là-bas.": {
+"ar": "إيه، الكابين غادي.",
+"file": "audio/tn-words/3583d2e06618.mp3"
+},
+"C'est trop petit. Vous avez plus grand ?": {
+"ar": "صغيرة برشا. عندكم أكبر؟",
+"file": "audio/tn-words/7de5752f58c0.mp3"
+},
+"Oui, voilà la taille au-dessus.": {
+"ar": "إيه، هاي القياس اللي فوقها.",
+"file": "audio/tn-words/5bf53c136fc7.mp3"
+},
+"Tu essaies une robe. Elle est trop petite. Qu'est-ce que tu demandes à la vendeuse ?": {
+"ar": "قاعدة تجرّب في روبة. صغيرة برشا. آش تسألي البيّاعة؟",
+"file": "audio/tn-words/e6c4b740668a.mp3"
+},
+"Je suis contente.": {
+"ar": "أنا فرحانة.",
+"file": "audio/tn-words/fbdb23f4f11b.mp3"
+},
+"Pourquoi tu es triste ?": {
+"ar": "علاش إنتي حزينة؟",
+"file": "audio/tn-words/caf90f72a672.mp3"
+},
+"Ça va, Sondes ? Tu as l'air fatiguée.": {
+"ar": "لاباس، سندس؟ تبان عليك عيّانة.",
+"file": "audio/tn-words/39262b07f2ec.mp3"
+},
+"Oui, je suis fatiguée.": {
+"ar": "إيه، أنا عيّانة.",
+"file": "audio/tn-words/2a4bef9cb645.mp3"
+},
+"Repose-toi un peu.": {
+"ar": "ارتاح شويّة.",
+"file": "audio/tn-words/0bf89bc0424d.mp3"
+},
+"Merci. Je suis contente que tu sois là.": {
+"ar": "يعيشك. أنا فرحانة اللي إنتي هوني.",
+"file": "audio/tn-words/4e9ee388725b.mp3"
+},
+"Ton amie demande comment tu te sens. Tu es contente. Réponds.": {
+"ar": "صاحبتك تسألك كيفاش تحسّ. إنتي فرحانة. جاوب.",
+"file": "audio/tn-words/b33b6b01fcec.mp3"
+},
+"J'ai faim.": {
+"ar": "أنا جيعانة.",
+"file": "audio/tn-words/78227215c845.mp3"
+},
+"J'ai soif, je veux de l'eau.": {
+"ar": "أنا عطشانة، نحبّ ماء.",
+"file": "audio/tn-words/e6d38dd368fd.mp3"
+},
+"N'aie pas peur.": {
+"ar": "ما تخافش.",
+"file": "audio/tn-words/4cb2694ad4e1.mp3"
+},
+"Maman, j'ai peur. Il fait noir.": {
+"ar": "ماما، خايف. الدنيا ظلام.",
+"file": "audio/tn-words/f1b845ab9ed4.mp3"
+},
+"N'aie pas peur, je suis là.": {
+"ar": "ما تخافش، أنا هوني.",
+"file": "audio/tn-words/01d25682e08d.mp3"
+},
+"Et j'ai soif.": {
+"ar": "وأنا عطشان.",
+"file": "audio/tn-words/20bf781f96d3.mp3"
+},
+"Tiens, voilà de l'eau.": {
+"ar": "هاك، هاو الماء.",
+"file": "audio/tn-words/cec64ace4c53.mp3"
+},
+"Il est midi. Tu veux manger. Qu'est-ce que tu dis ?": {
+"ar": "الساعة الثناش متاع النهار. تحبّي تاكلي. آش تقولي؟",
+"file": "audio/tn-words/d99ffd9938fc.mp3"
+},
+"Ça ne va pas aujourd'hui.": {
+"ar": "موش لاباس اليوم.",
+"file": "audio/tn-words/25ca9b0ac041.mp3"
+},
+"Je suis inquiète pour mon fils.": {
+"ar": "أنا شاغلة بالي على وليدي.",
+"file": "audio/tn-words/7282a67bafce.mp3"
+},
+"Je suis fière de toi.": {
+"ar": "أنا فخورة بيك.",
+"file": "audio/tn-words/f6d5456593f2.mp3"
+},
+"Tu as l'air inquiète, Sondes.": {
+"ar": "تبان عليك شاغلة بالك، سندس.",
+"file": "audio/tn-words/bc63d719e8bd.mp3"
+},
+"Oui, mon fils est malade.": {
+"ar": "إيه، وليدي مريض.",
+"file": "audio/tn-words/183531abd92f.mp3"
+},
+"Ne t'inquiète pas, il va guérir.": {
+"ar": "ما تشغلش بالك، باش يبرا.",
+"file": "audio/tn-words/354ce3fcfb55.mp3"
+},
+"Merci, ça me rassure.": {
+"ar": "يعيشك، هكّا ارتحت.",
+"file": "audio/tn-words/b64a4e35b115.mp3"
+},
+"Ton fils a bien travaillé à l'école. Qu'est-ce que tu lui dis ?": {
+"ar": "وليدك خدم مليح في المكتب. آش تقولّو؟",
+"file": "audio/tn-words/08b14cf7ce4d.mp3"
+},
+"Je préfère rester à la maison.": {
+"ar": "نفضّل نقعد في الدار.",
+"file": "audio/tn-words/5a8a0dcb9622.mp3"
+},
+"Tu veux un café, Sondes ?": {
+"ar": "تحبّ قهوة، سندس؟",
+"file": "audio/tn-words/46ca9cbcdf47.mp3"
+},
+"Un thé alors ?": {
+"ar": "تاي إذن؟",
+"file": "audio/tn-words/ae4268875e3e.mp3"
+},
+"Oui, j'adore le thé !": {
+"ar": "إيه، نموت على التاي!",
+"file": "audio/tn-words/d5da6f87e4e7.mp3"
+},
+"Allume la télé, s'il te plaît.": {
+"ar": "شعّل التلفزة، يعيشك.",
+"file": "audio/tn-words/f9c453a902d5.mp3"
+},
+"Éteins la lampe.": {
+"ar": "طفّي اللمبة.",
+"file": "audio/tn-words/843c81252e50.mp3"
+},
+"Maman, je peux regarder la télé ?": {
+"ar": "ماما، نجّم نتفرّج في التلفزة؟",
+"file": "audio/tn-words/32fbe99bc062.mp3"
+},
+"Oui, mais d'abord les devoirs.": {
+"ar": "إيه، أما قبل الدروس.",
+"file": "audio/tn-words/ada7cc84fd2e.mp3"
+},
+"Sur le canapé, sous le coussin.": {
+"ar": "على الكنابي، تحت المخدّة.",
+"file": "audio/tn-words/18ca97d29416.mp3"
+},
+"Tu cherches la télécommande. Qu'est-ce que tu demandes ?": {
+"ar": "تلوّجي على التيليكوموند. آش تسألي؟",
+"file": "audio/tn-words/c8f94d344254.mp3"
+},
+"Donne-moi une cuillère.": {
+"ar": "عطيني مغرفة.",
+"file": "audio/tn-words/387a9abfb181.mp3"
+},
+"Je mets la poêle sur le feu.": {
+"ar": "نحطّ الطاوة على النار.",
+"file": "audio/tn-words/e7293b4e0853.mp3"
+},
+"Je fais chauffer l'eau.": {
+"ar": "نسخّن الماء.",
+"file": "audio/tn-words/58b43d1c2ae6.mp3"
+},
+"Je mets la table ?": {
+"ar": "نحضّر الطاولة؟",
+"file": "audio/tn-words/7cae3425384d.mp3"
+},
+"Oui. Prends les fourchettes et les cuillères.": {
+"ar": "إيه. هزّ الفرشيطات والمغارف.",
+"file": "audio/tn-words/b6023337b0c2.mp3"
+},
+"Et les tasses pour le thé ?": {
+"ar": "والكيسان متاع التاي؟",
+"file": "audio/tn-words/f6c2681e91ba.mp3"
+},
+"Oui, l'eau chauffe dans la bouilloire.": {
+"ar": "إيه، الماء يسخن في البرّاد.",
+"file": "audio/tn-words/b9f4fbc13b04.mp3"
+},
+"À table, il te manque une cuillère. Qu'est-ce que tu dis ?": {
+"ar": "على الطاولة، تنقصك مغرفة. آش تقول؟",
+"file": "audio/tn-words/0ff1849e42bd.mp3"
+},
+"Je passe l'aspirateur.": {
+"ar": "نعدّي الأسبيراتور.",
+"file": "audio/tn-words/d133c4e59ae3.mp3"
+},
+"Je lance la machine à laver.": {
+"ar": "نشعّل الماكينة متاع الصابون.",
+"file": "audio/tn-words/52ce8e9ec952.mp3"
+},
+"Je repasse les chemises.": {
+"ar": "نحدّد القمجّات.",
+"file": "audio/tn-words/d63060284087.mp3"
+},
+"Tu fais quoi, Sondes ?": {
+"ar": "آش تعمل، سندس؟",
+"file": "audio/tn-words/4186a6779d6d.mp3"
+},
+"Je fais le ménage. Je passe l'aspirateur.": {
+"ar": "نعمل في الخدمة متاع الدار. نعدّي الأسبيراتور.",
+"file": "audio/tn-words/15d94c775820.mp3"
+},
+"Oui, prends le balai, merci !": {
+"ar": "إيه، هزّ الشطّابة، يعيشك!",
+"file": "audio/tn-words/a6cf00d070bd.mp3"
+},
+"Ton amie veut t'aider à faire le ménage. Qu'est-ce que tu lui dis ?": {
+"ar": "صاحبتك تحبّ تعاونك في خدمة الدار. آش تقولّها؟",
+"file": "audio/tn-words/30a1ead5e14c.mp3"
+},
+"Je fais le lit.": {
+"ar": "نسوّي الفرش.",
+"file": "audio/tn-words/db5decdcd7f5.mp3"
+},
+"Le réveil sonne à sept heures.": {
+"ar": "المنبّه يرنّ على السبعة.",
+"file": "audio/tn-words/7a1f1d4f9fdc.mp3"
+},
+"Il fait froid, prends une couverture.": {
+"ar": "الدنيا بردة، هزّ غطاء.",
+"file": "audio/tn-words/2368c6939e41.mp3"
+},
+"Prends une couverture.": {
+"ar": "هزّ غطاء.",
+"file": "audio/tn-words/22c0ba423c21.mp3"
+},
+"Où sont les couvertures ?": {
+"ar": "وين الغطيان؟",
+"file": "audio/tn-words/fb2f9db4b6ce.mp3"
+},
+"Dans la commode, en bas.": {
+"ar": "في الكومود، لوطا.",
+"file": "audio/tn-words/272b90253bdc.mp3"
+},
+"Ton amie demande à quelle heure tu te lèves. Le réveil sonne à sept heures. Réponds.": {
+"ar": "صاحبتك تسألك على قدّاش تقوم. المنبّه يرنّ على السبعة. جاوب.",
+"file": "audio/tn-words/296b4392c94c.mp3"
+},
+"Je coupe les oignons.": {
+"ar": "نقصّ البصل.",
+"file": "audio/tn-words/7684e57cb77a.mp3"
+},
+"Je mélange la sauce.": {
+"ar": "نخلّط الصلصة.",
+"file": "audio/tn-words/ed6c706f6adb.mp3"
+},
+"Goûte, c'est bon ?": {
+"ar": "ذوق، بنين؟",
+"file": "audio/tn-words/edd6a7a6f73d.mp3"
+},
+"Je peux t'aider, Sondes ?": {
+"ar": "نجّم نعاونك، سندس؟",
+"file": "audio/tn-words/c61b0917a08e.mp3"
+},
+"Oui, épluche les pommes de terre.": {
+"ar": "إيه، قشّر البطاطا.",
+"file": "audio/tn-words/520aaa8f4d81.mp3"
+},
+"Coupe les oignons. Moi, je mélange la sauce.": {
+"ar": "قصّ البصل. أنا نخلّط الصلصة.",
+"file": "audio/tn-words/dab6e883c820.mp3"
+},
+"Ton amie veut t'aider. Tu veux qu'elle coupe les oignons. Qu'est-ce que tu dis ?": {
+"ar": "صاحبتك تحبّ تعاونك. تحبّها تقصّ البصل. آش تقول؟",
+"file": "audio/tn-words/606e0f9c794f.mp3"
+},
+"Coupe les oignons, s'il te plaît.": {
+"ar": "قصّ البصل، يعيشك.",
+"file": "audio/tn-words/1d4085e9a4d6.mp3"
+},
+"Passe-moi le bol.": {
+"ar": "عدّيلي الزلافة.",
+"file": "audio/tn-words/50073633d599.mp3"
+},
+"Mets les pâtes dans la passoire.": {
+"ar": "حطّ المقرونة في المصفاية.",
+"file": "audio/tn-words/1bf81aba185b.mp3"
+},
+"Ferme le robinet.": {
+"ar": "سكّر الروبيني.",
+"file": "audio/tn-words/6e581bb8942b.mp3"
+},
+"Les pâtes sont prêtes ?": {
+"ar": "المقرونة طابت؟",
+"file": "audio/tn-words/ac73b468b350.mp3"
+},
+"Oui. Passe-moi la passoire.": {
+"ar": "إيه. عدّيلي المصفاية.",
+"file": "audio/tn-words/a4298df0aad7.mp3"
+},
+"Voilà. Je mets la passoire dans l'évier ?": {
+"ar": "هاي. نحطّ المصفاية في البالوعة؟",
+"file": "audio/tn-words/ae7eef622d12.mp3"
+},
+"Oui, merci. Et ferme le robinet.": {
+"ar": "إيه، يعيشك. وسكّر الروبيني.",
+"file": "audio/tn-words/a3b81193f0af.mp3"
+},
+"L'eau coule encore. Qu'est-ce que tu dis à ton fils ?": {
+"ar": "الماء مازال يجري. آش تقول لوليدك؟",
+"file": "audio/tn-words/eb3c8685cf30.mp3"
+},
+"Il manque du sel.": {
+"ar": "ينقص الملح.",
+"file": "audio/tn-words/84e857e13658.mp3"
+},
+"Je mets un peu de harissa.": {
+"ar": "نحطّ شويّة هريسة.",
+"file": "audio/tn-words/ec86e5ddd7ad.mp3"
+},
+"Tu veux du citron ?": {
+"ar": "تحبّ قارص؟",
+"file": "audio/tn-words/f2765b09e540.mp3"
+},
+"Goûte la soupe, Sondes.": {
+"ar": "ذوق الشربة، سندس.",
+"file": "audio/tn-words/5039836841a0.mp3"
+},
+"Et de la harissa ?": {
+"ar": "وهريسة؟",
+"file": "audio/tn-words/4ea2a0f61943.mp3"
+},
+"Oui, un peu. Pas trop !": {
+"ar": "إيه، شويّة. موش برشا!",
+"file": "audio/tn-words/09b492b9ef61.mp3"
+},
+"Tu goûtes la soupe. Elle n'est pas assez salée. Qu'est-ce que tu dis ?": {
+"ar": "تذوق في الشربة. ماهيش مالحة بالقدا. آش تقول؟",
+"file": "audio/tn-words/c240294177cc.mp3"
+},
+"Aujourd'hui, je fais un couscous.": {
+"ar": "اليوم، نطيّب كسكسي.",
+"file": "audio/tn-words/cae343b22181.mp3"
+},
+"Je prépare la sauce.": {
+"ar": "نحضّر الصلصة.",
+"file": "audio/tn-words/25e6db497834.mp3"
+},
+"Le couscous est prêt !": {
+"ar": "الكسكسي طاب!",
+"file": "audio/tn-words/63ac01b901ed.mp3"
+},
+"Ça sent bon ! Qu'est-ce que tu prépares ?": {
+"ar": "ريحتو بنينة! آش قاعد تطيّب؟",
+"file": "audio/tn-words/bcd88e36903f.mp3"
+},
+"Avec des pois chiches ?": {
+"ar": "بالحمّص؟",
+"file": "audio/tn-words/8b0a220fa7cf.mp3"
+},
+"Oui ! Viens manger, le couscous est prêt.": {
+"ar": "إيه! ايجا كول، الكسكسي طاب.",
+"file": "audio/tn-words/5f23abf2b1b5.mp3"
+},
+"Ton amie demande ce que tu prépares. Tu fais un couscous. Réponds.": {
+"ar": "صاحبتك تسألك آش قاعدة تطيّب. تطيّب كسكسي. جاوب.",
+"file": "audio/tn-words/35bcff74d3b9.mp3"
+},
+"Le pompier éteint le feu.": {
+"ar": "البومبيي يطفّي النار.",
+"file": "audio/tn-words/6e6ce1a95bdc.mp3"
+},
+"Le boulanger fait le pain.": {
+"ar": "الخبّاز يعمل الخبز.",
+"file": "audio/tn-words/44fd9ffc783c.mp3"
+},
+"Le facteur apporte le courrier.": {
+"ar": "البوسطاجي يجيب الجوابات.",
+"file": "audio/tn-words/deecb58ce37e.mp3"
+},
+"Bonjour Sondes ! Tu vas où ?": {
+"ar": "عسلامة سندس! وين ماشية؟",
+"file": "audio/tn-words/75c748890a6b.mp3"
+},
+"Je vais chez le boulanger.": {
+"ar": "ماشية للخبّاز.",
+"file": "audio/tn-words/6aacb400066a.mp3"
+},
+"Il fait du bon pain ?": {
+"ar": "يعمل خبز بنين؟",
+"file": "audio/tn-words/a947a4a8ce03.mp3"
+},
+"Oui, le boulanger fait du très bon pain.": {
+"ar": "إيه، الخبّاز يعمل خبز بنين برشا.",
+"file": "audio/tn-words/371c12913713.mp3"
+},
+"Il y a le feu ! Qui est-ce que tu appelles ?": {
+"ar": "فمّا حريق! شكون تطلب؟",
+"file": "audio/tn-words/e57117f0020a.mp3"
+},
+"J'appelle les pompiers.": {
+"ar": "نطلب البومبيي.",
+"file": "audio/tn-words/3df324b9cfb6.mp3"
+},
+"La coiffeuse coupe les cheveux.": {
+"ar": "الحجّامة تقصّ الشعر.",
+"file": "audio/tn-words/b3f89e5969f1.mp3"
+},
+"Le chauffeur conduit le bus.": {
+"ar": "الشوفور يسوق الكار.",
+"file": "audio/tn-words/2635bdaa0441.mp3"
+},
+"L'infirmière fait une piqûre.": {
+"ar": "الفرملية تعمل إبرة.",
+"file": "audio/tn-words/d00a87feb948.mp3"
+},
+"Bonjour madame, qu'est-ce que je fais ?": {
+"ar": "صباح الخير مدام، آش نعملك؟",
+"file": "audio/tn-words/4c0bdea3e426.mp3"
+},
+"Je voudrais couper un peu les cheveux.": {
+"ar": "نحبّ نقصّ شويّة من شعري.",
+"file": "audio/tn-words/21679cf8b83f.mp3"
+},
+"D'accord. Asseyez-vous ici.": {
+"ar": "باهي. اقعدي هوني.",
+"file": "audio/tn-words/56eb73f2f41b.mp3"
+},
+"Tu es chez la coiffeuse. Tu veux couper un peu tes cheveux. Qu'est-ce que tu dis ?": {
+"ar": "إنتي عند الحجّامة. تحبّي تقصّي شويّة من شعرك. آش تقولي؟",
+"file": "audio/tn-words/7a023360e670.mp3"
+},
+"Le mécanicien répare la voiture.": {
+"ar": "الميكانيسيان يصلّح الكرهبة.",
+"file": "audio/tn-words/28c4c3464d91.mp3"
+},
+"La couturière fait une robe.": {
+"ar": "الخيّاطة تعمل روبة.",
+"file": "audio/tn-words/11fe29809cff.mp3"
+},
+"Le fermier a des vaches.": {
+"ar": "الفلّاح عندو بڨر.",
+"file": "audio/tn-words/7415f4766a5f.mp3"
+},
+"Bonjour madame. Votre voiture a un problème ?": {
+"ar": "صباح الخير مدام. الكرهبة متاعك فيها مشكل؟",
+"file": "audio/tn-words/2fcb5da11f96.mp3"
+},
+"Oui, elle ne démarre pas.": {
+"ar": "إيه، ما تقلعش.",
+"file": "audio/tn-words/70eeebba071d.mp3"
+},
+"Je regarde. Revenez demain.": {
+"ar": "باش نشوف. ارجعي غدوة.",
+"file": "audio/tn-words/bca4a015d61f.mp3"
+},
+"D'accord, à demain.": {
+"ar": "باهي، نتلاقاو غدوة.",
+"file": "audio/tn-words/aaddcf43790f.mp3"
+},
+"Ta robe est trop longue. Qui est-ce qui peut la couper ?": {
+"ar": "الروبة متاعك طويلة برشا. شكون ينجّم يقصّها؟",
+"file": "audio/tn-words/9dae3183d5b0.mp3"
+},
+"La couturière.": {
+"ar": "الخيّاطة.",
+"file": "audio/tn-words/3315f7dc97b8.mp3"
+},
+"Je cherche du travail.": {
+"ar": "نلوّج على خدمة.",
+"file": "audio/tn-words/f9cff9d15bed.mp3"
+},
+"Je voudrais être cuisinière.": {
+"ar": "نحبّ نولّي طبّاخة.",
+"file": "audio/tn-words/e6bb0505a002.mp3"
+},
+"Je peux travailler le matin.": {
+"ar": "نجّم نخدم في الصباح.",
+"file": "audio/tn-words/3a5e38ad0143.mp3"
+},
+"Bonjour. Vous cherchez du travail ?": {
+"ar": "صباح الخير. تلوّج على خدمة؟",
+"file": "audio/tn-words/99d2c285f0ad.mp3"
+},
+"Oui, je cherche du travail.": {
+"ar": "إيه، نلوّج على خدمة.",
+"file": "audio/tn-words/09a54e036e99.mp3"
+},
+"Qu'est-ce que vous voulez faire ?": {
+"ar": "آش تحبّ تعمل؟",
+"file": "audio/tn-words/01e40c4b0b9a.mp3"
+},
+"On te demande : qu'est-ce que vous cherchez ? Réponds.": {
+"ar": "يسألوك: آش تلوّج؟ جاوب.",
+"file": "audio/tn-words/34701530938c.mp3"
+},
+"J'ai un chat.": {
+"ar": "عندي قطّوس.",
+"file": "audio/tn-words/023a8b2bc59d.mp3"
+},
+"Le chien est gentil.": {
+"ar": "الكلب ظريف.",
+"file": "audio/tn-words/103c7e1e269e.mp3"
+},
+"L'oiseau chante.": {
+"ar": "العصفور يغنّي.",
+"file": "audio/tn-words/703517b92418.mp3"
+},
+"Tu as un animal, Sondes ?": {
+"ar": "عندك حيوان، سندس؟",
+"file": "audio/tn-words/110ed0e04915.mp3"
+},
+"Oui, j'ai un chat.": {
+"ar": "إيه، عندي قطّوس.",
+"file": "audio/tn-words/492b2c766a9b.mp3"
+},
+"Il s'appelle comment ?": {
+"ar": "شنوّة اسمو؟",
+"file": "audio/tn-words/2ed2a30dfe0d.mp3"
+},
+"Il s'appelle Minou.": {
+"ar": "اسمو مينو.",
+"file": "audio/tn-words/b92a03fcd000.mp3"
+},
+"Ta voisine demande : tu as un animal ? Tu as un chat. Réponds.": {
+"ar": "جارتك تسألك: عندك حيوان؟ عندك قطّوس. جاوب.",
+"file": "audio/tn-words/7db7961244e8.mp3"
+},
+"La vache donne du lait.": {
+"ar": "البڨرة تعطي الحليب.",
+"file": "audio/tn-words/e45b8f759efc.mp3"
+},
+"La poule fait des œufs.": {
+"ar": "الدجاجة تعمل العظم.",
+"file": "audio/tn-words/8b7b679bbe94.mp3"
+},
+"Le mouton est dans le champ.": {
+"ar": "العلّوش في الغابة.",
+"file": "audio/tn-words/16f2fd98a76e.mp3"
+},
+"Bienvenue à la ferme !": {
+"ar": "مرحبا بيك في الفيرمة!",
+"file": "audio/tn-words/e779c1b78463.mp3"
+},
+"Bonjour ! Il y a des vaches ?": {
+"ar": "صباح الخير! فمّا بڨر؟",
+"file": "audio/tn-words/03b3e6e2f748.mp3"
+},
+"Oui, et des poules aussi.": {
+"ar": "إيه، وحتّى دجاج.",
+"file": "audio/tn-words/61b1d10822f3.mp3"
+},
+"Je voudrais des œufs, s'il vous plaît.": {
+"ar": "نحبّ عظم، يعيشك.",
+"file": "audio/tn-words/828a35078c6d.mp3"
+},
+"Tu es à la ferme. Tu veux acheter des œufs. Qu'est-ce que tu dis ?": {
+"ar": "إنتي في الفيرمة. تحبّي تشري عظم. آش تقولي؟",
+"file": "audio/tn-words/aa6d2a830a19.mp3"
+},
+"Je donne à manger au chat.": {
+"ar": "نوكّل القطّوس.",
+"file": "audio/tn-words/7c5307cfe99d.mp3"
+},
+"Je promène le chien.": {
+"ar": "نحوّس الكلب.",
+"file": "audio/tn-words/e569e136d124.mp3"
+},
+"Mon chat est malade.": {
+"ar": "القطّوس متاعي مريض.",
+"file": "audio/tn-words/d447b2cbd6cb.mp3"
+},
+"Bonjour madame. Qu'est-ce qu'il a, votre chat ?": {
+"ar": "صباح الخير مدام. آش بيه القطّوس متاعك؟",
+"file": "audio/tn-words/deb2717efe34.mp3"
+},
+"Il est malade. Il ne mange pas.": {
+"ar": "مريض. ما ياكلش.",
+"file": "audio/tn-words/3f6af2c25d2c.mp3"
+},
+"Depuis hier.": {
+"ar": "من البارح.",
+"file": "audio/tn-words/b2dc3895e641.mp3"
+},
+"Tu es chez le vétérinaire. Ton chat ne mange pas. Qu'est-ce que tu dis ?": {
+"ar": "إنتي عند طبيب الحيوانات. القطّوس متاعك ما ياكلش. آش تقولي؟",
+"file": "audio/tn-words/eb4922a03c72.mp3"
+},
+"Mon chat est malade. Il ne mange pas.": {
+"ar": "القطّوس متاعي مريض. ما ياكلش.",
+"file": "audio/tn-words/da50c5b2c685.mp3"
+},
+"Le chaton est petit.": {
+"ar": "القطّوس الصغير صغير.",
+"file": "audio/tn-words/83d058d05c43.mp3"
+},
+"Le chien aboie.": {
+"ar": "الكلب ينبح.",
+"file": "audio/tn-words/fb2ce9480b25.mp3"
+},
+"Le chat miaule.": {
+"ar": "القطّوس يمياوي.",
+"file": "audio/tn-words/759c78d585c7.mp3"
+},
+"Regarde, Sondes ! Les petits poussins !": {
+"ar": "شوف، سندس! الفلالس الصغار!",
+"file": "audio/tn-words/7cfcb5d553c9.mp3"
+},
+"Oh, ils sont mignons !": {
+"ar": "آه، يجنّنو!",
+"file": "audio/tn-words/103916820939.mp3"
+},
+"Tu veux un chaton ?": {
+"ar": "تحبّ قطّوس صغير؟",
+"file": "audio/tn-words/da12df2a0c30.mp3"
+},
+"Oui, j'aime les chatons.": {
+"ar": "إيه، نحبّ القطاطس الصغار.",
+"file": "audio/tn-words/947eef24c2c3.mp3"
+},
+"Ton amie te montre des petits chats. Tu les trouves mignons. Qu'est-ce que tu dis ?": {
+"ar": "صاحبتك تورّيك قطاطس صغار. عجبوك برشا. آش تقولي؟",
+"file": "audio/tn-words/46415c88c742.mp3"
+},
+"J'ai un billet de dix euros.": {
+"ar": "عندي ورقة بعشرة أورو.",
+"file": "audio/tn-words/4762d9e170a0.mp3"
+},
+"Mon porte-monnaie est dans mon sac.": {
+"ar": "البزطام متاعي في الساك متاعي.",
+"file": "audio/tn-words/b414b4b8800a.mp3"
+},
+"Ça fait cinq euros, madame.": {
+"ar": "تعمل خمسة أورو، مدام.",
+"file": "audio/tn-words/ada8349a789a.mp3"
+},
+"Merci. Voilà ma carte.": {
+"ar": "يعيشك. هاي الكارطة متاعي.",
+"file": "audio/tn-words/fe73fcca5956.mp3"
+},
+"Tu es à la caisse. Tu veux payer avec ta carte. Qu'est-ce que tu demandes ?": {
+"ar": "إنتي في الكاسة. تحبّي تخلّصي بالكارطة. آش تسألي؟",
+"file": "audio/tn-words/10604e849d05.mp3"
+},
+"Combien ça coûte ?": {
+"ar": "بقدّاش؟",
+"file": "audio/tn-words/056892f02f21.mp3"
+},
+"Vous me rendez la monnaie, s'il vous plaît.": {
+"ar": "ترجّعلي الصرف، يعيشك.",
+"file": "audio/tn-words/8e6e1c08af2e.mp3"
+},
+"Ce sac coûte quarante euros.": {
+"ar": "الساك هذا بأربعين أورو.",
+"file": "audio/tn-words/40ffae9b973e.mp3"
+},
+"C'est trop cher !": {
+"ar": "غالي برشا!",
+"file": "audio/tn-words/a1bdf866e019.mp3"
+},
+"Celui-ci coûte quinze euros.": {
+"ar": "هذا بخمستاش أورو.",
+"file": "audio/tn-words/4d3805705073.mp3"
+},
+"Ce n'est pas cher. Je le prends.": {
+"ar": "موش غالي. نهزّو.",
+"file": "audio/tn-words/8fbe5545a48a.mp3"
+},
+"Tu veux savoir le prix d'une robe. Qu'est-ce que tu demandes ?": {
+"ar": "تحبّي تعرفي سوم روبة. آش تسألي؟",
+"file": "audio/tn-words/c55c43930678.mp3"
+},
+"Je retire de l'argent au distributeur.": {
+"ar": "نسحب الفلوس من الموزّع.",
+"file": "audio/tn-words/0c52a2eb3c2b.mp3"
+},
+"Je ne donne jamais mon code.": {
+"ar": "عمري ما نعطي الكود متاعي.",
+"file": "audio/tn-words/d905a4fa87e9.mp3"
+},
+"Je voudrais voir mon conseiller.": {
+"ar": "نحبّ نشوف المستشار متاعي.",
+"file": "audio/tn-words/e65111696b7d.mp3"
+},
+"Bonjour madame, je peux vous aider ?": {
+"ar": "صباح الخير مدام، نجّم نعاونك؟",
+"file": "audio/tn-words/233e2ce37473.mp3"
+},
+"Bonjour, je voudrais voir mon conseiller.": {
+"ar": "صباح الخير، نحبّ نشوف المستشار متاعي.",
+"file": "audio/tn-words/bcbfa6f2754d.mp3"
+},
+"Vous avez rendez-vous ?": {
+"ar": "عندك موعد؟",
+"file": "audio/tn-words/69857a0a4617.mp3"
+},
+"Oui, à dix heures.": {
+"ar": "إيه، على العشرة.",
+"file": "audio/tn-words/888a6c1a13be.mp3"
+},
+"Un inconnu te demande le code de ta carte. Qu'est-ce que tu dis ?": {
+"ar": "واحد ما تعرفوش يسألك على الكود متاع الكارطة متاعك. آش تقولّو؟",
+"file": "audio/tn-words/a1759c3fe717.mp3"
+},
+"Non, je ne donne jamais mon code.": {
+"ar": "لا، عمري ما نعطي الكود متاعي.",
+"file": "audio/tn-words/0a13981d68f8.mp3"
+},
+"Je paie le loyer chaque mois.": {
+"ar": "نخلّص الكراء كلّ شهر.",
+"file": "audio/tn-words/54d8be03cef2.mp3"
+},
+"J'économise un peu d'argent.": {
+"ar": "نلمّ شويّة فلوس.",
+"file": "audio/tn-words/cce3ebb2223e.mp3"
+},
+"Cette facture est à payer avant lundi.": {
+"ar": "الفاتورة هاذي لازم تتخلّص قبل الاثنين.",
+"file": "audio/tn-words/8b3aec77814a.mp3"
+},
+"Tu as payé la facture d'électricité ?": {
+"ar": "خلّصت فاتورة الضوء؟",
+"file": "audio/tn-words/6c0699cdc295.mp3"
+},
+"Oui, je l'ai payée hier.": {
+"ar": "إيه، خلّصتها البارح.",
+"file": "audio/tn-words/d6bc7941ce36.mp3"
+},
+"Et le loyer ?": {
+"ar": "والكراء؟",
+"file": "audio/tn-words/2aed58935414.mp3"
+},
+"Je paie le loyer au début du mois.": {
+"ar": "نخلّص الكراء في أوّل الشهر.",
+"file": "audio/tn-words/eba53b383fac.mp3"
+},
+"Ton amie demande ce que tu fais avec ton argent. Tu économises un peu. Réponds.": {
+"ar": "صاحبتك تسألك آش تعمل بالفلوس متاعك. تلمّ شويّة. جاوب.",
+"file": "audio/tn-words/f7b0d2ab4406.mp3"
+},
+"La pharmacie est à gauche.": {
+"ar": "الفرمسيّة على اليسار.",
+"file": "audio/tn-words/3d51876770d2.mp3"
+},
+"La chambre est en haut.": {
+"ar": "البيت الفوق.",
+"file": "audio/tn-words/27640bdbcbd1.mp3"
+},
+"Pardon, où est le bureau numéro trois ?": {
+"ar": "سامحني، وين المكتب نومرو ثلاثة؟",
+"file": "audio/tn-words/7bb3ddd5bfcd.mp3"
+},
+"C'est en haut, à droite.": {
+"ar": "الفوق، على اليمين.",
+"file": "audio/tn-words/9d9160f7cf71.mp3"
+},
+"Et l'ascenseur ?": {
+"ar": "والأسانسور؟",
+"file": "audio/tn-words/f20fc05d2c7c.mp3"
+},
+"Il est au centre, tout droit.": {
+"ar": "في الوسط، طول.",
+"file": "audio/tn-words/c60544acae74.mp3"
+},
+"Une dame cherche la porte. La porte est à gauche. Qu'est-ce que tu dis ?": {
+"ar": "مدام تلوّج على الباب. الباب على اليسار. آش تقول؟",
+"file": "audio/tn-words/6d826318337c.mp3"
+},
+"La porte est à gauche.": {
+"ar": "الباب على اليسار.",
+"file": "audio/tn-words/ea986e28bbaf.mp3"
+},
+"Les clés sont dans le sac.": {
+"ar": "المفاتح في الساك.",
+"file": "audio/tn-words/e1a332e4ba5d.mp3"
+},
+"Où est le chat ?": {
+"ar": "وين القطّوس؟",
+"file": "audio/tn-words/083b400ef557.mp3"
+},
+"Il est sous le lit.": {
+"ar": "تحت الفرش.",
+"file": "audio/tn-words/0f765bc3e9d9.mp3"
+},
+"Et mon téléphone ?": {
+"ar": "والتليفون متاعي؟",
+"file": "audio/tn-words/b18733831e4b.mp3"
+},
+"Il est dans ton sac.": {
+"ar": "في الساك متاعك.",
+"file": "audio/tn-words/26e839cc17b3.mp3"
+},
+"Ton fils cherche les clés. Elles sont dans le sac. Qu'est-ce que tu dis ?": {
+"ar": "وليدك يلوّج على المفاتح. هوما في الساك. آش تقولّو؟",
+"file": "audio/tn-words/b6e009ed8f01.mp3"
+},
+"J'habite près de l'école.": {
+"ar": "نسكن قريب من المكتب.",
+"file": "audio/tn-words/2e7d510e7d95.mp3"
+},
+"La gare est loin d'ici.": {
+"ar": "المحطّة بعيدة على هوني.",
+"file": "audio/tn-words/69c4acdf5108.mp3"
+},
+"La boulangerie est en face de la banque.": {
+"ar": "الخبّاز قبالة البنك.",
+"file": "audio/tn-words/85f4188b055e.mp3"
+},
+"Tu habites loin d'ici ?": {
+"ar": "تسكن بعيد على هوني؟",
+"file": "audio/tn-words/c85ce79ec93d.mp3"
+},
+"Non, j'habite près de l'école.": {
+"ar": "لا، نسكن قريب من المكتب.",
+"file": "audio/tn-words/e6235ae0b477.mp3"
+},
+"Près de la boulangerie ?": {
+"ar": "قريب من الخبّاز؟",
+"file": "audio/tn-words/3880befe22d8.mp3"
+},
+"Oui, juste à côté.": {
+"ar": "إيه، بحذاه بالضبط.",
+"file": "audio/tn-words/ce6209b95c01.mp3"
+},
+"On te demande où tu habites. Tu habites près de l'école. Réponds.": {
+"ar": "يسألوك وين تسكن. تسكن قريب من المكتب. جاوب.",
+"file": "audio/tn-words/1e8bde77d27f.mp3"
+},
+"Traversez la rue.": {
+"ar": "قصّ الكيّاس.",
+"file": "audio/tn-words/f12dff43d9b3.mp3"
+},
+"Continuez jusqu'à la gare.": {
+"ar": "كمّل حتّى للمحطّة.",
+"file": "audio/tn-words/58a5d4968e10.mp3"
+},
+"Pardon madame, je vais vers la gare.": {
+"ar": "سامحني مدام، ماشية للمحطّة.",
+"file": "audio/tn-words/8fbd110091ff.mp3"
+},
+"Traversez la rue, puis tournez à gauche.": {
+"ar": "قصّ الكيّاس، من بعد دور على اليسار.",
+"file": "audio/tn-words/099adfc9a4f2.mp3"
+},
+"Continuez tout droit jusqu'à la gare.": {
+"ar": "كمّل طول حتّى للمحطّة.",
+"file": "audio/tn-words/2536dc74f05a.mp3"
+},
+"Un homme demande le chemin. Il doit traverser la rue. Qu'est-ce que tu dis ?": {
+"ar": "راجل يسأل على الثنية. لازمو يقصّ الكيّاس. آش تقولّو؟",
+"file": "audio/tn-words/de0d41088a2c.mp3"
+},
+"avion": {
+"ar": "طيّارة",
+"file": "audio/tn-words/0292e6492fb5.mp3"
+},
+"ami": {
+"ar": "صاحب",
+"file": "audio/tn-words/519902d4d850.mp3"
+},
+"livre": {
+"ar": "كتاب",
+"file": "audio/tn-words/c9904cff579a.mp3"
+},
+"eau": {
+"ar": "ماء",
+"file": "audio/tn-words/849ddd456f56.mp3"
+},
+"lime": {
+"ar": "مبرد",
+"file": "audio/tn-words/cbd777d76165.mp3"
+},
+"tortue": {
+"ar": "فكرون",
+"file": "audio/tn-words/770cffbcda10.mp3"
+},
+"jus": {
+"ar": "عصير",
+"file": "audio/tn-words/bf353fa4999f.mp3"
+},
+"nuage": {
+"ar": "سحابة",
+"file": "audio/tn-words/5cae1f05eb88.mp3"
+},
+"dent": {
+"ar": "سنّة",
+"file": "audio/tn-words/53f3a5d432f7.mp3"
+},
+"dauphin": {
+"ar": "دلفين",
+"file": "audio/tn-words/6b9c6707bcb0.mp3"
+},
+"fleur": {
+"ar": "وردة",
+"file": "audio/tn-words/71891a7c7c2e.mp3"
+},
+"fraise": {
+"ar": "فراولو",
+"file": "audio/tn-words/6440297652cc.mp3"
+},
+"feu": {
+"ar": "نار",
+"file": "audio/tn-words/29b2fbe12713.mp3"
+},
+"girafe": {
+"ar": "زرافة",
+"file": "audio/tn-words/8aa514f2b9bf.mp3"
+},
+"gant": {
+"ar": "ليڨة",
+"file": "audio/tn-words/e88e0f16c3d9.mp3"
+},
+"roue": {
+"ar": "عجلة",
+"file": "audio/tn-words/e540777f51b0.mp3"
+},
+"chou": {
+"ar": "كرنب",
+"file": "audio/tn-words/56d96155d333.mp3"
+},
+"ballon": {
+"ar": "كورة",
+"file": "audio/tn-words/0ee143058935.mp3"
+},
+"poire": {
+"ar": "انجاص",
+"file": "audio/tn-words/e4ce56240e94.mp3"
+},
+"roi": {
+"ar": "ملك",
+"file": "audio/tn-words/70fe19c13a40.mp3"
+},
+"étoile": {
+"ar": "نجمة",
+"file": "audio/tn-words/36a0f3a5f185.mp3"
+},
+"montagne": {
+"ar": "جبل",
+"file": "audio/tn-words/49b916e84a62.mp3"
+},
+"araignée": {
+"ar": "عنكبوت",
+"file": "audio/tn-words/f498022915b5.mp3"
+},
+"champignon": {
+"ar": "فقّاع",
+"file": "audio/tn-words/b1c8d28fef3b.mp3"
+},
+"coq": {
+"ar": "سردوك",
+"file": "audio/tn-words/d9a80caaddca.mp3"
+},
+"kiwi": {
+"ar": "كيوي",
+"file": "audio/tn-words/0c58da9d57a0.mp3"
+},
+"zèbre": {
+"ar": "حمار وحشي",
+"file": "audio/tn-words/fa558ce7b0d1.mp3"
+},
+"rose": {
+"ar": "وردة",
+"file": "audio/tn-words/7b7074fca36f.mp3"
+},
+"taxi": {
+"ar": "تاكسي",
+"file": "audio/tn-words/4d82205a2028.mp3"
+},
+"saxophone": {
+"ar": "ساكسوفون",
+"file": "audio/tn-words/c2c36709b36e.mp3"
+},
+"koala": {
+"ar": "كوالا",
+"file": "audio/tn-words/7a7363eeef16.mp3"
+},
+"kimono": {
+"ar": "كيمونو",
+"file": "audio/tn-words/1826e2db064b.mp3"
+},
+"yaourt": {
+"ar": "ياغرط",
+"file": "audio/tn-words/2aa54b810e7f.mp3"
+},
+"crayon": {
+"ar": "قلم",
+"file": "audio/tn-words/9be869cf4a4e.mp3"
+},
+"yoyo": {
+"ar": "يويو",
+"file": "audio/tn-words/077454edf4bf.mp3"
+},
+"wagon": {
+"ar": "فاڨون",
+"file": "audio/tn-words/946b005723b4.mp3"
+},
+"week-end": {
+"ar": "آخر الجمعة",
+"file": "audio/tn-words/ae1eacbd142f.mp3"
+},
+"hibou": {
+"ar": "بومة",
+"file": "audio/tn-words/a322a6a2dbe5.mp3"
+},
+"hélicoptère": {
+"ar": "هيليكوبتار",
+"file": "audio/tn-words/097526e696e5.mp3"
+},
+"auto": {
+"ar": "كرهبة",
+"file": "audio/tn-words/0d612c12d2ac.mp3"
+},
+"chaud": {
+"ar": "سخون",
+"file": "audio/tn-words/275006186105.mp3"
+},
+"épée": {
+"ar": "سيف",
+"file": "audio/tn-words/75eb5d15b74f.mp3"
+},
+"été": {
+"ar": "الصيف",
+"file": "audio/tn-words/64d0cbc5f02c.mp3"
+},
+"feuille": {
+"ar": "ورقة",
+"file": "audio/tn-words/be5f84f6376c.mp3"
+},
+"glaçon": {
+"ar": "قطعة ثلج",
+"file": "audio/tn-words/afc1d517e4a2.mp3"
+},
+"leçon": {
+"ar": "درس",
+"file": "audio/tn-words/a33a8e059f18.mp3"
+},
+"soleil": {
+"ar": "شمس",
+"file": "audio/tn-words/45c8586a626d.mp3"
+},
+"jour": {
+"ar": "نهار",
+"file": "audio/tn-words/18e3021e20e0.mp3"
+},
+"éléphant": {
+"ar": "فيل",
+"file": "audio/tn-words/99a02f8802f8.mp3"
+},
+"froid": {
+"ar": "بارد",
+"file": "audio/tn-words/889d38e3a06d.mp3"
+},
+"faim": {
+"ar": "جوع",
+"file": "audio/tn-words/ad5a0d717ced.mp3"
+},
+"préfère": {
+"ar": "نفضّل",
+"file": "audio/tn-words/a3d3a002fd34.mp3"
+},
+"chaussure": {
+"ar": "صبّاط",
+"file": "audio/tn-words/83871624ed2a.mp3"
+},
+"gauche": {
+"ar": "اليسار",
+"file": "audio/tn-words/91f9d523cfb9.mp3"
+}
+}
+}

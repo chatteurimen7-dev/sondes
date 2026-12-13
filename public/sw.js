@@ -6,7 +6,7 @@ self.addEventListener('install', () => self.skipWaiting());
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((cles) => Promise.all(cles.filter((c) => c !== CACHE).map((c) => caches.delete(c)))).then(() => self.clients.claim()),
+    caches.keys().then((cles) => Promise.all(cles.filter((c) => c !== CACHE && c.startsWith('mon-francais')).map((c) => caches.delete(c)))).then(() => self.clients.claim()),
   );
 });
 
@@ -15,6 +15,8 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // NAHKI (dossier nahki/) a son propre service worker : on ne touche pas à ses fichiers.
+  if (url.pathname.includes('/nahki/')) return;
   const estPage = req.mode === 'navigate';
   event.respondWith(
     (async () => {

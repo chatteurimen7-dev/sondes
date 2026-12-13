@@ -1,0 +1,165 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAHKI · Cartes flash</title><link rel="stylesheet" href="style.css">
+<style>
+.cand{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:8px 0}
+.cand input[type=text]{flex:1;font-size:1.05rem;min-height:40px}
+.cand input[type=checkbox]{width:26px;height:26px;flex:none}
+.fc{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start;border-top:1px solid var(--line);padding:14px 0}
+.fc img,.fc .ph{width:110px;height:110px;object-fit:cover;border-radius:14px;background:#f3eaf3;display:grid;place-items:center;font-size:52px}
+.fc button,.row button{min-height:44px;margin:6px 6px 0 0}
+.fc .emo{width:80px;font-size:1.4rem;text-align:center}
+.ok{color:#2e7d4f;font-weight:700}.todo{color:#9a5300;font-weight:700}
+.deck{border:2px solid var(--line);border-radius:16px;padding:12px 16px;margin:14px 0;background:#fff}
+@media(max-width:520px){.fc{grid-template-columns:1fr}.fc img,.fc .ph{width:100%;height:170px}}
+</style>
+<body><header><a class="brand" href="./"><img class="brand-logo" src="assets/logo-nahki.png" alt="NAHKI · Sondes ♡"></a><a href="imen.html">Espace Imen</a></header>
+<main><h1>Cartes flash à partir d'un cours</h1>
+<p>Importez un fichier de cours (Word, PDF ou photo de la page). NAHKI en extrait les mots et les phrases. Cochez ceux que Sondes doit apprendre : chaque passage devient une carte, avec <b>une image</b> d'un côté et <b>le mot dit à voix haute</b> de l'autre.</p>
+<p>Sur son accueil, Sondes voit la carte « Cartes flash ». Elle regarde l'image, essaie de dire le mot, retourne la carte, écoute, puis touche le pouce vert si elle savait ou le pouce rouge si elle ne savait pas. Les cartes qu'elle ne savait pas reviennent à la fin. Avec 3 cartes ou plus, elle doit aussi retrouver la bonne image.</p>
+<p class="muted">Le fichier est lu sur ce PC par le serveur NAHKI (la fenêtre noire). Rien n'est envoyé sur Internet. Le Word fonctionne partout ; le PDF et la photo utilisent la lecture de texte de Windows.</p>
+
+<div class="card"><h2>1. Le cours</h2>
+<label>Nom du paquet de cartes <input id="name" type="text" placeholder="Par exemple : Cours du lundi"></label>
+<p><b>Importer un fichier</b> (Word, PDF, JPG ou PNG) :</p><input id="file" type="file" accept=".docx,.pdf,.jpg,.jpeg,.png" multiple>
+<p id="prepbox" hidden><button type="button" id="fromprep">Reprendre les passages déjà confirmés dans « Préparer un cours »</button></p>
+</div>
+<div class="card" id="pick" hidden><h2>2. Les passages à apprendre</h2>
+<p>Corrigez le texte si besoin, décochez ce qui n'est pas utile (titres, consignes pour l'enseignant…). Préférez des passages courts : un mot ou une petite phrase.</p>
+<div id="cands"></div><p class="row"><button type="button" id="all">Tout cocher</button><button type="button" id="none">Tout décocher</button> <button type="button" id="make" class="primary">Créer les cartes</button></p></div>
+<h2>Mes paquets de cartes</h2><div id="decks"></div></main><p id="status" role="status" hidden></p>
+<script type="module">
+import { get, put, urlData, report } from './shared.js';
+import { allLessons } from './curriculum.js';
+const $ = id => document.getElementById(id);
+const norm = t => String(t || '').toLowerCase().replace(/[’]/g, "'").replace(/^(le |la |les |l'|un |une |des )/, '').replace(/[ .,;:!?…«»"]+$/g, '').trim();
+// Images et voix déjà présentes dans NAHKI : utilisées automatiquement quand le mot est connu.
+const EMOJI = {}; for (const l of allLessons()) for (const [t, p] of l.words) if (p && !p.startsWith('▣')) EMOJI[norm(t)] ??= p;
+let LIB = {}, PHOTOS = {};
+try { LIB = (await (await fetch('audio-library.json')).json()).items || {}; } catch (e) {}
+try { PHOTOS = (await (await fetch('vocab-photos.json')).json()).photos || {}; } catch (e) {}
+function libFile(text) {
+  const t = text.trim(), v = [t, t.replace(/[.!?]$/, ''), t + '.', t[0].toLowerCase() + t.slice(1), (t[0].toLowerCase() + t.slice(1)).replace(/[.!?]$/, '')];
+  for (const x of v) { const e = LIB['F|' + x]; if (e) return e.file; }
+  return null;
+}
+const voiceOk = () => (speechSynthesis.getVoices() || []).some(v => /^fr/i.test(v.lang) && v.localService);
+let decks = (await get('flash-decks')) || [];
+const save = () => put('flash-decks', decks);
+let cands = [], rec = null;
+
+function showCands() {
+  $('pick').hidden = !cands.length; const box = $('cands'); box.replaceChildren();
+  for (const c of cands) {
+    const r = document.createElement('div'); r.className = 'cand';
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = c.on; cb.onchange = () => c.on = cb.checked;
+    const t = document.createElement('input'); t.type = 'text'; t.value = c.text; t.onchange = () => c.text = t.value.trim();
+    r.append(cb, t); box.append(r);
+  }
+}
+function addLines(lines, name) {
+  if (!$('name').value.trim()) $('name').value = name.replace(/\.[^.]+$/, '');
+  for (const raw of lines) {
+    const text = String(raw).replace(/\s+/g, ' ').trim();
+    if (!text || text.length > 160 || cands.some(c => c.text === text)) continue;
+    cands.push({ text, on: text.length <= 60 });
+  }
+  showCands();
+}
+$('file').onchange = async () => {
+  for (const f of $('file').files) {
+    const ext = f.name.split('.').pop().toLowerCase();
+    try {
+      report('Lecture de ' + f.name + '…');
+      const r = await fetch('/extract/' + ext, { method: 'POST', body: f });
+      if (!r.ok) { const e = await r.text(); throw Error(/powershell/i.test(e) ? 'La lecture des PDF et des photos utilise Windows : lancez NAHKI sur le PC Windows (Lancer-NAHKI.cmd).' : 'Lecture impossible : ' + e.slice(0, 160)); }
+      const pages = await r.json();
+      addLines(pages.flatMap(p => p.lines || []), f.name);
+      report(f.name + ' : ' + pages.flatMap(p => p.lines || []).length + ' passage(s) trouvé(s).');
+    } catch (e) { report(e.message === 'Failed to fetch' ? 'Le serveur NAHKI ne répond pas : lancez Lancer-NAHKI.cmd et laissez la fenêtre noire ouverte.' : e.message); }
+  }
+  $('file').value = '';
+};
+// Passages déjà confirmés dans « Préparer un cours »
+const prepStates = [await get('prep'), ...await Promise.all(((await get('courses')) || []).map(r => get('course:' + r.id)))].filter(s => s && s.pages && s.pages.length);
+const confirmed = prepStates.flatMap(s => s.pages.flatMap(p => p.lines.filter(l => l.state === 'confirmed').map(l => l.text)));
+if (confirmed.length) { $('prepbox').hidden = false; $('fromprep').onclick = () => addLines(confirmed, 'Mon cours'); }
+$('all').onclick = () => { cands.forEach(c => c.on = true); showCands(); };
+$('none').onclick = () => { cands.forEach(c => c.on = false); showCands(); };
+$('make').onclick = async () => {
+  const chosen = cands.filter(c => c.on && c.text);
+  if (!chosen.length) return report('Cochez au moins un passage.');
+  const name = $('name').value.trim() || 'Mes cartes';
+  let deck = decks.find(d => d.name === name);
+  if (!deck) decks.push(deck = { id: String(Date.now()), name, cards: [] });
+  for (const c of chosen) {
+    if (deck.cards.some(x => x.text === c.text)) continue;
+    const k = norm(c.text), ph = PHOTOS[k];
+    deck.cards.push({ id: crypto.randomUUID(), text: c.text, pic: EMOJI[k] || null, photo: ph ? ph.file : null, libFile: libFile(c.text), audio: null });
+  }
+  await save(); cands = []; showCands(); render();
+  report('Cartes créées. Vérifiez qu\'elles ont toutes une image et une voix.');
+};
+
+async function shrink(file) {
+  const img = await createImageBitmap(file);
+  const k = Math.min(1, 480 / Math.max(img.width, img.height));
+  const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.82);
+}
+function cardRow(deck, card) {
+  const r = document.createElement('div'); r.className = 'fc';
+  const left = document.createElement('div');
+  const pic = () => { left.replaceChildren(); if (card.photo) { const i = new Image(); i.src = card.photo; i.alt = ''; left.append(i); } else { const d = document.createElement('div'); d.className = 'ph'; d.textContent = card.pic || '?'; left.append(d); } };
+  pic();
+  const right = document.createElement('div');
+  const title = document.createElement('p'); title.innerHTML = '<b></b>'; title.firstChild.textContent = card.text;
+  const st = document.createElement('div');
+  const state = () => {
+    const img = card.photo || card.pic, voice = card.audio ? 'votre voix' : card.libFile ? 'voix NAHKI' : voiceOk() ? 'voix de l\'appareil' : null;
+    st.innerHTML = img && voice ? '<span class="ok">✔ Prête (' + voice + ')</span>' : '<span class="todo">' + [img ? '' : 'Ajoutez une image (photo ou emoji)', voice ? '' : 'Enregistrez votre voix'].filter(Boolean).join(' · ') + '</span>';
+  };
+  state();
+  const emo = document.createElement('input'); emo.className = 'emo'; emo.placeholder = '🙂'; emo.value = card.pic || ''; emo.title = 'Emoji (image simple)';
+  emo.onchange = async () => { card.pic = emo.value.trim() || null; await save(); render(); };
+  const lab = document.createElement('label'); lab.textContent = 'Emoji : '; lab.append(emo);
+  right.append(title, st, lab);
+  const mk = (label, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.onclick = () => fn(b).catch(e => report(e.message)); right.append(b); return b; };
+  mk('📷 Photo', async () => { const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; i.capture = 'environment'; i.onchange = async () => { if (!i.files[0]) return; card.photo = await shrink(i.files[0]); await save(); render(); }; i.click(); });
+  mk('🎙 Enregistrer ma voix', async b => {
+    if (rec) { rec.stop(); return; }
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const m = new MediaRecorder(stream), parts = []; rec = m;
+    m.ondataavailable = e => parts.push(e.data);
+    m.onstop = async () => { stream.getTracks().forEach(t => t.stop()); rec = null; b.textContent = '🎙 Enregistrer ma voix';
+      card.audio = await urlData(new Blob(parts, { type: m.mimeType })); await save(); new Audio(card.audio).play(); render(); };
+    m.start(); b.textContent = '⏹ Arrêter (dites le mot lentement)';
+  });
+  mk('▶ Écouter', async () => {
+    const f = card.audio || card.libFile;
+    if (f) return new Audio(f).play();
+    if (voiceOk()) { const u = new SpeechSynthesisUtterance(card.text); u.lang = 'fr-FR'; u.voice = speechSynthesis.getVoices().find(v => /^fr/i.test(v.lang) && v.localService); speechSynthesis.speak(u); }
+    else report('Pas encore de voix pour cette carte.');
+  });
+  mk('🗑 Retirer', async () => { deck.cards = deck.cards.filter(c => c !== card); await save(); render(); });
+  r.append(left, right);
+  return r;
+}
+function render() {
+  const box = $('decks'); box.replaceChildren();
+  if (!decks.length) { box.textContent = 'Aucun paquet pour l\'instant.'; return; }
+  for (const d of decks) {
+    const sec = document.createElement('section'); sec.className = 'deck';
+    const ready = d.cards.filter(c => (c.photo || c.pic) && (c.audio || c.libFile || voiceOk())).length;
+    const h = document.createElement('h3'); h.textContent = '🃏 ' + d.name;
+    const p = document.createElement('p'); p.textContent = d.cards.length + ' carte(s), dont ' + ready + ' prête(s) pour Sondes.';
+    const del = document.createElement('button'); del.type = 'button'; del.textContent = '🗑 Supprimer le paquet';
+    del.onclick = async () => { if (!confirm('Supprimer le paquet « ' + d.name + ' » ?')) return; decks = decks.filter(x => x !== d); await save(); render(); };
+    sec.append(h, p, del);
+    for (const c of d.cards) sec.append(cardRow(d, c));
+    box.append(sec);
+  }
+}
+render();
+speechSynthesis.onvoiceschanged = () => render();
+</script></body></html>

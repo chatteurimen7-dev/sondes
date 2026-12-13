@@ -1,0 +1,79 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAHKI · Ma vie</title><link rel="stylesheet" href="style.css">
+<style>
+.mv{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start;border-top:1px solid var(--line);padding:14px 0}
+.mv img,.mv .ph{width:120px;height:120px;object-fit:cover;border-radius:14px;background:#f3eaf3;display:grid;place-items:center;font-size:44px}
+.mv textarea{width:100%;font-size:1.1rem;min-height:56px}
+.mv button,.tpl button{min-height:46px;margin:6px 6px 0 0}
+.ok{color:#2e7d4f;font-weight:700}.todo{color:#9a5300;font-weight:700}
+.tpl{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:520px){.mv{grid-template-columns:1fr}.mv img,.mv .ph{width:100%;height:180px}}
+</style>
+<body><header><a class="brand" href="./"><img class="brand-logo" src="assets/logo-nahki.png" alt="NAHKI · Sondes ♡"></a><a href="imen.html">Espace Imen</a></header>
+<main><h1>Ma vie : les phrases de Sondes</h1>
+<p>Créez des cartes avec la vraie vie de Sondes : son adresse, son médecin, l'école des enfants, sa boulangerie, son bus… Pour chaque carte : une <b>photo</b> (prise avec le téléphone), une <b>phrase en français</b>, et <b>votre voix</b> qui dit la phrase. Sondes la verra dans « Mes phrases à moi » sur son accueil : elle regarde, écoute, répète au micro, puis retrouve la bonne photo.</p>
+<p class="muted">Tout reste sur cet appareil : les photos, les phrases et votre voix ne sont envoyées nulle part.</p>
+<div class="card"><h2>Ajouter une carte</h2><p>Choisissez un modèle (vous complétez ensuite), ou partez d'une carte vide.</p><div class="tpl" id="tpl"></div></div>
+<p id="count"></p><div id="list"></div></main><p id="status" role="status" hidden></p>
+<script type="module">
+import { get, put, urlData, report } from './shared.js';
+const TEMPLATES = [
+  ['🏠', 'J\'habite rue …'], ['🩺', 'Mon médecin, c\'est le docteur …'], ['🏫', 'Mes enfants vont à l\'école …'],
+  ['🥖', 'Je vais à la boulangerie.'], ['🚌', 'Je prends le bus numéro …'], ['💊', 'La pharmacie est à côté de chez moi.'],
+  ['📱', 'Mon numéro de téléphone, c\'est le …'], ['👨‍👩‍👧', 'Mon mari s\'appelle …'], ['🛒', 'Je fais les courses au marché.'], ['✏️', '']];
+const list = document.getElementById('list');
+let cards = (await get('ma-vie')) || [];
+let rec = null;
+const save = async () => { await put('ma-vie', cards); count(); };
+const voiceOk = () => (speechSynthesis.getVoices() || []).some(v => /^fr/i.test(v.lang) && v.localService);
+function count() {
+  const ready = cards.filter(c => c.text && !c.text.includes('…') && (c.audio || voiceOk())).length;
+  document.getElementById('count').textContent = cards.length + ' carte(s), dont ' + ready + ' prête(s) pour Sondes' + (ready < 3 ? ' — à partir de 3 cartes, Sondes pourra aussi retrouver la bonne photo.' : '.');
+}
+// Photo réduite à 480 px (moins de place, plus rapide).
+async function shrink(file) {
+  const img = await createImageBitmap(file);
+  const k = Math.min(1, 480 / Math.max(img.width, img.height));
+  const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.82);
+}
+function row(card) {
+  const r = document.createElement('div'); r.className = 'mv';
+  const left = document.createElement('div');
+  const pic = () => { left.replaceChildren(); if (card.photo) { const i = new Image(); i.src = card.photo; i.alt = ''; left.append(i); } else { const d = document.createElement('div'); d.className = 'ph'; d.textContent = card.icon || '🏡'; left.append(d); } };
+  pic();
+  const right = document.createElement('div');
+  const ta = document.createElement('textarea'); ta.value = card.text || ''; ta.placeholder = 'Phrase en français, par exemple : Mon médecin, c\'est le docteur Martin.';
+  ta.onchange = async () => { const changed = ta.value.trim() !== card.text; card.text = ta.value.trim(); if (changed && card.audio) { card.audio = null; report('Phrase modifiée : réenregistrez votre voix.'); } await save(); state(); };
+  const st = document.createElement('div');
+  const state = () => { st.innerHTML = !card.text || card.text.includes('…') ? '<span class="todo">Complétez la phrase (remplacez « … »)</span>' : card.audio ? '<span class="ok">✔ Prête (votre voix)</span>' : voiceOk() ? '<span class="todo">Prête avec la voix de l\'appareil — mieux : enregistrez votre voix</span>' : '<span class="todo">Enregistrez votre voix pour que Sondes l\'entende</span>'; };
+  state();
+  const mk = (label, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.onclick = () => fn(b).catch(e => report(e.message)); right.append(b); return b; };
+  right.append(ta, st);
+  mk('📷 Photo', async () => { const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; i.capture = 'environment'; i.onchange = async () => { if (!i.files[0]) return; card.photo = await shrink(i.files[0]); await save(); pic(); }; i.click(); });
+  mk('🎙 Enregistrer ma voix', async b => {
+    if (rec) { rec.stop(); return; }
+    if (!card.text || card.text.includes('…')) return report('Écrivez d\'abord la phrase complète.');
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const m = new MediaRecorder(stream), parts = []; rec = m;
+    m.ondataavailable = e => parts.push(e.data);
+    m.onstop = async () => { stream.getTracks().forEach(t => t.stop()); rec = null; b.textContent = '🎙 Enregistrer ma voix';
+      card.audio = await urlData(new Blob(parts, { type: m.mimeType })); await save(); state(); new Audio(card.audio).play(); };
+    m.start(); b.textContent = '⏹ Arrêter (dites la phrase lentement)';
+  });
+  mk('▶ Écouter', async () => { if (card.audio) new Audio(card.audio).play(); else if (voiceOk()) { const u = new SpeechSynthesisUtterance(card.text); u.lang = 'fr-FR'; u.voice = speechSynthesis.getVoices().find(v => /^fr/i.test(v.lang) && v.localService); speechSynthesis.speak(u); } else report('Pas encore de voix pour cette carte.'); });
+  mk('🗑 Supprimer', async () => { if (!confirm('Supprimer cette carte ?')) return; cards = cards.filter(c => c !== card); await save(); r.remove(); });
+  r.append(left, right);
+  return r;
+}
+const tpl = document.getElementById('tpl');
+for (const [icon, text] of TEMPLATES) {
+  const b = document.createElement('button'); b.type = 'button'; b.textContent = icon + ' ' + (text || 'Carte vide');
+  b.onclick = async () => { const c = { id: Date.now(), icon, text, photo: null, audio: null }; cards.push(c); await save(); const r = row(c); list.append(r); r.querySelector('textarea').focus(); };
+  tpl.append(b);
+}
+cards.forEach(c => list.append(row(c)));
+count();
+speechSynthesis.onvoiceschanged = () => count();
+</script></body></html>

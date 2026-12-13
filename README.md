@@ -4,6 +4,10 @@ Application personnelle qui aide Sondes à comprendre et à parler français dan
 
 L'application porte le prénom de Sondes.
 
+## NAHKI (cours de français à l'oral)
+
+Le dossier `public/nahki/` contient NAHKI, l'application de cours de français pour Sondes (PWA installable, hors connexion). Elle est servie à l'adresse `…/nahki/` du site. Elle a son propre service worker et sa propre mémoire : elle ne partage rien avec l'application ci-dessous. Photos : Wikimedia Commons, auteurs et licences dans `public/nahki/credits.html`.
+
 ## État actuel
 
 L'application contient le parcours complet de vie quotidienne, organisé en cinq univers :

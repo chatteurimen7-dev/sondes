@@ -1,0 +1,114 @@
+{
+  "start": [
+    "Bonjour Sondes. Touchez la grande image pour commencer.",
+    "عسلامة سندس. إنزلي على التصويرة الكبيرة باش تبداي."
+  ],
+  "listen": [
+    "Écoutez la conversation. Vous pouvez la réécouter.",
+    "اسمعي الحديث. تنجّمي تعاودي تسمعيه."
+  ],
+  "choose": [
+    "Écoutez puis touchez la photo qui va avec.",
+    "اسمعي وبعد إنزلي على التصويرة اللّي تناسب الكلام."
+  ],
+  "speak": [
+    "À vous. Répondez à voix haute. Ensuite, écoutez le modèle.",
+    "توا دورك. جاوبي بصوتك وبعد اسمعي الإجابة."
+  ],
+  "order": [
+    "Écoutez les deux moments. Touchez-les dans l’ordre de la rencontre.",
+    "اسمعي الزوز. إنزلي عليهم بالترتيب كيما صار الحديث."
+  ],
+  "letter": [
+    "Écoutez le premier son de Sondes. Touchez sa première lettre.",
+    "اسمعي أوّل صوت في سندس. إنزلي على أوّل حرف في اسمك."
+  ],
+  "trace": [
+    "Suivez le trait du doigt, puis recommencez si vous voulez.",
+    "تبّعي الخطّ بصبعك. كان تحبّي عاودي."
+  ],
+  "ok": [
+    "Oui, c’est cela. Vous pouvez continuer.",
+    "إي هكّا. تنجّمي تكمّلي."
+  ],
+  "retry": [
+    "Écoutez encore et essayez une autre réponse.",
+    "اسمعي مرّة أخرى وجرّبي إجابة أخرى."
+  ],
+  "next": [
+    "Continuer.",
+    "كمّلي."
+  ],
+  "done": [
+    "La séance est terminée. Vous pouvez revoir les activités difficiles.",
+    "كمّلت الحصّة. تنجّمي تعاودي الحاجات اللّي صعاب عليك."
+  ],
+  "name": [
+    "Sondes. Sss. Sondes.",
+    "سندس. اسمعي أوّل صوت."
+  ],
+  "transfer": [
+    "À l’accueil, une autre personne vous demande votre prénom. Que lui dites-vous ?",
+    "في الاستقبال، وحدة أخرى سألتك على اسمك. شنوة تقوللها؟"
+  ],
+  "greet": [
+    "La voisine arrive. Que lui dites-vous ?",
+    "جارتك جاية. شنوة تقوللها؟"
+  ],
+  "leave": [
+    "La voisine part. Que lui dites-vous ?",
+    "جارتك ماشية. شنوة تقوللها؟"
+  ],
+  "review": [
+    "Réviser les activités difficiles.",
+    "عاودي الحاجات اللّي صعاب عليك."
+  ],
+  "model": [
+    "Écouter la réponse.",
+    "اسمعي الإجابة."
+  ],
+  "replay": [
+    "Réécouter.",
+    "اسمعي مرّة أخرى."
+  ],
+  "e0": [
+    "Bonjour",
+    "صباح الخير"
+  ],
+  "d0": [
+    "Bonjour madame ! — Bonjour !",
+    "عسلامة مدام! — عسلامة!"
+  ],
+  "e1": [
+    "Merci",
+    "يعيّشك"
+  ],
+  "d1": [
+    "Tenez, votre foulard. — Oh, merci beaucoup !",
+    "هاو الفولار متاعك. — يعيّشك برشة!"
+  ],
+  "e2": [
+    "Au revoir",
+    "بالسلامة"
+  ],
+  "d2": [
+    "Je dois partir. Au revoir ! — Au revoir, à bientôt !",
+    "يلزمني نمشي، بالسلامة! — بالسلامة، نتلاقاو!"
+  ],
+  "e3": [
+    "Je m’appelle Sondes",
+    "اسمي سندس"
+  ],
+  "d3": [
+    "Comment vous appelez-vous ? — Je m’appelle Sondes.",
+    "شنوّة اسمك؟ — اسمي سندس."
+  ],
+  "e4": [
+    "Je ne comprends pas",
+    "ما فهمتش"
+  ],
+  "d4": [
+    "Vous habitez à quel étage ? — Pardon, je ne comprends pas.",
+    "في أنهي طابق تسكني؟ — سامحني، ما فهمتش."
+  ]
+}

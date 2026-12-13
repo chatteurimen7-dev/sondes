@@ -1,0 +1,54 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAHKI · Espace Imen</title><link rel="stylesheet" href="style.css">
+<body><header><a class="brand" href="./"><img class="brand-logo" src="assets/logo-nahki.png" alt="NAHKI · Sondes ♡"></a><a href="./">Retour à l'espace Sondes</a></header>
+<main>
+<h1>Espace Imen</h1>
+<p style="margin-top:-8px;color:#8a6b8f">NAHKI version 2.9</p>
+<div class="card"><h2>🔊 Vérifier le son</h2><p>Si Sondes n'entend pas les consignes : test d'écoute, vérification des fichiers, liste des sons qui n'ont pas pu être joués et réparation.</p><a href="son.html">Vérifier le son →</a></div>
+<div class="card" id="offline"><h2>📶 Sans Internet</h2><p>Pour que NAHKI marche sans Internet, l'appareil doit garder toutes les voix et les photos (environ 110 Mo). Ça se fait tout seul à la première ouverture, avec le Wi-Fi. Gardez cette page ouverte jusqu'à « Prêt ».</p>
+<p id="offState" style="font-weight:700">Vérification…</p><button id="offGo" class="nk-cta" type="button" hidden>Tout préparer maintenant</button></div>
+<div class="card"><h2>🏡 Ma vie : les phrases de Sondes</h2><p>Créez des cartes avec sa vraie vie (adresse, médecin, école, boulangerie, bus…) : une photo, une phrase, votre voix. Elles apparaissent sur son accueil dans « Mes phrases à moi ».</p><a href="ma-vie.html">Créer les cartes →</a></div>
+<div class="card"><h2>Consignes écrites dans les leçons</h2><p>Par défaut, l'écran des leçons est épuré : pas de longues phrases à lire, tout est dit à voix haute et une main animée montre où toucher. Si vous accompagnez Sondes, vous pouvez réafficher les consignes écrites et la liste des étapes.</p>
+<label style="display:flex;gap:10px;align-items:center;font-weight:700"><input type="checkbox" id="textes" style="width:24px;height:24px"> Afficher les consignes écrites</label></div>
+<div class="card"><h2>Voix tunisienne des consignes</h2><p>Enregistrez vous-même, une seule fois, les consignes en derja (environ 30 courtes phrases). Elles seront jouées juste avant la consigne française dans toutes les leçons.</p><a href="voix-derja.html">Enregistrer les consignes →</a></div>
+<div class="card"><h2>🃏 Cartes flash à partir d'un cours</h2><p>Importez un fichier de cours (Word, PDF ou photo). Chaque mot ou phrase coché devient une carte : une image, et le mot dit à voix haute. Sondes les retrouve sur son accueil.</p><a href="cartes.html">Créer des cartes →</a></div>
+<div class="card"><h2>📷 Photos des mots</h2><p>Les mots du vocabulaire sont illustrés par de vraies photos libres de droits (Wikimedia Commons). Les mots sans photo gardent leur dessin. Auteurs et licences :</p><a href="credits.html">Voir les crédits →</a></div>
+<div class="card"><h2>Suivi de Sondes</h2><p>Leçons terminées et réponses orales reconnues.</p><a href="suivi.html">Voir le suivi →</a></div>
+<div class="card"><h2>Préparer un cours à partir d'un document</h2><p>Facultatif. Importer un PDF, un Word ou une photo pour créer une séance personnalisée (nécessite le PC et le serveur local).</p><a href="preparation.html">Ouvrir la préparation →</a></div>
+<div class="card"><h2>Séances importées</h2><p>Les séances .sondes transférées sur cet appareil.</p><a href="seance.html">Ouvrir les séances →</a></div>
+<div class="card"><h2>À propos des voix et de la reconnaissance</h2>
+<p>Voix françaises : Piper, modèle « siwis » (femme, CC-BY 4.0) et « upmc / pierre » (homme, CC-BY-SA 4.0), générées sur ordinateur.</p>
+<p>Reconnaissance vocale : Vosk (Apache 2.0), modèle français « small 0.22 », exécuté sur le téléphone. La voix de Sondes n'est jamais envoyée sur Internet.</p>
+<p>Ce que l'application vérifie : que les mots attendus sont reconnus, et avec quelle confiance acoustique. Elle ne mesure pas l'accent ni chaque son séparément ; aucune note n'est affichée.</p></div>
+</main>
+<script type="module">
+import { get, put } from './shared.js';
+const box = document.getElementById('textes');
+const st = (await get('nahki-settings')) || {};
+box.checked = !!st.textes;
+box.addEventListener('change', async () => { const s = (await get('nahki-settings')) || {}; s.textes = box.checked; await put('nahki-settings', s); });
+
+// Hors connexion : combien de fichiers sont gardés sur l'appareil.
+const offState = document.getElementById('offState'), offGo = document.getElementById('offGo');
+let offBusy = false;
+async function offCheck() {
+  if (offBusy) return;
+  if (!('serviceWorker' in navigator) || !window.caches) { offState.textContent = 'Ce navigateur ne peut pas garder NAHKI sans Internet.'; return; }
+  const rec = await get('nahki-offline');
+  const keys = await caches.has('nahki-v2.9') ? (await (await caches.open('nahki-v2.9')).keys()).length : 0;
+  if (rec && rec.total && !rec.missing && keys >= rec.total) { offState.textContent = '✅ Prêt : NAHKI marche sans Internet sur cet appareil (' + keys + ' fichiers gardés).'; offGo.hidden = true; }
+  else { offState.textContent = '⏳ Pas encore prêt : ' + keys + ' fichiers gardés. Restez connectée au Wi-Fi.'; offGo.hidden = false; }
+}
+offGo.addEventListener('click', async () => {
+  offBusy = true; offGo.hidden = true; offState.textContent = '⏳ Préparation en cours…';
+  const reg = await navigator.serviceWorker.ready;
+  navigator.serviceWorker.addEventListener('message', async e => {
+    if (!e.data) return;
+    if (e.data.type === 'warm-progress') offState.textContent = '⏳ Préparation : ' + e.data.done + ' sur ' + e.data.total + ' fichiers…';
+    if (e.data.type === 'warm-done') { offBusy = false; await put('nahki-offline', { at: Date.now(), total: e.data.total, missing: e.data.missing }); if (e.data.missing) offState.textContent = '⚠️ ' + e.data.missing + ' fichiers n\'ont pas pu être gardés. Vérifiez le Wi-Fi et touchez de nouveau.'; else offCheck(); offGo.hidden = !e.data.missing; }
+  });
+  reg.active.postMessage({ type: 'warm' });
+});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+offCheck(); setInterval(offCheck, 5000);
+</script></body></html>

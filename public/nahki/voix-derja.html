@@ -1,0 +1,52 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAHKI · Consignes en derja</title><link rel="stylesheet" href="style.css">
+<style>.row{border-top:1px solid var(--line);padding:12px 0}.tn{font-size:1.25rem;direction:rtl;text-align:right}.ok{color:#2e7d4f;font-weight:700}.todo{color:#9a5300}.row button{min-height:48px;margin:4px 6px 0 0}</style>
+<body><header><a class="brand" href="./"><img class="brand-logo" src="assets/logo-nahki.png" alt="NAHKI · Sondes ♡"></a><a href="imen.html">Espace Imen</a></header>
+<main><h1>Consignes en derja</h1>
+<p>Chaque consigne française est jouée automatiquement. Si vous enregistrez sa version tunisienne et la validez, Sondes l'entendra juste avant la phrase française. La traduction proposée est un point de départ : corrigez-la et dites-la naturellement, comme vous parlez à Sondes.</p>
+<p class="muted">Les enregistrements restent sur cet appareil (navigateur). Ils ne sont envoyés nulle part.</p>
+<div class="card" style="margin:12px 0"><h2>Voix arabe automatique</h2>
+<p>En attendant vos enregistrements, une voix de synthèse lit la version arabe de chaque consigne avant le français (bouton « ▶ Voix automatique » pour l'écouter). C'est une voix d'arabe standard (MMS de Meta, licence CC-BY-NC 4.0), pas une voix tunisienne : elle prononce le texte derja avec un accent qui n'est pas tunisien, et certains mots peuvent être mal dits. Écoutez quelques consignes : si Sondes ne la comprend pas, décochez la case. Dès que vous enregistrez et validez une consigne, c'est votre voix qui est jouée à la place.</p>
+<label style="display:flex;gap:10px;align-items:center;font-weight:700"><input type="checkbox" id="auto" style="width:24px;height:24px"> Utiliser la voix arabe automatique</label></div>
+<p id="count"></p><div id="list"></div></main><p id="status" role="status" hidden></p>
+<script type="module">
+import { get, put, urlData, report } from './shared.js';
+import { PROMPTS } from './curriculum.js';
+const list = document.getElementById('list');
+let rec = null;
+async function refreshCount() {
+  let n = 0; for (const k of Object.keys(PROMPTS)) { const v = await get('tn-voice:' + k); if (v && v.validated) n++; }
+  document.getElementById('count').textContent = n + ' / ' + Object.keys(PROMPTS).length + ' consignes validées';
+}
+for (const [key, [fr, tn]] of Object.entries(PROMPTS)) {
+  const row = document.createElement('div'); row.className = 'row';
+  const saved = (await get('tn-voice:' + key)) || { text: tn };
+  row.innerHTML = `<div><b>${fr}</b></div><textarea class="tn" rows="1"></textarea><div class="state"></div>`;
+  const ta = row.querySelector('textarea'); ta.value = saved.text || tn;
+  const state = row.querySelector('.state');
+  const show = v => { state.innerHTML = v && v.audio ? (v.validated ? '<span class="ok">✔ Validée</span>' : '<span class="todo">Enregistrée, à valider</span>') : '<span class="todo">Pas encore enregistrée</span>'; };
+  show(saved);
+  const mk = (label, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.onclick = () => fn(b).catch(e => report(e.message)); row.append(b); return b; };
+  mk('▶ Français', async () => new Audio((await (await fetch('audio-library.json')).json()).items['F|' + fr].file).play());
+  mk('▶ Voix automatique', async () => new Audio('audio/tn-auto/' + key + '.mp3').play());
+  mk('🎙 Enregistrer', async b => {
+    if (rec) { rec.stop(); return; }
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const r = new MediaRecorder(stream), parts = []; rec = r;
+    r.ondataavailable = e => parts.push(e.data);
+    r.onstop = async () => { stream.getTracks().forEach(t => t.stop()); rec = null; b.textContent = '🎙 Enregistrer';
+      const v = { text: ta.value, audio: await urlData(new Blob(parts, { type: r.mimeType })), validated: false };
+      await put('tn-voice:' + key, v); show(v); new Audio(v.audio).play(); refreshCount(); };
+    r.start(); b.textContent = '⏹ Arrêter';
+  });
+  mk('▶ Écouter', async () => { const v = await get('tn-voice:' + key); if (v && v.audio) new Audio(v.audio).play(); else report('Rien d\'enregistré pour cette consigne.'); });
+  mk('📁 Importer', async () => { const i = document.createElement('input'); i.type = 'file'; i.accept = 'audio/*'; i.onchange = async () => { const v = { text: ta.value, audio: await urlData(i.files[0]), validated: false }; await put('tn-voice:' + key, v); show(v); refreshCount(); }; i.click(); });
+  mk('✔ Valider', async () => { const v = await get('tn-voice:' + key); if (!v || !v.audio) return report('Enregistrez d\'abord la consigne.'); v.validated = true; v.text = ta.value; await put('tn-voice:' + key, v); show(v); refreshCount(); });
+  mk('✖ Retirer', async () => { await put('tn-voice:' + key, { text: ta.value }); show({}); refreshCount(); });
+  list.append(row);
+}
+refreshCount();
+const auto = document.getElementById('auto');
+auto.checked = ((await get('nahki-settings')) || {}).derjaAuto !== false;
+auto.onchange = async () => { const st = (await get('nahki-settings')) || {}; st.derjaAuto = auto.checked; await put('nahki-settings', st); };
+</script></body></html>

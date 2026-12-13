@@ -1,0 +1,302 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAHKI · Vérifier le son</title><link rel="stylesheet" href="style.css">
+<style>
+  .web .pc-only { display:none }
+  .ok { color:#1d7a32; font-weight:700 } .ko { color:#b3261e; font-weight:700 } .wait { color:#7a5a00 }
+  #checks li { margin:6px 0 } #log { font:12px/1.4 monospace; white-space:pre-wrap; background:#f6f0f6; padding:8px; border-radius:8px; max-height:240px; overflow:auto }
+  .bigbtn { font-size:22px; padding:16px 26px; border-radius:999px; border:0; background:#7b1f7f; color:#fff; cursor:pointer }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center } button { cursor:pointer }
+  #heard[hidden], #tips[hidden] { display:none }
+</style>
+<body>
+<script>if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) document.body.classList.add('web');</script><header><a class="brand" href="./"><img class="brand-logo" src="assets/logo-nahki.png" alt="NAHKI · Sondes ♡"></a><a href="imen.html">Retour à l'espace Imen</a></header>
+<main>
+<h1>Vérifier le son</h1>
+<div class="card" id="lastTest"><h2>État du son</h2><p id="lastTestText">Chargement…</p></div>
+<div class="card">
+  <h2>1. Test d'écoute</h2>
+  <p>Montez le volume puis touchez le bouton. Une voix doit dire « À toi ! Répète. »</p>
+  <div class="row"><button id="test" class="bigbtn">🔊 Jouer le son test</button> <span id="testState"></span></div>
+  <div id="heard" hidden><p><strong>Avez-vous entendu la voix ?</strong></p>
+    <div class="row"><button id="yes">✔ Oui</button><button id="no">✖ Non</button></div></div>
+</div>
+<div class="card" id="tips">
+  <h2>2. Si la voix ne sort pas</h2>
+  <ol>
+    <li><strong>Volume</strong> : vérifiez le volume de l'ordinateur ou du téléphone, et que le bon haut-parleur ou casque est choisi.</li>
+    <li><strong>Onglet en sourdine</strong> : dans Edge ou Chrome, clic droit sur l'onglet NAHKI, puis « Activer le son du site » s'il apparaît.</li>
+    <li><strong>Lecture automatique bloquée</strong> : dans Edge, ouvrez <code>edge://settings/content/mediaAutoplay</code> et choisissez « Autoriser ». Vous pouvez aussi ajouter l'adresse de NAHKI dans « Autoriser ». Dans Chrome : <code>chrome://settings/content/sound</code>.</li>
+    <li><strong>Ancienne version en mémoire</strong> : touchez « Réinitialiser NAHKI dans ce navigateur » plus bas. Les progrès de Sondes et les voix derja sont conservés.</li>
+    <li class="pc-only"><strong>Mauvais serveur</strong> (version PC avec fenêtre noire) : fermez toutes les fenêtres noires « NAHKI » ouvertes, puis relancez <code>Lancer-NAHKI.cmd</code> depuis le dossier NAHKI décompressé.</li>
+  </ol>
+</div>
+<div class="card">
+  <h2>3. Diagnostic complet</h2>
+  <p>Si le test d'écoute échoue : touchez ce bouton et laissez faire (environ 20 secondes). Vous devez entendre un bip, puis la voix plusieurs fois.</p>
+  <div class="row"><button id="diag" class="bigbtn">🩺 Lancer le diagnostic</button></div>
+  <ol id="diagList"></ol>
+  <p id="diagVerdict"></p>
+  <div class="row"><button id="copy" hidden>📋 Copier le rapport</button> <span id="copied"></span></div>
+</div>
+<div class="card">
+  <h2>4. Ce qui n'a pas marché (démarrage et leçons)</h2>
+  <div id="errors">Chargement…</div>
+  <div class="row"><button id="clear">Effacer cette liste</button></div>
+</div>
+<div class="card">
+  <h2>5. Réparer</h2>
+  <p>Supprime la copie hors connexion de NAHKI dans ce navigateur, puis recharge. Les progrès de Sondes, ses réglages et les voix derja ne sont pas effacés.</p>
+  <button id="reset">Réinitialiser NAHKI dans ce navigateur</button>
+</div>
+<details class="card"><summary><strong>Détails techniques</strong> (pour aider à trouver la panne)</summary>
+  
+  <ul id="checks"></ul>
+  <div class="row"><button id="all">Vérifier tous les fichiers audio (≈ 1 300)</button> <span id="allState"></span></div>
+  <div id="log"></div>
+</details>
+</main>
+<script type="module">
+import { get, put } from './shared.js';
+const $ = id => document.getElementById(id);
+const logEl = $('log');
+const log = (...a) => { logEl.textContent += a.join(' ') + '\n'; };
+const TEST_TEXT = 'F|À toi ! Répète.';
+let library = null;
+
+function check(label) {
+  const li = document.createElement('li'); li.innerHTML = '<span class="wait">…</span> ' + label;
+  $('checks').append(li);
+  return (ok, detail) => { li.innerHTML = (ok ? '<span class="ok">✔</span> ' : '<span class="ko">✖</span> ') + label + (detail ? ' — ' + detail : ''); };
+}
+
+// Lecture réelle avec les événements du navigateur : on ne déclare « joué » que si le son a avancé jusqu'au bout.
+function playAndWatch(src) {
+  return new Promise(resolve => {
+    const a = new Audio(); let moved = false; const ev = [];
+    const end = r => { clearTimeout(t); resolve(Object.assign(r, { events: ev.join(' → ') })); };
+    ['loadedmetadata', 'canplay', 'playing', 'pause', 'ended', 'error', 'stalled'].forEach(n => a.addEventListener(n, () => ev.push(n)));
+    a.addEventListener('timeupdate', () => { if (a.currentTime > 0) moved = true; });
+    a.addEventListener('ended', () => end(moved ? { ok: true, duration: a.duration } : { ok: false, why: 'terminé sans avancer' }));
+    a.addEventListener('error', () => end({ ok: false, why: 'erreur média code ' + (a.error && a.error.code) + (a.error && a.error.message ? ' (' + a.error.message + ')' : '') }));
+    const t = setTimeout(() => {
+      const d = a.duration, pos = a.currentTime;
+      // Arrivé au bout sans annoncer la fin : le son a bien été joué (NAHKI gère ce cas).
+      if (isFinite(d) && pos >= d - 0.08) return end({ ok: true, duration: d, note: 'fin non annoncée par le navigateur' });
+      end({ ok: false, why: (moved ? 'démarre puis se fige' : 'ne démarre pas en 10 s') + ' (position ' + pos.toFixed(2) + ' s sur ' + (isFinite(d) ? d.toFixed(2) : d) + ' s, readyState ' + a.readyState + ', networkState ' + a.networkState + ')' });
+    }, 10000);
+    a.src = src;
+    const p = a.play();
+    if (p) p.catch(e => end({ ok: false, why: e.name + ' : ' + e.message, autoplay: e.name === 'NotAllowedError' }));
+  });
+}
+
+async function fileInfo(url) {
+  const r = await fetch(url, { cache: 'no-store' });
+  const buf = await r.arrayBuffer();
+  return { status: r.status, type: r.headers.get('content-type'), size: buf.byteLength, buf, fromSW: !!navigator.serviceWorker && !!navigator.serviceWorker.controller };
+}
+
+async function decodes(buf) {
+  const C = window.AudioContext || window.webkitAudioContext; if (!C) return { ok: false, why: 'AudioContext absent' };
+  const ctx = new C();
+  try { const b = await ctx.decodeAudioData(buf.slice(0)); return { ok: b.duration > 0.1, why: b.duration.toFixed(2) + ' s, ' + b.sampleRate + ' Hz' }; }
+  catch (e) { return { ok: false, why: 'décodage impossible : ' + (e.message || e.name) }; }
+  finally { ctx.close(); }
+}
+
+async function run() {
+  log('Navigateur :', navigator.userAgent);
+  log('Adresse :', location.href);
+  const c0 = check('Le navigateur sait lire le MP3');
+  const can = new Audio().canPlayType('audio/mpeg'); c0(!!can, can || 'non');
+
+  const c1 = check('Liste des sons (audio-library.json)');
+  try {
+    const r = await fetch('audio-library.json', { cache: 'no-store' });
+    log('audio-library.json', r.status, r.headers.get('content-type'));
+    const j = await r.json(); library = j.items;
+    c1(r.ok && Object.keys(library).length > 0, Object.keys(library).length + ' sons répertoriés');
+  } catch (e) { c1(false, 'illisible : ' + e.message + '. Le serveur NAHKI est-il bien lancé ?'); }
+
+  const samples = library ? [library[TEST_TEXT], library['F|Écoute bien ce mot.'], library['F|Bonjour !'] || Object.values(library)[5]].filter(Boolean).map(e => e.file) : [];
+  samples.push('audio/choose.mp3');
+  for (const f of samples) {
+    const c = check('Fichier ' + f);
+    try {
+      const info = await fileInfo(f);
+      log(f, 'HTTP', info.status, info.type, info.size, 'octets');
+      if (info.status !== 200 || info.size < 500) { c(false, 'HTTP ' + info.status + ', ' + info.size + ' octets'); continue; }
+      const d = await decodes(info.buf);
+      const typeOk = /audio\/(mpeg|mp3)/.test(info.type || '');
+      c(d.ok && typeOk, (typeOk ? '' : 'type annoncé « ' + info.type + ' » au lieu de audio/mpeg ; ') + d.why);
+    } catch (e) { c(false, e.message); }
+  }
+
+  const c2 = check('Lecture automatique autorisée (sans toucher l\'écran)');
+  if (library && library[TEST_TEXT]) {
+    const a = new Audio(library[TEST_TEXT].file); a.volume = 0.0001; a.muted = false;
+    try { await a.play(); a.pause(); c2(true, 'oui'); }
+    catch (e) { c2(e.name !== 'NotAllowedError', e.name === 'NotAllowedError' ? 'non : NAHKI demandera de toucher le grand 🔊 (c\'est normal au premier lancement)' : e.name + ' ' + e.message); log('autoplay :', e.name, e.message); }
+  } else c2(false, 'test impossible');
+
+  const c3 = check('Mode hors connexion (service worker)');
+  if ('serviceWorker' in navigator) {
+    const reg = await navigator.serviceWorker.getRegistration();
+    const keys = 'caches' in self ? await caches.keys() : [];
+    log('service worker :', reg && reg.active && reg.active.scriptURL, 'caches :', keys.join(', '));
+    c3(true, reg ? 'installé, caches : ' + (keys.join(', ') || 'aucun') : 'pas encore installé');
+  } else c3(true, 'non disponible dans ce navigateur (pas grave pour le son)');
+
+  showErrors(); showLastTest();
+}
+
+async function showLastTest() {
+  const st = (await get('nahki-settings')) || {};
+  const t = st.soundCheck, el = $('lastTestText');
+  if (!t) { el.textContent = 'Le test du son au démarrage n\'a pas encore été fait.'; return; }
+  const when = new Date(t.at).toLocaleString('fr-FR');
+  el.innerHTML = t.ok ? '<span class="ok">✔ Le ' + when + ', Sondes a entendu la voix au démarrage' + (t.engine === 'webaudio' ? ' (lecture par Web Audio)' : '') + '.</span>'
+    : '<span class="ko">✖ Le ' + when + ', la voix n\'a pas été entendue au démarrage. Suivez les étapes 2 et 3 ci-dessous.</span>';
+}
+async function showErrors() {
+  const list = (await get('audio-errors')) || [];
+  const box = $('errors');
+  if (!list.length) { box.textContent = 'Aucune erreur enregistrée.'; return; }
+  box.replaceChildren();
+  const ul = document.createElement('ul');
+  for (const e of list.slice(0, 20)) {
+    const li = document.createElement('li');
+    li.textContent = new Date(e.at).toLocaleString('fr-FR') + ' — ' + (e.lesson ? 'leçon ' + e.lesson + ', écran ' + (e.pos + 1) + ' — ' : '') + (e.text ? '« ' + e.text + " » — " : '') + e.kind + ' : ' + e.detail + (e.file ? ' (' + e.file + ')' : '');
+    ul.append(li);
+  }
+  box.append(ul);
+}
+
+$('test').onclick = async () => {
+  $('testState').textContent = 'lecture…'; $('heard').hidden = true;
+  if (!library) { $('testState').innerHTML = '<span class="ko">La liste des sons n\'est pas chargée.</span>'; $('tips').hidden = false; return; }
+  const r = await playAndWatch(library[TEST_TEXT].file);
+  log('test d\'écoute :', JSON.stringify(r));
+  if (r.ok) { $('testState').innerHTML = '<span class="ok">Le navigateur a joué le son jusqu\'au bout (' + r.duration.toFixed(1) + ' s).</span>'; $('heard').hidden = false; }
+  else { $('testState').innerHTML = '<span class="ko">Le navigateur n\'a pas pu jouer le son : ' + r.why + '. Lancez le diagnostic complet ci-dessous.</span>'; $('tips').hidden = false; }
+};
+// --- Diagnostic complet : chaque maillon de la chaîne est testé séparément.
+const report = [];
+function step(label) {
+  const li = document.createElement('li'); li.innerHTML = '<span class="wait">…</span> ' + label; $('diagList').append(li);
+  return (ok, detail) => { li.innerHTML = (ok ? '<span class="ok">✔</span> ' : '<span class="ko">✖</span> ') + label + ' — ' + detail; report.push((ok ? 'OK ' : 'ÉCHEC ') + label + ' — ' + detail); return ok; };
+}
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+// Lecture par l'élément audio avec relevé de l'état toutes les 250 ms.
+function elementTimeline(src, ms = 7000) {
+  return new Promise(resolve => {
+    const a = new Audio(); const ev = []; const samples = []; let t0 = performance.now();
+    ['loadstart', 'loadedmetadata', 'canplay', 'playing', 'waiting', 'stalled', 'suspend', 'pause', 'ended', 'error'].forEach(n => a.addEventListener(n, () => ev.push(n + '@' + Math.round(performance.now() - t0))));
+    const iv = setInterval(() => samples.push(a.currentTime.toFixed(2)), 250);
+    const end = why => { clearInterval(iv); clearTimeout(to); a.pause(); resolve({ why, ended: why === 'ended', t: a.currentTime, d: a.duration, rs: a.readyState, ns: a.networkState, err: a.error && (a.error.code + ' ' + a.error.message), ev: ev.join(' '), samples: samples.join(',') }); };
+    a.addEventListener('ended', () => end('ended')); a.addEventListener('error', () => end('error'));
+    const to = setTimeout(() => end('timeout'), ms);
+    a.src = src; const p = a.play(); if (p) p.catch(e => end(e.name + ' ' + e.message));
+  });
+}
+const tlText = r => 'fin=' + r.why + ', t=' + r.t.toFixed(2) + '/' + (isFinite(r.d) ? r.d.toFixed(2) : r.d) + ', readyState=' + r.rs + ', networkState=' + r.ns + (r.err ? ', erreur=' + r.err : '') + ' | événements : ' + r.ev + ' | temps : ' + r.samples;
+function wavFrom(buf) { // AudioBuffer → fichier WAV 16 bits mono
+  const d = buf.getChannelData(0), n = d.length, v = new DataView(new ArrayBuffer(44 + n * 2));
+  const w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, buf.sampleRate, true); v.setUint32(28, buf.sampleRate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, d[i])) * 0x7fff, true);
+  return new Blob([v], { type: 'audio/wav' });
+}
+$('diag').onclick = async () => {
+  $('diagList').replaceChildren(); report.length = 0; $('diagVerdict').textContent = ''; $('copy').hidden = true;
+  report.push('NAHKI V2.9 — ' + new Date().toLocaleString('fr-FR'), navigator.userAgent, location.href);
+  const src = library && library[TEST_TEXT] && library[TEST_TEXT].file;
+  // 0. Le serveur NAHKI (fenêtre noire) répond-il encore ?
+  let serverOk = true;
+  const local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  { const s0 = step(local ? 'Serveur NAHKI (fenêtre noire) joignable' : 'Site NAHKI joignable (Internet)');
+    try { const r = await fetch('manifest.webmanifest?ping=' + Date.now(), { cache: 'no-store' }); serverOk = r.ok; s0(serverOk, 'HTTP ' + r.status); }
+    catch (e) { serverOk = false; s0(false, (e.message || e.name) + (local ? ' : le serveur ne répond pas' : ' : pas de connexion Internet')); } }
+  const C = window.AudioContext || window.webkitAudioContext;
+  let ctx = null, clockOk = false, webOk = false, elOk = false, blobOk = false, wavOk = false, buf = null;
+  // 1. Sortie son de Windows vers le navigateur (horloge Web Audio + bip)
+  let s = step('Sortie son (Web Audio, bip de 0,6 s)');
+  if (!C) s(false, 'Web Audio absent');
+  else {
+    ctx = new C(); try { await ctx.resume(); } catch (e) {}
+    const t0 = ctx.currentTime; const o = ctx.createOscillator(), g = ctx.createGain(); g.gain.value = 0.15; o.frequency.value = 660; o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + 0.6);
+    await sleep(1200);
+    const adv = ctx.currentTime - t0; clockOk = adv > 0.8;
+    s(clockOk, 'état=' + ctx.state + ', horloge avancée de ' + adv.toFixed(2) + ' s en 1,2 s, fréquence ' + ctx.sampleRate + ' Hz' + (ctx.baseLatency != null ? ', latence ' + ctx.baseLatency.toFixed(3) : ''));
+  }
+  // 2. Téléchargement + décodage du MP3
+  s = step('Téléchargement et décodage du MP3');
+  try {
+    const r = await fetch(src, { cache: 'no-store' }); const ab = await r.arrayBuffer();
+    buf = await ctx.decodeAudioData(ab.slice(0));
+    s(true, 'HTTP ' + r.status + ', ' + r.headers.get('content-type') + ', ' + ab.byteLength + ' octets, ' + buf.duration.toFixed(2) + ' s');
+    var mp3Bytes = ab;
+  } catch (e) { s(false, e.message || e.name); }
+  // 3. Voix par Web Audio
+  s = step('Voix jouée par Web Audio');
+  if (ctx && buf) {
+    const n = ctx.createBufferSource(); n.buffer = buf; n.connect(ctx.destination);
+    const t0 = ctx.currentTime;
+    webOk = await new Promise(res => { n.onended = () => res(true); n.start(); setTimeout(() => res(false), buf.duration * 1000 + 3000); });
+    s(webOk, webOk ? 'terminée normalement (horloge ' + (ctx.currentTime - t0).toFixed(2) + ' s)' : 'ne se termine pas (horloge ' + (ctx.currentTime - t0).toFixed(2) + ' s)');
+  } else s(false, 'impossible sans décodage');
+  // 4. Voix par le lecteur audio HTML (adresse normale, passe par le serveur et le cache)
+  s = step('Voix jouée par le lecteur audio (adresse normale)');
+  let r = await elementTimeline(src); elOk = r.ended; s(elOk, tlText(r));
+  // 5. Même fichier en mémoire (sans serveur ni cache)
+  s = step('Voix jouée par le lecteur audio (MP3 en mémoire)');
+  if (mp3Bytes) { const u = URL.createObjectURL(new Blob([mp3Bytes], { type: 'audio/mpeg' })); r = await elementTimeline(u); blobOk = r.ended; s(blobOk, tlText(r)); URL.revokeObjectURL(u); }
+  else s(false, 'impossible');
+  // 6. Format WAV (sans décodeur MP3)
+  s = step('Voix jouée par le lecteur audio (format WAV)');
+  if (buf) { const u = URL.createObjectURL(wavFrom(buf)); r = await elementTimeline(u); wavOk = r.ended; s(wavOk, tlText(r)); URL.revokeObjectURL(u); }
+  else s(false, 'impossible');
+  // Verdict en clair
+  let v;
+  if (!clockOk) v = 'Windows ne fournit pas de sortie son à Edge (l\'horloge audio ne tourne pas). Vérifiez l\'icône de son en bas à droite de Windows : bon haut-parleur choisi, pas en sourdine. Débranchez puis rebranchez casque ou enceinte Bluetooth, fermez complètement Edge puis rouvrez-le. Si besoin, redémarrez l\'ordinateur.';
+  else if (!serverOk && !elOk && !local) v = 'Le son de l\'appareil marche (le bip est passé), mais NAHKI n\'arrive pas à charger les voix : pas de connexion Internet, et elles ne sont pas encore gardées dans l\'appareil. Connectez-vous au Wi-Fi, ouvrez NAHKI et attendez la fin du premier chargement. Ensuite il marchera sans Internet.';
+  else if (!serverOk && !elOk) v = 'Le son de l\'ordinateur marche (le bip est passé), mais le serveur NAHKI ne tourne plus : la fenêtre noire « NAHKI » a été fermée ou elle s\'est arrêtée. La page s\'affiche encore grâce à la mémoire d\'Edge, mais les voix ne peuvent pas être chargées. Ouvrez le dossier NAHKI-V2.9 décompressé, double-cliquez sur Lancer-NAHKI.cmd et laissez la fenêtre noire ouverte (vous pouvez la réduire) pendant toute la leçon. Puis refaites ce test.';
+  else if (elOk) v = 'Le lecteur audio fonctionne ici. Si vous n\'avez rien entendu, le son part vers un autre haut-parleur ou il est coupé : vérifiez l\'icône de son de Windows et la sourdine de l\'onglet.';
+  else if (webOk) v = 'Le lecteur audio d\'Edge se bloque sur cet ordinateur, mais Web Audio fonctionne. NAHKI utilise maintenant Web Audio automatiquement : les consignes doivent s\'entendre dans les leçons.';
+  else v = 'Aucune méthode de lecture ne fonctionne. Copiez le rapport et envoyez-le.';
+  report.push('VERDICT : ' + v);
+  $('diagVerdict').innerHTML = '<strong>' + v + '</strong>';
+  if (webOk && !elOk) put('nahki-settings', Object.assign((await get('nahki-settings')) || {}, { audioEngine: 'webaudio' }));
+  if (ctx) ctx.close();
+  $('copy').hidden = false;
+  put('audio-diagnostic', { at: Date.now(), report: report.join('\n') });
+};
+$('copy').onclick = async () => {
+  const text = report.join('\n');
+  try { await navigator.clipboard.writeText(text); $('copied').textContent = 'Copié. Collez-le dans votre message (Ctrl+V).'; }
+  catch (e) { log(text); $('copied').textContent = 'Copie impossible : le rapport est affiché dans « Détails techniques ».'; }
+};
+$('yes').onclick = () => { $('testState').innerHTML = '<span class="ok">Parfait, le son fonctionne.</span>'; $('heard').hidden = true; $('tips').hidden = true; };
+$('no').onclick = () => { $('testState').innerHTML = '<span class="ko">Le navigateur joue le son, mais il ne sort pas : regardez le volume, la sourdine de l\'onglet et le haut-parleur choisi.</span>'; $('tips').hidden = false; };
+$('clear').onclick = async () => { await put('audio-errors', []); showErrors(); };
+$('reset').onclick = async () => {
+  if ('serviceWorker' in navigator) for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+  if ('caches' in self) for (const k of await caches.keys()) await caches.delete(k);
+  location.reload();
+};
+$('all').onclick = async () => {
+  if (!library) return;
+  const files = [...new Set(Object.values(library).map(e => e.file))];
+  const bad = []; let n = 0;
+  for (const f of files) {
+    try { const r = await fetch(f, { cache: 'no-store' }); const b = await r.arrayBuffer(); if (!r.ok || b.byteLength < 500) bad.push(f + ' (HTTP ' + r.status + ')'); }
+    catch (e) { bad.push(f + ' (' + e.message + ')'); }
+    if (++n % 50 === 0) $('allState').textContent = n + ' / ' + files.length;
+  }
+  $('allState').innerHTML = bad.length ? '<span class="ko">' + bad.length + ' fichier(s) manquant(s)</span>' : '<span class="ok">Les ' + files.length + ' fichiers sont présents.</span>';
+  if (bad.length) log('Manquants :\n' + bad.join('\n'));
+};
+run();
+</script>
+</body></html>

@@ -1,0 +1,23 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAHKI · Suivi de Sondes</title><link rel="stylesheet" href="style.css">
+<style>table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}</style>
+<body><header><a class="brand" href="./"><img class="brand-logo" src="assets/logo-nahki.png" alt="NAHKI · Sondes ♡"></a><a href="imen.html">Espace Imen</a></header>
+<main><h1>Suivi de Sondes</h1><p class="muted">« Reconnu » signifie que tous les mots attendus ont été reconnus par la reconnaissance vocale. Ce n'est pas une note de prononciation.</p><div id="out"></div></main>
+<script type="module">
+import { get } from './shared.js';
+import { PARCOURS } from './curriculum.js';
+const p = (await get('parcours-progress')) || { lessons: {} };
+const out = document.getElementById('out');
+for (const par of PARCOURS) {
+  const t = document.createElement('table');
+  t.innerHTML = `<caption style="text-align:left"><h2>${par.pic} ${par.title}</h2></caption><tr><th>Leçon</th><th>État</th><th>Oral reconnu</th><th>Choix justes du 1er coup</th><th>Mots à retravailler</th></tr>`;
+  for (const l of par.lessons) {
+    const s = p.lessons[l.id]; let oral = 0, oralOk = 0, ok = 0, ko = 0; const weak = new Set();
+    if (s) for (const st of Object.values(s.stats)) { ok += st.ok; ko += st.ko; for (const o of st.oral || []) { if (o.level === 'auto') continue; oral++; if (o.level === 'bravo' || o.level === 'bien') oralOk++; else if (!o.coaching) weak.add(o.target); } }
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${l.pic} ${l.title}</td><td>${s ? (s.done ? '⭐ terminée' : 'en cours') : '—'}</td><td>${oral ? oralOk + ' / ' + oral + ' essais' : '—'}</td><td>${ok + ko ? ok + ' / ' + (ok + ko) : '—'}</td><td>${[...weak].slice(0, 4).join(' · ')}</td>`;
+    t.append(tr);
+  }
+  out.append(t);
+}
+</script></body></html>
